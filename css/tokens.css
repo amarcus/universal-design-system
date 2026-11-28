@@ -44,6 +44,7 @@
     --height-small: 28px;
     --height-medium: 36px;
     --height-large: 44px;
+    --height-text: 20px;
     --height-extra-large: 52px;
 
     --radius-small: 8px;
@@ -51,11 +52,27 @@
     --radius-large: 12px;
     --radius-extra-large: 14px;
 
-    --paddings-small: 4px;
-    --paddings-medium: 8px;
-    --paddings-large: 12px;
-    --paddings-extra-large: 16px;
-    --paddings-tiny: 2px;
+    --spacing-2: 2px;
+    --spacing-4: 4px;
+    --spacing-6: 6px;
+    --spacing-8: 8px;
+    --spacing-12: 12px;
+    --spacing-16: 16px;
+
+    --padding-tiny: var(--spacing-2);
+    --padding-small: var(--spacing-4);
+    --padding-medium-compact: var(--spacing-6);
+    --padding-medium: var(--spacing-8);
+    --padding-large: var(--spacing-12);
+    --padding-extra-large: var(--spacing-16);
+
+    --gap-tiny: var(--spacing-2);
+    --gap-small: var(--spacing-4);
+    --gap-medium-compact: var(--spacing-6);
+    --gap-medium: var(--spacing-8);
+    --gap-large: var(--spacing-12);
+    --gap-extra-large: var(--spacing-16);
+
     --icons-stroke: 1px;
 
 
@@ -96,42 +113,42 @@
     --palette-gray-900: light-dark(#545454, #a4a2a2);
     --palette-gray-950: light-dark(#363636, #c3c3c3);
 
-    --palette-blue-opaque-10: light-dark(#2f80ed1a, #2f80ed1a);
-    --palette-blue-opaque-20: light-dark(#2f80ed33, #2f80ed33);
-    --palette-blue-opaque-30: light-dark(#2f80ed4d, #2f80ed4d);
-    --palette-blue-opaque-40: light-dark(#2f80ed66, #2f80ed66);
+    --palette-blue-opaque-10: light-dark(rgb(47 128 237 / 10%), rgb(47 128 237 / 10%));
+    --palette-blue-opaque-20: light-dark(rgb(47 128 237 / 20%), rgb(47 128 237 / 20%));
+    --palette-blue-opaque-30: light-dark(rgb(47 128 237 / 30%), rgb(47 128 237 / 30%));
+    --palette-blue-opaque-40: light-dark(rgb(47 128 237 / 40%), rgb(47 128 237 / 40%));
 
-    --palette-red-opaque-10: light-dark(#eb57571a, #eb57571a);
-    --palette-red-opaque-20: light-dark(#eb575733, #eb575733);
-    --palette-red-opaque-30: light-dark(#eb57574d, #eb57574d);
-    --palette-red-opaque-40: light-dark(#eb575766, #eb575766);
+    --palette-red-opaque-10: light-dark(rgb(235 87 87 / 10%), rgb(235 87 87 / 10%));
+    --palette-red-opaque-20: light-dark(rgb(235 87 87 / 20%), rgb(235 87 87 / 20%));
+    --palette-red-opaque-30: light-dark(rgb(235 87 87 / 30%), rgb(235 87 87 / 30%));
+    --palette-red-opaque-40: light-dark(rgb(235 87 87 / 40%), rgb(235 87 87 / 40%));
 
-    --palette-gray-opaque-10: light-dark(#6767671a, #6767671a);
-    --palette-gray-opaque-20: light-dark(#67676733, #67676733);
-    --palette-gray-opaque-30: light-dark(#6767674d, #6767674d);
-    --palette-gray-opaque-40: light-dark(#67676766, #67676766);
+    --palette-gray-opaque-10: light-dark(rgb(103 103 103 / 10%), rgb(103 103 103 / 10%));
+    --palette-gray-opaque-20: light-dark(rgb(103 103 103 / 20%), rgb(103 103 103 / 20%));
+    --palette-gray-opaque-30: light-dark(rgb(103 103 103 / 30%), rgb(103 103 103 / 30%));
+    --palette-gray-opaque-40: light-dark(rgb(103 103 103 / 40%), rgb(103 103 103 / 40%));
 
     --palette-white-100: light-dark(#ffffff, #ffffff);
-    --palette-white-opaque-10: light-dark(#ffffff1a, #ffffff1a);
-    --palette-white-opaque-20: light-dark(#ffffff33, #ffffff33);
-    --palette-white-opaque-30: light-dark(#ffffff4d, #ffffff4d);
-    --palette-white-opaque-40: light-dark(#ffffff66, #ffffff66);
-    --palette-white-opaque-50: light-dark(#ffffff80, #ffffff80);
-    --palette-white-opaque-60: light-dark(#ffffff99, #ffffff99);
-    --palette-white-opaque-70: light-dark(#ffffffb3, #ffffffb3);
-    --palette-white-opaque-80: light-dark(#ffffffcc, #ffffffcc);
-    --palette-white-opaque-90: light-dark(#ffffffe6, #ffffffe6);
+    --palette-white-opaque-10: light-dark(rgb(255 255 255 / 10%), rgb(255 255 255 / 10%));
+    --palette-white-opaque-20: light-dark(rgb(255 255 255 / 20%), rgb(255 255 255 / 20%));
+    --palette-white-opaque-30: light-dark(rgb(255 255 255 / 30%), rgb(255 255 255 / 30%));
+    --palette-white-opaque-40: light-dark(rgb(255 255 255 / 40%), rgb(255 255 255 / 40%));
+    --palette-white-opaque-50: light-dark(rgb(255 255 255 / 50%), rgb(255 255 255 / 50%));
+    --palette-white-opaque-60: light-dark(rgb(255 255 255 / 60%), rgb(255 255 255 / 60%));
+    --palette-white-opaque-70: light-dark(rgb(255 255 255 / 70%), rgb(255 255 255 / 70%));
+    --palette-white-opaque-80: light-dark(rgb(255 255 255 / 80%), rgb(255 255 255 / 80%));
+    --palette-white-opaque-90: light-dark(rgb(255 255 255 / 90%), rgb(255 255 255 / 90%));
 
     --palette-black-100: light-dark(#111111, #111111);
-    --palette-black-opaque-10: light-dark(#1111111a, #1111111a);
-    --palette-black-opaque-20: light-dark(#11111133, #11111133);
-    --palette-black-opaque-30: light-dark(#1111114d, #1111114d);
-    --palette-black-opaque-40: light-dark(#11111166, #11111166);
-    --palette-black-opaque-50: light-dark(#11111180, #11111180);
-    --palette-black-opaque-60: light-dark(#11111199, #11111199);
-    --palette-black-opaque-70: light-dark(#111111b3, #111111b3);
-    --palette-black-opaque-80: light-dark(#111111cc, #111111cc);
-    --palette-black-opaque-90: light-dark(#111111e6, #111111e6);
+    --palette-black-opaque-10: light-dark(rgb(17 17 17 / 10%), rgb(17 17 17 / 10%));
+    --palette-black-opaque-20: light-dark(rgb(17 17 17 / 20%), rgb(17 17 17 / 20%));
+    --palette-black-opaque-30: light-dark(rgb(17 17 17 / 30%), rgb(17 17 17 / 30%));
+    --palette-black-opaque-40: light-dark(rgb(17 17 17 / 40%), rgb(17 17 17 / 40%));
+    --palette-black-opaque-50: light-dark(rgb(17 17 17 / 50%), rgb(17 17 17 / 50%));
+    --palette-black-opaque-60: light-dark(rgb(17 17 17 / 60%), rgb(17 17 17 / 60%));
+    --palette-black-opaque-70: light-dark(rgb(17 17 17 / 70%), rgb(17 17 17 / 70%));
+    --palette-black-opaque-80: light-dark(rgb(17 17 17 / 80%), rgb(17 17 17 / 80%));
+    --palette-black-opaque-90: light-dark(rgb(17 17 17 / 90%), rgb(17 17 17 / 90%));
 
 
     /* General colors */

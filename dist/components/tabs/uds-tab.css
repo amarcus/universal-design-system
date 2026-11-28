@@ -156,7 +156,7 @@
 }
 
 .tab--l1 .wrapper {
-    padding: var(--paddings-small) var(--paddings-medium);
+    padding: var(--padding-small) var(--padding-medium);
     border-radius: var(--radius-small) var(--radius-small) 0 0;
     background-color: transparent;
     color: var(--tabs-text-secondary-default);
@@ -193,7 +193,7 @@
 .tab--l1 .content {
     display: inline-flex;
     align-items: center;
-    padding: var(--paddings-small);
+    padding: var(--padding-small);
     height: var(--height-small);
     border-radius: var(--radius-small);
     box-sizing: border-box;

@@ -16,7 +16,7 @@
     align-items: flex-start;
     gap: 4px;
     width: 170px;
-    padding: var(--paddings-medium) 0;
+    padding: var(--padding-medium) 0;
 }
 
 .label {

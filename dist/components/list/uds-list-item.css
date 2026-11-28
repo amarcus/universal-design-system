@@ -16,7 +16,7 @@
     font-family: var(--font-sans);
     font-size: var(--font-size-medium);
     border-radius: var(--radius-medium);
-    padding: calc(var(--paddings-medium) - 1px);
+    padding: calc(var(--padding-medium) - 1px);
     min-height: var(--height-medium);
     box-sizing: border-box;
     cursor: pointer;

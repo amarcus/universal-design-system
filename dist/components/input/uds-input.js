@@ -205,6 +205,7 @@ class UdsInput extends HTMLElement {
 
         this._input.readOnly = this.readonly;
         this._textarea.readOnly = this.readonly;
+        this._container.classList.toggle('input--readonly', this.readonly);
 
         this._input.type = this.inputType; // text, password, email, etc
 

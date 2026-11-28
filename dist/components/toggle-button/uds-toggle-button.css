@@ -69,29 +69,29 @@
 .toggle-button--small {
     font-size: var(--font-size-small);
     border-radius: var(--uds-button-radius, var(--radius-small));
-    padding: var(--paddings-small) calc(var(--paddings-small) - 1px);
+    padding: var(--padding-small) calc(var(--padding-small) - 1px);
     height: var(--height-small);
 }
 
 .toggle-button--medium {
     font-size: var(--font-size-medium);
     border-radius: var(--uds-button-radius, var(--radius-medium));
-    padding: var(--paddings-medium) calc(var(--paddings-medium) - 1px);
+    padding: var(--padding-medium) calc(var(--padding-medium) - 1px);
     height: var(--height-medium);
 }
 
 .toggle-button--large {
     font-size: var(--font-size-large);
     border-radius: var(--uds-button-radius, var(--radius-large));
-    padding: var(--paddings-large) calc(var(--paddings-large) - 1px);
+    padding: var(--padding-large) calc(var(--padding-large) - 1px);
     height: var(--height-large);
 }
 
-.toggle-button--small .counter {
+.toggle-button--small:not(.toggle-button--text) .counter {
     margin-right: 2px;
 }
 
-.toggle-button--small .label {
+.toggle-button--small:not(.toggle-button--text) .label {
     padding: 0 2px;
 }
 
@@ -189,6 +189,7 @@
 
 :host([active]) .toggle-button--filled.toggle-button--secondary:active {
     background-color: var(--button-backs-secondary-active-pressed);
+    color: var(--button-text-secondary-active-pressed);
 }
 
 .toggle-button--filled.toggle-button--secondary[disabled] {
@@ -225,6 +226,7 @@
 
 :host([active]) .toggle-button--filled.toggle-button--danger:active {
     background-color: var(--button-backs-danger-active-pressed);
+    color: var(--button-text-danger-active-pressed);
 }
 
 .toggle-button--filled.toggle-button--danger[disabled] {
@@ -305,6 +307,7 @@
 
 :host([active]) .toggle-button--outline.toggle-button--secondary:active {
     background-color: var(--button-backs-secondary-active-opaque-pressed);
+    color: var(--button-text-secondary-opaque-active-pressed);
 }
 
 .toggle-button--outline.toggle-button--secondary[disabled] {
@@ -345,6 +348,7 @@
 
 :host([active]) .toggle-button--outline.toggle-button--danger:active {
     background-color: var(--button-backs-danger-active-opaque-pressed);
+    color: var(--button-text-danger-opaque-active-pressed);
 }
 
 .toggle-button--outline.toggle-button--danger[disabled] {
@@ -382,6 +386,7 @@
 
 :host([active]) .toggle-button--ghost.toggle-button--primary:active {
     background-color: var(--button-backs-primary-active-opaque-pressed);
+    color: var(--button-text-primary-opaque-active-pressed);
 }
 
 .toggle-button--ghost.toggle-button--primary[disabled] { 
@@ -418,6 +423,7 @@
 
 :host([active]) .toggle-button--ghost.toggle-button--secondary:active {
     background-color: var(--button-backs-secondary-active-opaque-pressed);
+    color: var(--button-text-secondary-opaque-active-pressed);
 }
 
 .toggle-button--ghost.toggle-button--secondary[disabled] {
@@ -454,6 +460,7 @@
 
 :host([active]) .toggle-button--ghost.toggle-button--danger:active {
     background-color: var(--button-backs-danger-active-opaque-pressed);
+    color: var(--button-text-danger-opaque-active-pressed);
 }
 
 .toggle-button--ghost.toggle-button--danger[disabled] { 
@@ -466,8 +473,9 @@
 .toggle-button--text {
     background-color: transparent;
     border-color: transparent;
+    border-width: 0;
     padding: 0;
-    height: auto;
+    height: var(--height-text);
 }
 
 /* Text - Primary */

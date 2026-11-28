@@ -19,6 +19,11 @@
     margin-left: -1px;
 }
 
+.split-button.split-button--text {
+    gap: var(--gap-tiny);
+    height: auto;
+}
+
 
 /* Sizes */
 
