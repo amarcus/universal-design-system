@@ -1,0 +1,44 @@
+.story-matrix {
+  display: grid;
+  column-gap: 12px;
+  row-gap: 16px;
+  align-items: center;
+  justify-items: start;
+  width: max-content;
+  font-family: inherit;
+}
+
+.story-matrix__group-label,
+.story-matrix__column-label {
+  font-weight: 600;
+}
+
+.story-matrix__group-label {
+  padding-top: 4px;
+}
+
+.story-matrix__group-start {
+  margin-left: 20px;
+}
+
+.story-matrix__row-label {
+  padding-right: 24px;
+}
+
+.story-columns {
+  display: flex;
+  gap: 32px;
+  align-items: flex-start;
+}
+
+.story-column__title {
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.story-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+}

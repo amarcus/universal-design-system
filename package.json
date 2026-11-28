@@ -1,0 +1,36 @@
+{
+  "name": "uds",
+  "version": "0.0.2",
+  "description": "",
+  "homepage": "https://github.com/amarcus/universal-design-system#readme",
+  "bugs": {
+    "url": "https://github.com/amarcus/universal-design-system/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amarcus/universal-design-system.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
+  },
+  "devDependencies": {
+    "@chromatic-com/storybook": "latest",
+    "@storybook/addon-a11y": "^10.6.6",
+    "@storybook/addon-docs": "^10.6.6",
+    "@storybook/addon-vitest": "^10.6.6",
+    "@storybook/web-components-vite": "^10.6.6",
+    "@vitest/browser-playwright": "latest",
+    "@vitest/coverage-v8": "latest",
+    "lit": "latest",
+    "playwright": "latest",
+    "storybook": "^10.6.6",
+    "vitest": "latest"
+  },
+  "private": true
+}
