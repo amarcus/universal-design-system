@@ -649,6 +649,8 @@
     --uds-fields-text-secondary-placeholder: light-dark(var(--uds-palette-gray-500), var(--uds-palette-gray-600));
     --uds-fields-text-danger-placeholder: light-dark(var(--uds-palette-gray-500), var(--uds-palette-gray-600));
 
+    --uds-focus-width: 2px;
+    --uds-focus-ring-offset: 1px;
     --uds-focus-ring: light-dark(var(--uds-palette-blue-opaque-50), var(--uds-palette-blue-opaque-50));
     --uds-fields-focus-halo: light-dark(var(--uds-palette-blue-opaque-30), var(--uds-palette-blue-opaque-30));
     --uds-fields-focus-halo-strong: light-dark(var(--uds-palette-blue-opaque-50), var(--uds-palette-blue-opaque-50));
