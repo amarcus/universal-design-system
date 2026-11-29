@@ -16,7 +16,7 @@
 :host(:not(:first-child):not([no-divider])) .list-section {
     margin-top: 4px;
     padding-top: 4px;
-    border-top: 1px solid var(--list-borders-secondary-disabled);
+    border-top: 1px solid var(--uds-list-borders-secondary-disabled);
 }
 
 
@@ -25,9 +25,9 @@
 
 .label {
     box-sizing: border-box;
-    font-family: var(--font-sans);
-    font-size: var(--font-size-label-small);
-    color: var(--list-text-secondary-default);
+    font-family: var(--uds-font-sans);
+    font-size: var(--uds-font-size-label-small);
+    color: var(--uds-list-text-secondary-default);
     line-height: 1.2;
     opacity: 0.75;
 }

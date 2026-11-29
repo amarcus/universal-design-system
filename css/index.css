@@ -3,11 +3,11 @@
 }
 
 body {
-    font-family: var(--font-sans);
+    font-family: var(--uds-font-sans);
     margin: 0;
     padding: 10px 20px;
-    background: var(--general-backs-main);
-    color: var(--general-text-main);
+    background: var(--uds-general-backs-main);
+    color: var(--uds-general-text-main);
 }
 
 .flex-table {
@@ -201,8 +201,8 @@ body {
     right: 0;
     width: 300px;
     height: 100%;
-    background-color: var(--general-backs-main);
-    color: var(--general-text-main);
+    background-color: var(--uds-general-backs-main);
+    color: var(--uds-general-text-main);
     box-shadow: -4px 0 20px light-dark(rgba(0,0,0,0.08), rgba(255,255,255,0.08));
     display: flex;
     flex-direction: column;
@@ -220,7 +220,7 @@ body {
     padding: 16px 20px;
     font-size: 16px;
     font-weight: 600;
-    border-bottom: 1px solid var(--semantics-borders-gray-default);
+    border-bottom: 1px solid var(--uds-semantics-borders-gray-default);
 }
 
 .panel-subtitle {
@@ -269,14 +269,14 @@ body {
 .panel-option input:not([type]) {
     padding: 6px 8px;
     border-radius: 6px;
-    border: 1px solid var(--semantics-borders-gray-default);
+    border: 1px solid var(--uds-semantics-borders-gray-default);
     font-size: 13px;
 }
 
 .panel-option select:focus,
 .panel-option input:focus {
     outline: none;
-    border-color: var(--semantics-borders-blue-default);
+    border-color: var(--uds-semantics-borders-blue-default);
 }
 
 .panel-option input[type="checkbox"] {

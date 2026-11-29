@@ -12,7 +12,7 @@
     box-sizing: border-box;
     padding: 8px;
     border-radius: 12px;
-    background: var(--general-backs-light);
+    background: var(--uds-general-backs-light);
     box-shadow: 0 14px 20px 0 rgba(0, 0, 0, 0.20);
 }
 

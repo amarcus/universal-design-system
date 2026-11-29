@@ -13,11 +13,11 @@
     white-space: nowrap;
     gap: 0;
     line-height: 1.2;
-    font-family: var(--font-sans);
-    font-size: var(--font-size-medium);
-    border-radius: var(--radius-medium);
-    padding: calc(var(--padding-medium) - 1px);
-    min-height: var(--height-medium);
+    font-family: var(--uds-font-sans);
+    font-size: var(--uds-font-size-medium);
+    border-radius: var(--uds-radius-medium);
+    padding: calc(var(--uds-padding-medium) - 1px);
+    min-height: var(--uds-height-medium);
     box-sizing: border-box;
     cursor: pointer;
     border: 1px solid transparent;
@@ -28,7 +28,7 @@
 }
 
 .menu-item:focus-visible {
-    outline: 2px solid var(--focus-ring);
+    outline: 2px solid var(--uds-focus-ring);
     outline-offset: 1px;
 }
 
@@ -145,264 +145,264 @@
 
 .menu-item--filled.menu-item--primary {
     background-color: transparent;
-    color: var(--menu-text-primary-default);
+    color: var(--uds-menu-text-primary-default);
 }
 
 .menu-item--filled.menu-item--primary:hover {
-    background-color: var(--menu-backs-primary-hover);
-    color: var(--menu-text-primary-hover);
+    background-color: var(--uds-menu-backs-primary-hover);
+    color: var(--uds-menu-text-primary-hover);
 }
 
 .menu-item--filled.menu-item--primary:active,
 .menu-item--filled.menu-item--primary.active {
-    background-color: var(--menu-backs-primary-pressed);
-    color: var(--menu-text-primary-pressed);
+    background-color: var(--uds-menu-backs-primary-pressed);
+    color: var(--uds-menu-text-primary-pressed);
 }
 
 .menu-item--filled.menu-item--primary[disabled] {
     background-color: transparent;
-    color: var(--menu-text-primary-disabled);
+    color: var(--uds-menu-text-primary-disabled);
 }
 
 :host([submenu-open]) .menu-item--filled.menu-item--primary {
-    background-color: var(--menu-backs-primary-hover);
-    color: var(--menu-text-primary-hover);
+    background-color: var(--uds-menu-backs-primary-hover);
+    color: var(--uds-menu-text-primary-hover);
 }
 
 /* Filled - Secondary */
 
 .menu-item--filled.menu-item--secondary {
     background-color: transparent;
-    color: var(--menu-text-secondary-default);
+    color: var(--uds-menu-text-secondary-default);
 }
 
 .menu-item--filled.menu-item--secondary:hover {
-    background-color: var(--menu-backs-secondary-hover);
-    color: var(--menu-text-secondary-hover);
+    background-color: var(--uds-menu-backs-secondary-hover);
+    color: var(--uds-menu-text-secondary-hover);
 }
 
 .menu-item--filled.menu-item--secondary:active,
 .menu-item--filled.menu-item--secondary.active {
-    background-color: var(--menu-backs-secondary-pressed);
-    color: var(--menu-text-secondary-pressed);
+    background-color: var(--uds-menu-backs-secondary-pressed);
+    color: var(--uds-menu-text-secondary-pressed);
 }
 
 .menu-item--filled.menu-item--secondary[disabled] {
     background-color: transparent;
-    color: var(--menu-text-secondary-disabled);
+    color: var(--uds-menu-text-secondary-disabled);
 }
 
 :host([submenu-open]) .menu-item--filled.menu-item--secondary {
-    background-color: var(--menu-backs-secondary-hover);
-    color: var(--menu-text-secondary-hover);
+    background-color: var(--uds-menu-backs-secondary-hover);
+    color: var(--uds-menu-text-secondary-hover);
 }
 
 /* Filled - Danger */
 
 .menu-item--filled.menu-item--danger {
     background-color: transparent;
-    color: var(--menu-text-danger-default);
+    color: var(--uds-menu-text-danger-default);
 }
 
 .menu-item--filled.menu-item--danger:hover {
-    background-color: var(--menu-backs-danger-hover);
-    color: var(--menu-text-danger-hover);
+    background-color: var(--uds-menu-backs-danger-hover);
+    color: var(--uds-menu-text-danger-hover);
 }
 
 .menu-item--filled.menu-item--danger:active,
 .menu-item--filled.menu-item--danger.active {
-    background-color: var(--menu-backs-danger-pressed);
-    color: var(--menu-text-danger-pressed);
+    background-color: var(--uds-menu-backs-danger-pressed);
+    color: var(--uds-menu-text-danger-pressed);
 }
 
 .menu-item--filled.menu-item--danger[disabled] {
     background-color: transparent;
-    color: var(--menu-text-danger-disabled);
+    color: var(--uds-menu-text-danger-disabled);
 }
 
 :host([submenu-open]) .menu-item--filled.menu-item--danger {
-    background-color: var(--menu-backs-danger-hover);
-    color: var(--menu-text-danger-hover);
+    background-color: var(--uds-menu-backs-danger-hover);
+    color: var(--uds-menu-text-danger-hover);
 }
 
 /* Outlined - Primary */
 
 .menu-item--outline.menu-item--primary {
     background-color: transparent;
-    color: var(--menu-text-primary-opaque-default);
+    color: var(--uds-menu-text-primary-opaque-default);
 }
 
 .menu-item--outline.menu-item--primary:hover {
-    background-color: var(--menu-backs-primary-opaque-hover);
-    border-color: var(--menu-borders-primary-default);
-    color: var(--menu-text-primary-opaque-hover);
+    background-color: var(--uds-menu-backs-primary-opaque-hover);
+    border-color: var(--uds-menu-borders-primary-default);
+    color: var(--uds-menu-text-primary-opaque-hover);
 }
 
 .menu-item--outline.menu-item--primary:active,
 .menu-item--outline.menu-item--primary.active {
-    background-color: var(--menu-backs-primary-opaque-pressed);
-    border-color: var(--menu-borders-primary-default);
-    color: var(--menu-text-primary-opaque-pressed);
+    background-color: var(--uds-menu-backs-primary-opaque-pressed);
+    border-color: var(--uds-menu-borders-primary-default);
+    color: var(--uds-menu-text-primary-opaque-pressed);
 }
 
 .menu-item--outline.menu-item--primary[disabled] {
     background-color: transparent;
     border-color: transparent;
-    color: var(--menu-text-primary-opaque-disabled);
+    color: var(--uds-menu-text-primary-opaque-disabled);
 }
 
 :host([submenu-open]) .menu-item--outline.menu-item--primary {
-    background-color: var(--menu-backs-primary-opaque-hover);
-    border-color: var(--menu-borders-primary-default);
-    color: var(--menu-text-primary-opaque-hover);
+    background-color: var(--uds-menu-backs-primary-opaque-hover);
+    border-color: var(--uds-menu-borders-primary-default);
+    color: var(--uds-menu-text-primary-opaque-hover);
 }
 
 /* Outline - Secondary */
 
 .menu-item--outline.menu-item--secondary {
     background-color: transparent;
-    color: var(--menu-text-secondary-opaque-default);
+    color: var(--uds-menu-text-secondary-opaque-default);
 }
 
 .menu-item--outline.menu-item--secondary:hover {
-    background-color: var(--menu-backs-secondary-opaque-hover);
-    border-color: var(--menu-borders-secondary-default);
-    color: var(--menu-text-secondary-opaque-hover);
+    background-color: var(--uds-menu-backs-secondary-opaque-hover);
+    border-color: var(--uds-menu-borders-secondary-default);
+    color: var(--uds-menu-text-secondary-opaque-hover);
 }
 
 .menu-item--outline.menu-item--secondary:active,
 .menu-item--outline.menu-item--secondary.active {
-    background-color: var(--menu-backs-secondary-opaque-pressed);
-    border-color: var(--menu-borders-secondary-default);
-    color: var(--menu-text-secondary-opaque-pressed);
+    background-color: var(--uds-menu-backs-secondary-opaque-pressed);
+    border-color: var(--uds-menu-borders-secondary-default);
+    color: var(--uds-menu-text-secondary-opaque-pressed);
 }
 
 .menu-item--outline.menu-item--secondary[disabled] {
     background-color: transparent;
     border-color: transparent;
-    color: var(--menu-text-secondary-opaque-disabled);
+    color: var(--uds-menu-text-secondary-opaque-disabled);
 }
 
 :host([submenu-open]) .menu-item--outline.menu-item--secondary {
-    background-color: var(--menu-backs-secondary-opaque-hover);
-    border-color: var(--menu-borders-secondary-default);
-    color: var(--menu-text-secondary-opaque-hover);
+    background-color: var(--uds-menu-backs-secondary-opaque-hover);
+    border-color: var(--uds-menu-borders-secondary-default);
+    color: var(--uds-menu-text-secondary-opaque-hover);
 }
 
 /* Outline - Danger */
 
 .menu-item--outline.menu-item--danger {
     background-color: transparent;
-    color: var(--menu-text-danger-opaque-default);
+    color: var(--uds-menu-text-danger-opaque-default);
 }
 
 .menu-item--outline.menu-item--danger:hover {
-    background-color: var(--menu-backs-danger-opaque-hover);
-    border-color: var(--menu-borders-danger-default);
-    color: var(--menu-text-danger-opaque-hover);
+    background-color: var(--uds-menu-backs-danger-opaque-hover);
+    border-color: var(--uds-menu-borders-danger-default);
+    color: var(--uds-menu-text-danger-opaque-hover);
 }
 
 .menu-item--outline.menu-item--danger:active,
 .menu-item--outline.menu-item--danger.active {
-    background-color: var(--menu-backs-danger-opaque-pressed);
-    border-color: var(--menu-borders-danger-default);
-    color: var(--menu-text-danger-opaque-pressed);
+    background-color: var(--uds-menu-backs-danger-opaque-pressed);
+    border-color: var(--uds-menu-borders-danger-default);
+    color: var(--uds-menu-text-danger-opaque-pressed);
 }
 
 .menu-item--outline.menu-item--danger[disabled] {
     background-color: transparent;
     border-color: transparent;
-    color: var(--menu-text-danger-opaque-disabled);
+    color: var(--uds-menu-text-danger-opaque-disabled);
 }
 
 :host([submenu-open]) .menu-item--outline.menu-item--danger {
-    background-color: var(--menu-backs-danger-opaque-hover);
-    border-color: var(--menu-borders-danger-default);
-    color: var(--menu-text-danger-opaque-hover);
+    background-color: var(--uds-menu-backs-danger-opaque-hover);
+    border-color: var(--uds-menu-borders-danger-default);
+    color: var(--uds-menu-text-danger-opaque-hover);
 }
 
 /* Ghost - Primary */
 
 .menu-item--ghost.menu-item--primary {
     background-color: transparent;
-    color: var(--menu-text-primary-opaque-default);
+    color: var(--uds-menu-text-primary-opaque-default);
 }
 
 .menu-item--ghost.menu-item--primary:hover {
-    background-color: var(--menu-backs-primary-opaque-hover);
-    color: var(--menu-text-primary-opaque-hover);
+    background-color: var(--uds-menu-backs-primary-opaque-hover);
+    color: var(--uds-menu-text-primary-opaque-hover);
 }
 
 .menu-item--ghost.menu-item--primary:active,
 .menu-item--ghost.menu-item--primary.active {
-    background-color: var(--menu-backs-primary-opaque-pressed);
-    color: var(--menu-text-primary-opaque-pressed);
+    background-color: var(--uds-menu-backs-primary-opaque-pressed);
+    color: var(--uds-menu-text-primary-opaque-pressed);
 }
 
 .menu-item--ghost.menu-item--primary[disabled] {
     background-color: transparent;
-    color: var(--menu-text-primary-opaque-disabled);
+    color: var(--uds-menu-text-primary-opaque-disabled);
 }
 
 :host([submenu-open]) .menu-item--ghost.menu-item--primary {
-    background-color: var(--menu-backs-primary-opaque-hover);
-    color: var(--menu-text-primary-opaque-hover);
+    background-color: var(--uds-menu-backs-primary-opaque-hover);
+    color: var(--uds-menu-text-primary-opaque-hover);
 }
 
 /* Ghost - Secondary */
 
 .menu-item--ghost.menu-item--secondary {
     background-color: transparent;
-    color: var(--menu-text-secondary-opaque-default);
+    color: var(--uds-menu-text-secondary-opaque-default);
 }
 
 .menu-item--ghost.menu-item--secondary:hover {
-    background-color: var(--menu-backs-secondary-opaque-hover);
-    color: var(--menu-text-secondary-opaque-hover);
+    background-color: var(--uds-menu-backs-secondary-opaque-hover);
+    color: var(--uds-menu-text-secondary-opaque-hover);
 }
 
 .menu-item--ghost.menu-item--secondary:active,
 .menu-item--ghost.menu-item--secondary.active {
-    background-color: var(--menu-backs-secondary-opaque-pressed);
-    color: var(--menu-text-secondary-opaque-pressed);
+    background-color: var(--uds-menu-backs-secondary-opaque-pressed);
+    color: var(--uds-menu-text-secondary-opaque-pressed);
 }
 
 .menu-item--ghost.menu-item--secondary[disabled] {
     background-color: transparent;
-    color: var(--menu-text-secondary-opaque-disabled);
+    color: var(--uds-menu-text-secondary-opaque-disabled);
 }
 
 :host([submenu-open]) .menu-item--ghost.menu-item--secondary {
-    background-color: var(--menu-backs-secondary-opaque-hover);
-    color: var(--menu-text-secondary-opaque-hover);
+    background-color: var(--uds-menu-backs-secondary-opaque-hover);
+    color: var(--uds-menu-text-secondary-opaque-hover);
 }
 
 /* Ghost - Danger */
 
 .menu-item--ghost.menu-item--danger {
     background-color: transparent;
-    color: var(--menu-text-danger-opaque-default);
+    color: var(--uds-menu-text-danger-opaque-default);
 }
 
 .menu-item--ghost.menu-item--danger:hover {
-    background-color: var(--menu-backs-danger-opaque-hover);
-    color: var(--menu-text-danger-opaque-hover);
+    background-color: var(--uds-menu-backs-danger-opaque-hover);
+    color: var(--uds-menu-text-danger-opaque-hover);
 }
 
 .menu-item--ghost.menu-item--danger:active,
 .menu-item--ghost.menu-item--danger.active {
-    background-color: var(--menu-backs-danger-opaque-pressed);
-    color: var(--menu-text-danger-opaque-pressed);
+    background-color: var(--uds-menu-backs-danger-opaque-pressed);
+    color: var(--uds-menu-text-danger-opaque-pressed);
 }
 
 .menu-item--ghost.menu-item--danger[disabled] {
     background-color: transparent;
-    color: var(--menu-text-danger-opaque-disabled);
+    color: var(--uds-menu-text-danger-opaque-disabled);
 }
 
 :host([submenu-open]) .menu-item--ghost.menu-item--danger {
-    background-color: var(--menu-backs-danger-opaque-hover);
-    color: var(--menu-text-danger-opaque-hover);
+    background-color: var(--uds-menu-backs-danger-opaque-hover);
+    color: var(--uds-menu-text-danger-opaque-hover);
 }
 
 /* Text - Common */
@@ -415,70 +415,70 @@
 /* Text - Primary */
 
 .menu-item--text.menu-item--primary {
-    color: var(--menu-text-primary-opaque-default);
+    color: var(--uds-menu-text-primary-opaque-default);
 }
 
 .menu-item--text.menu-item--primary:hover {
-    color: var(--menu-text-primary-opaque-hover);
+    color: var(--uds-menu-text-primary-opaque-hover);
 }
 
 .menu-item--text.menu-item--primary:active,
 .menu-item--text.menu-item--primary.active {
-    color: var(--menu-text-primary-opaque-pressed);
+    color: var(--uds-menu-text-primary-opaque-pressed);
 }
 
 .menu-item--text.menu-item--primary[disabled] {
-    color: var(--menu-text-primary-opaque-disabled);
+    color: var(--uds-menu-text-primary-opaque-disabled);
 }
 
 :host([submenu-open]) .menu-item--text.menu-item--primary {
-    color: var(--menu-text-primary-opaque-hover);
+    color: var(--uds-menu-text-primary-opaque-hover);
 }
 
 /* Text - Secondary */
 
 .menu-item--text.menu-item--secondary {
-    color: var(--menu-text-secondary-opaque-default);
+    color: var(--uds-menu-text-secondary-opaque-default);
 }
 
 .menu-item--text.menu-item--secondary:hover {
-    color: var(--menu-text-secondary-opaque-hover);
+    color: var(--uds-menu-text-secondary-opaque-hover);
 }
 
 .menu-item--text.menu-item--secondary:active,
 .menu-item--text.menu-item--secondary.active {
-    color: var(--menu-text-secondary-opaque-pressed);
+    color: var(--uds-menu-text-secondary-opaque-pressed);
 }
 
 .menu-item--text.menu-item--secondary[disabled] {
-    color: var(--menu-text-secondary-opaque-disabled);
+    color: var(--uds-menu-text-secondary-opaque-disabled);
 }
 
 :host([submenu-open]) .menu-item--text.menu-item--secondary {
-    color: var(--menu-text-secondary-opaque-hover);
+    color: var(--uds-menu-text-secondary-opaque-hover);
 }
 
 /* Text - Danger */
 
 .menu-item--text.menu-item--danger {
-    color: var(--menu-text-danger-opaque-default);
+    color: var(--uds-menu-text-danger-opaque-default);
 }
 
 .menu-item--text.menu-item--danger:hover {
-    color: var(--menu-text-danger-opaque-hover);
+    color: var(--uds-menu-text-danger-opaque-hover);
 }
 
 .menu-item--text.menu-item--danger:active,
 .menu-item--text.menu-item--danger.active {
-    color: var(--menu-text-danger-opaque-pressed);
+    color: var(--uds-menu-text-danger-opaque-pressed);
 }
 
 .menu-item--text.menu-item--danger[disabled] {
-    color: var(--menu-text-danger-opaque-disabled);
+    color: var(--uds-menu-text-danger-opaque-disabled);
 }
 
 :host([submenu-open]) .menu-item--text.menu-item--danger {
-    color: var(--menu-text-danger-opaque-hover);
+    color: var(--uds-menu-text-danger-opaque-hover);
 }
 
 
@@ -548,87 +548,87 @@
 
 .menu-item--primary.menu-item--filled .checkmark::after,
 .menu-item--primary.menu-item--filled .chevron::before {
-    background-color: var(--menu-text-primary-default);
+    background-color: var(--uds-menu-text-primary-default);
 }
 
 .menu-item--primary.menu-item--filled:hover .checkmark::after,
 .menu-item--primary.menu-item--filled:hover .chevron::before {
-    background-color: var(--menu-text-primary-hover);
+    background-color: var(--uds-menu-text-primary-hover);
 }
 
 .menu-item--primary.menu-item--filled:active .checkmark::after,
 .menu-item--primary.menu-item--filled.active .checkmark::after,
 .menu-item--primary.menu-item--filled:active .chevron::before,
 .menu-item--primary.menu-item--filled.active .chevron::before {
-    background-color: var(--menu-text-primary-pressed);
+    background-color: var(--uds-menu-text-primary-pressed);
 }
 
 .menu-item--primary.menu-item--filled[disabled] .checkmark::after,
 .menu-item--primary.menu-item--filled[disabled] .chevron::before {
-    background-color: var(--menu-text-primary-disabled);
+    background-color: var(--uds-menu-text-primary-disabled);
 }
 
 :host([submenu-open]) .menu-item--primary.menu-item--filled .checkmark::after,
 :host([submenu-open]) .menu-item--primary.menu-item--filled .chevron::before {
-    background-color: var(--menu-text-primary-hover);
+    background-color: var(--uds-menu-text-primary-hover);
 }
 
 /* Filled - Secondary */
 
 .menu-item--secondary.menu-item--filled .checkmark::after,
 .menu-item--secondary.menu-item--filled .chevron::before {
-    background-color: var(--menu-text-secondary-default);
+    background-color: var(--uds-menu-text-secondary-default);
 }
 
 .menu-item--secondary.menu-item--filled:hover .checkmark::after,
 .menu-item--secondary.menu-item--filled:hover .chevron::before {
-    background-color: var(--menu-text-secondary-hover);
+    background-color: var(--uds-menu-text-secondary-hover);
 }
 
 .menu-item--secondary.menu-item--filled:active .checkmark::after,
 .menu-item--secondary.menu-item--filled.active .checkmark::after,
 .menu-item--secondary.menu-item--filled:active .chevron::before,
 .menu-item--secondary.menu-item--filled.active .chevron::before {
-    background-color: var(--menu-text-secondary-pressed);
+    background-color: var(--uds-menu-text-secondary-pressed);
 }
 
 .menu-item--secondary.menu-item--filled[disabled] .checkmark::after,
 .menu-item--secondary.menu-item--filled[disabled] .chevron::before {
-    background-color: var(--menu-text-secondary-disabled);
+    background-color: var(--uds-menu-text-secondary-disabled);
 }
 
 :host([submenu-open]) .menu-item--secondary.menu-item--filled .checkmark::after,
 :host([submenu-open]) .menu-item--secondary.menu-item--filled .chevron::before {
-    background-color: var(--menu-text-secondary-hover);
+    background-color: var(--uds-menu-text-secondary-hover);
 }
 
 /* Filled - Danger */
 
 .menu-item--danger.menu-item--filled .checkmark::after,
 .menu-item--danger.menu-item--filled .chevron::before {
-    background-color: var(--menu-text-danger-default);
+    background-color: var(--uds-menu-text-danger-default);
 }
 
 .menu-item--danger.menu-item--filled:hover .checkmark::after,
 .menu-item--danger.menu-item--filled:hover .chevron::before {
-    background-color: var(--menu-text-danger-hover);
+    background-color: var(--uds-menu-text-danger-hover);
 }
 
 .menu-item--danger.menu-item--filled:active .checkmark::after,
 .menu-item--danger.menu-item--filled.active .checkmark::after,
 .menu-item--danger.menu-item--filled:active .chevron::before,
 .menu-item--danger.menu-item--filled.active .chevron::before {
-    background-color: var(--menu-text-danger-pressed);
+    background-color: var(--uds-menu-text-danger-pressed);
 }
 
 .menu-item--danger.menu-item--filled[disabled] .checkmark::after,
 .menu-item--danger.menu-item--filled[disabled] .chevron::before {
-    background-color: var(--menu-text-danger-disabled);
+    background-color: var(--uds-menu-text-danger-disabled);
 }
 
 :host([submenu-open]) .menu-item--danger.menu-item--filled .checkmark::after,
 :host([submenu-open]) .menu-item--danger.menu-item--filled .chevron::before {
-    background-color: var(--menu-text-danger-hover);
+    background-color: var(--uds-menu-text-danger-hover);
 }
 
 /* Outline / Ghost / Text - Primary */
@@ -639,7 +639,7 @@
 .menu-item--primary.menu-item--outline .chevron::before,
 .menu-item--primary.menu-item--ghost .chevron::before,
 .menu-item--primary.menu-item--text .chevron::before {
-    background-color: var(--menu-text-primary-opaque-default);
+    background-color: var(--uds-menu-text-primary-opaque-default);
 }
 
 .menu-item--primary.menu-item--outline:hover .checkmark::after,
@@ -648,7 +648,7 @@
 .menu-item--primary.menu-item--outline:hover .chevron::before,
 .menu-item--primary.menu-item--ghost:hover .chevron::before,
 .menu-item--primary.menu-item--text:hover .chevron::before {
-    background-color: var(--menu-text-primary-opaque-hover);
+    background-color: var(--uds-menu-text-primary-opaque-hover);
 }
 
 .menu-item--primary.menu-item--outline:active .checkmark::after,
@@ -663,7 +663,7 @@
 .menu-item--primary.menu-item--outline.active .chevron::before,
 .menu-item--primary.menu-item--ghost.active .chevron::before,
 .menu-item--primary.menu-item--text.active .chevron::before {
-    background-color: var(--menu-text-primary-opaque-hover);
+    background-color: var(--uds-menu-text-primary-opaque-hover);
 }
 
 .menu-item--primary.menu-item--outline[disabled] .checkmark::after,
@@ -672,7 +672,7 @@
 .menu-item--primary.menu-item--outline[disabled] .chevron::before,
 .menu-item--primary.menu-item--ghost[disabled] .chevron::before,
 .menu-item--primary.menu-item--text[disabled] .chevron::before {
-    background-color: var(--menu-text-primary-opaque-disabled);
+    background-color: var(--uds-menu-text-primary-opaque-disabled);
 }
 
 :host([submenu-open]) .menu-item--primary.menu-item--outline .checkmark::after,
@@ -681,7 +681,7 @@
 :host([submenu-open]) .menu-item--primary.menu-item--outline .chevron::before,
 :host([submenu-open]) .menu-item--primary.menu-item--ghost .chevron::before,
 :host([submenu-open]) .menu-item--primary.menu-item--text .chevron::before {
-    background-color: var(--menu-text-primary-opaque-hover);
+    background-color: var(--uds-menu-text-primary-opaque-hover);
 }
 
 /* Outline / Ghost / Text - Secondary */
@@ -692,7 +692,7 @@
 .menu-item--secondary.menu-item--outline .chevron::before,
 .menu-item--secondary.menu-item--ghost .chevron::before,
 .menu-item--secondary.menu-item--text .chevron::before {
-    background-color: var(--menu-text-secondary-opaque-default);
+    background-color: var(--uds-menu-text-secondary-opaque-default);
 }
 
 .menu-item--secondary.menu-item--outline:hover .checkmark::after,
@@ -701,7 +701,7 @@
 .menu-item--secondary.menu-item--outline:hover .chevron::before,
 .menu-item--secondary.menu-item--ghost:hover .chevron::before,
 .menu-item--secondary.menu-item--text:hover .chevron::before {
-    background-color: var(--menu-text-secondary-opaque-hover);
+    background-color: var(--uds-menu-text-secondary-opaque-hover);
 }
 
 .menu-item--secondary.menu-item--outline:active .checkmark::after,
@@ -716,7 +716,7 @@
 .menu-item--secondary.menu-item--outline.active .chevron::before,
 .menu-item--secondary.menu-item--ghost.active .chevron::before,
 .menu-item--secondary.menu-item--text.active .chevron::before {
-    background-color: var(--menu-text-secondary-opaque-pressed);
+    background-color: var(--uds-menu-text-secondary-opaque-pressed);
 }
 
 .menu-item--secondary.menu-item--outline[disabled] .checkmark::after,
@@ -725,7 +725,7 @@
 .menu-item--secondary.menu-item--outline[disabled] .chevron::before,
 .menu-item--secondary.menu-item--ghost[disabled] .chevron::before,
 .menu-item--secondary.menu-item--text[disabled] .chevron::before {
-    background-color: var(--menu-text-secondary-opaque-disabled);
+    background-color: var(--uds-menu-text-secondary-opaque-disabled);
 }
 
 :host([submenu-open]) .menu-item--secondary.menu-item--outline .checkmark::after,
@@ -734,7 +734,7 @@
 :host([submenu-open]) .menu-item--secondary.menu-item--outline .chevron::before,
 :host([submenu-open]) .menu-item--secondary.menu-item--ghost .chevron::before,
 :host([submenu-open]) .menu-item--secondary.menu-item--text .chevron::before {
-    background-color: var(--menu-text-secondary-opaque-hover);
+    background-color: var(--uds-menu-text-secondary-opaque-hover);
 }
 
 /* Outline / Ghost / Text - Danger */
@@ -745,7 +745,7 @@
 .menu-item--danger.menu-item--outline .chevron::before,
 .menu-item--danger.menu-item--ghost .chevron::before,
 .menu-item--danger.menu-item--text .chevron::before {
-    background-color: var(--menu-text-danger-opaque-default);
+    background-color: var(--uds-menu-text-danger-opaque-default);
 }
 
 .menu-item--danger.menu-item--outline:hover .checkmark::after,
@@ -754,7 +754,7 @@
 .menu-item--danger.menu-item--outline:hover .chevron::before,
 .menu-item--danger.menu-item--ghost:hover .chevron::before,
 .menu-item--danger.menu-item--text:hover .chevron::before {
-    background-color: var(--menu-text-danger-opaque-hover);
+    background-color: var(--uds-menu-text-danger-opaque-hover);
 }
 
 .menu-item--danger.menu-item--outline:active .checkmark::after,
@@ -769,7 +769,7 @@
 .menu-item--danger.menu-item--outline.active .chevron::before,
 .menu-item--danger.menu-item--ghost.active .chevron::before,
 .menu-item--danger.menu-item--text.active .chevron::before {
-    background-color: var(--menu-text-danger-opaque-pressed);
+    background-color: var(--uds-menu-text-danger-opaque-pressed);
 }
 
 .menu-item--danger.menu-item--outline[disabled] .checkmark::after,
@@ -778,7 +778,7 @@
 .menu-item--danger.menu-item--outline[disabled] .chevron::before,
 .menu-item--danger.menu-item--ghost[disabled] .chevron::before,
 .menu-item--danger.menu-item--text[disabled] .chevron::before {
-    background-color: var(--menu-text-danger-opaque-disabled);
+    background-color: var(--uds-menu-text-danger-opaque-disabled);
 }
 
 :host([submenu-open]) .menu-item--danger.menu-item--outline .checkmark::after,
@@ -787,5 +787,5 @@
 :host([submenu-open]) .menu-item--danger.menu-item--outline .chevron::before,
 :host([submenu-open]) .menu-item--danger.menu-item--ghost .chevron::before,
 :host([submenu-open]) .menu-item--danger.menu-item--text .chevron::before {
-    background-color: var(--menu-text-danger-opaque-hover);
+    background-color: var(--uds-menu-text-danger-opaque-hover);
 }

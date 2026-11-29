@@ -48,7 +48,7 @@
         width: 640px;
         padding: 16px 20px 24px 20px;
         border-radius: 12px;
-        background: var(--general-backs-main);
+        background: var(--uds-general-backs-main);
         box-shadow: 0 10px 40px 0 rgba(0, 0, 0, 0.2);
     }
 

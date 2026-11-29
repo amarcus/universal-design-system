@@ -13,11 +13,11 @@
     white-space: nowrap;
     gap: 0;
     line-height: 1.2;
-    font-family: var(--font-sans);
-    font-size: var(--font-size-medium);
-    border-radius: var(--radius-medium);
-    padding: calc(var(--padding-medium) - 1px);
-    min-height: var(--height-medium);
+    font-family: var(--uds-font-sans);
+    font-size: var(--uds-font-size-medium);
+    border-radius: var(--uds-radius-medium);
+    padding: calc(var(--uds-padding-medium) - 1px);
+    min-height: var(--uds-height-medium);
     box-sizing: border-box;
     cursor: pointer;
     border: 1px solid transparent;
@@ -28,7 +28,7 @@
 }
 
 .list-item:focus-visible {
-    outline: 2px solid var(--focus-ring);
+    outline: 2px solid var(--uds-focus-ring);
     outline-offset: 1px;
 }
 
@@ -150,176 +150,176 @@
 
 .list-item--filled.list-item--primary {
     background-color: transparent;
-    color: var(--list-text-primary-default);
+    color: var(--uds-list-text-primary-default);
 }
 
 .list-item--filled.list-item--primary:hover {
-    background-color: var(--list-backs-primary-hover);
-    color: var(--list-text-primary-hover);
+    background-color: var(--uds-list-backs-primary-hover);
+    color: var(--uds-list-text-primary-hover);
 }
 
 .list-item--filled.list-item--primary:active,
 .list-item--filled.list-item--primary.active {
-    background-color: var(--list-backs-primary-pressed);
-    color: var(--list-text-primary-pressed);
+    background-color: var(--uds-list-backs-primary-pressed);
+    color: var(--uds-list-text-primary-pressed);
 }
 
 .list-item--filled.list-item--primary[disabled] {
     background-color: transparent;
-    color: var(--list-text-primary-disabled);
+    color: var(--uds-list-text-primary-disabled);
 }
 
 :host([sublist-open]) .list-item--filled.list-item--primary {
-    background-color: var(--list-backs-primary-hover);
-    color: var(--list-text-primary-hover);
+    background-color: var(--uds-list-backs-primary-hover);
+    color: var(--uds-list-text-primary-hover);
 }
 
 /* Filled - Secondary */
 
 .list-item--filled.list-item--secondary {
     background-color: transparent;
-    color: var(--list-text-secondary-default);
+    color: var(--uds-list-text-secondary-default);
 }
 
 .list-item--filled.list-item--secondary:hover {
-    background-color: var(--list-backs-secondary-hover);
-    color: var(--list-text-secondary-hover);
+    background-color: var(--uds-list-backs-secondary-hover);
+    color: var(--uds-list-text-secondary-hover);
 }
 
 .list-item--filled.list-item--secondary:active,
 .list-item--filled.list-item--secondary.active {
-    background-color: var(--list-backs-secondary-pressed);
-    color: var(--list-text-secondary-pressed);
+    background-color: var(--uds-list-backs-secondary-pressed);
+    color: var(--uds-list-text-secondary-pressed);
 }
 
 .list-item--filled.list-item--secondary[disabled] {
     background-color: transparent;
-    color: var(--list-text-secondary-disabled);
+    color: var(--uds-list-text-secondary-disabled);
 }
 
 :host([sublist-open]) .list-item--filled.list-item--secondary {
-    background-color: var(--list-backs-secondary-hover);
-    color: var(--list-text-secondary-hover);
+    background-color: var(--uds-list-backs-secondary-hover);
+    color: var(--uds-list-text-secondary-hover);
 }
 
 /* Outlined - Primary */
 
 .list-item--outline.list-item--primary {
     background-color: transparent;
-    color: var(--list-text-primary-opaque-default);
+    color: var(--uds-list-text-primary-opaque-default);
 }
 
 .list-item--outline.list-item--primary:hover {
-    background-color: var(--list-backs-primary-opaque-hover);
-    border-color: var(--list-borders-primary-default);
-    color: var(--list-text-primary-opaque-hover);
+    background-color: var(--uds-list-backs-primary-opaque-hover);
+    border-color: var(--uds-list-borders-primary-default);
+    color: var(--uds-list-text-primary-opaque-hover);
 }
 
 .list-item--outline.list-item--primary:active,
 .list-item--outline.list-item--primary.active {
-    background-color: var(--list-backs-primary-opaque-pressed);
-    border-color: var(--list-borders-primary-default);
-    color: var(--list-text-primary-opaque-pressed);
+    background-color: var(--uds-list-backs-primary-opaque-pressed);
+    border-color: var(--uds-list-borders-primary-default);
+    color: var(--uds-list-text-primary-opaque-pressed);
 }
 
 .list-item--outline.list-item--primary[disabled] {
     background-color: transparent;
     border-color: transparent;
-    color: var(--list-text-primary-opaque-disabled);
+    color: var(--uds-list-text-primary-opaque-disabled);
 }
 
 :host([sublist-open]) .list-item--outline.list-item--primary {
-    background-color: var(--list-backs-primary-opaque-hover);
-    border-color: var(--list-borders-primary-default);
-    color: var(--list-text-primary-opaque-hover);
+    background-color: var(--uds-list-backs-primary-opaque-hover);
+    border-color: var(--uds-list-borders-primary-default);
+    color: var(--uds-list-text-primary-opaque-hover);
 }
 
 /* Outline - Secondary */
 
 .list-item--outline.list-item--secondary {
     background-color: transparent;
-    color: var(--list-text-secondary-opaque-default);
+    color: var(--uds-list-text-secondary-opaque-default);
 }
 
 .list-item--outline.list-item--secondary:hover {
-    background-color: var(--list-backs-secondary-opaque-hover);
-    border-color: var(--list-borders-secondary-default);
-    color: var(--list-text-secondary-opaque-hover);
+    background-color: var(--uds-list-backs-secondary-opaque-hover);
+    border-color: var(--uds-list-borders-secondary-default);
+    color: var(--uds-list-text-secondary-opaque-hover);
 }
 
 .list-item--outline.list-item--secondary:active,
 .list-item--outline.list-item--secondary.active {
-    background-color: var(--list-backs-secondary-opaque-pressed);
-    border-color: var(--list-borders-secondary-default);
-    color: var(--list-text-secondary-opaque-pressed);
+    background-color: var(--uds-list-backs-secondary-opaque-pressed);
+    border-color: var(--uds-list-borders-secondary-default);
+    color: var(--uds-list-text-secondary-opaque-pressed);
 }
 
 .list-item--outline.list-item--secondary[disabled] {
     background-color: transparent;
     border-color: transparent;
-    color: var(--list-text-secondary-opaque-disabled);
+    color: var(--uds-list-text-secondary-opaque-disabled);
 }
 
 :host([sublist-open]) .list-item--outline.list-item--secondary {
-    background-color: var(--list-backs-secondary-opaque-hover);
-    border-color: var(--list-borders-secondary-default);
-    color: var(--list-text-secondary-opaque-hover);
+    background-color: var(--uds-list-backs-secondary-opaque-hover);
+    border-color: var(--uds-list-borders-secondary-default);
+    color: var(--uds-list-text-secondary-opaque-hover);
 }
 
 /* Ghost - Primary */
 
 .list-item--ghost.list-item--primary {
     background-color: transparent;
-    color: var(--list-text-primary-opaque-default);
+    color: var(--uds-list-text-primary-opaque-default);
 }
 
 .list-item--ghost.list-item--primary:hover {
-    background-color: var(--list-backs-primary-opaque-hover);
-    color: var(--list-text-primary-opaque-hover);
+    background-color: var(--uds-list-backs-primary-opaque-hover);
+    color: var(--uds-list-text-primary-opaque-hover);
 }
 
 .list-item--ghost.list-item--primary:active,
 .list-item--ghost.list-item--primary.active {
-    background-color: var(--list-backs-primary-opaque-pressed);
-    color: var(--list-text-primary-opaque-pressed);
+    background-color: var(--uds-list-backs-primary-opaque-pressed);
+    color: var(--uds-list-text-primary-opaque-pressed);
 }
 
 .list-item--ghost.list-item--primary[disabled] {
     background-color: transparent;
-    color: var(--list-text-primary-opaque-disabled);
+    color: var(--uds-list-text-primary-opaque-disabled);
 }
 
 :host([sublist-open]) .list-item--ghost.list-item--primary {
-    background-color: var(--list-backs-primary-opaque-hover);
-    color: var(--list-text-primary-opaque-hover);
+    background-color: var(--uds-list-backs-primary-opaque-hover);
+    color: var(--uds-list-text-primary-opaque-hover);
 }
 
 /* Ghost - Secondary */
 
 .list-item--ghost.list-item--secondary {
     background-color: transparent;
-    color: var(--list-text-secondary-opaque-default);
+    color: var(--uds-list-text-secondary-opaque-default);
 }
 
 .list-item--ghost.list-item--secondary:hover {
-    background-color: var(--list-backs-secondary-opaque-hover);
-    color: var(--list-text-secondary-opaque-hover);
+    background-color: var(--uds-list-backs-secondary-opaque-hover);
+    color: var(--uds-list-text-secondary-opaque-hover);
 }
 
 .list-item--ghost.list-item--secondary:active,
 .list-item--ghost.list-item--secondary.active {
-    background-color: var(--list-backs-secondary-opaque-pressed);
-    color: var(--list-text-secondary-opaque-pressed);
+    background-color: var(--uds-list-backs-secondary-opaque-pressed);
+    color: var(--uds-list-text-secondary-opaque-pressed);
 }
 
 .list-item--ghost.list-item--secondary[disabled] {
     background-color: transparent;
-    color: var(--list-text-secondary-opaque-disabled);
+    color: var(--uds-list-text-secondary-opaque-disabled);
 }
 
 :host([sublist-open]) .list-item--ghost.list-item--secondary {
-    background-color: var(--list-backs-secondary-opaque-hover);
-    color: var(--list-text-secondary-opaque-hover);
+    background-color: var(--uds-list-backs-secondary-opaque-hover);
+    color: var(--uds-list-text-secondary-opaque-hover);
 }
 
 /* Text - Common */
@@ -332,47 +332,47 @@
 /* Text - Primary */
 
 .list-item--text.list-item--primary {
-    color: var(--list-text-primary-opaque-default);
+    color: var(--uds-list-text-primary-opaque-default);
 }
 
 .list-item--text.list-item--primary:hover {
-    color: var(--list-text-primary-opaque-hover);
+    color: var(--uds-list-text-primary-opaque-hover);
 }
 
 .list-item--text.list-item--primary:active,
 .list-item--text.list-item--primary.active {
-    color: var(--list-text-primary-opaque-pressed);
+    color: var(--uds-list-text-primary-opaque-pressed);
 }
 
 .list-item--text.list-item--primary[disabled] {
-    color: var(--list-text-primary-opaque-disabled);
+    color: var(--uds-list-text-primary-opaque-disabled);
 }
 
 :host([sublist-open]) .list-item--text.list-item--primary {
-    color: var(--list-text-primary-opaque-hover);
+    color: var(--uds-list-text-primary-opaque-hover);
 }
 
 /* Text - Secondary */
 
 .list-item--text.list-item--secondary {
-    color: var(--list-text-secondary-opaque-default);
+    color: var(--uds-list-text-secondary-opaque-default);
 }
 
 .list-item--text.list-item--secondary:hover {
-    color: var(--list-text-secondary-opaque-hover);
+    color: var(--uds-list-text-secondary-opaque-hover);
 }
 
 .list-item--text.list-item--secondary:active,
 .list-item--text.list-item--secondary.active {
-    color: var(--list-text-secondary-opaque-pressed);
+    color: var(--uds-list-text-secondary-opaque-pressed);
 }
 
 .list-item--text.list-item--secondary[disabled] {
-    color: var(--list-text-secondary-opaque-disabled);
+    color: var(--uds-list-text-secondary-opaque-disabled);
 }
 
 :host([sublist-open]) .list-item--text.list-item--secondary {
-    color: var(--list-text-secondary-opaque-hover);
+    color: var(--uds-list-text-secondary-opaque-hover);
 }
 
 
@@ -460,58 +460,58 @@
 
 .list-item--primary.list-item--filled .checkmark::after,
 .list-item--primary.list-item--filled .chevron::before {
-    background-color: var(--list-text-primary-default);
+    background-color: var(--uds-list-text-primary-default);
 }
 
 .list-item--primary.list-item--filled:hover .checkmark::after,
 .list-item--primary.list-item--filled:hover .chevron::before {
-    background-color: var(--list-text-primary-hover);
+    background-color: var(--uds-list-text-primary-hover);
 }
 
 .list-item--primary.list-item--filled:active .checkmark::after,
 .list-item--primary.list-item--filled.active .checkmark::after,
 .list-item--primary.list-item--filled:active .chevron::before,
 .list-item--primary.list-item--filled.active .chevron::before {
-    background-color: var(--list-text-primary-pressed);
+    background-color: var(--uds-list-text-primary-pressed);
 }
 
 .list-item--primary.list-item--filled[disabled] .checkmark::after,
 .list-item--primary.list-item--filled[disabled] .chevron::before {
-    background-color: var(--list-text-primary-disabled);
+    background-color: var(--uds-list-text-primary-disabled);
 }
 
 :host([sublist-open]) .list-item--primary.list-item--filled .checkmark::after,
 :host([sublist-open]) .list-item--primary.list-item--filled .chevron::before {
-    background-color: var(--list-text-primary-hover);
+    background-color: var(--uds-list-text-primary-hover);
 }
 
 /* Filled - Secondary */
 
 .list-item--secondary.list-item--filled .checkmark::after,
 .list-item--secondary.list-item--filled .chevron::before {
-    background-color: var(--list-text-secondary-default);
+    background-color: var(--uds-list-text-secondary-default);
 }
 
 .list-item--secondary.list-item--filled:hover .checkmark::after,
 .list-item--secondary.list-item--filled:hover .chevron::before {
-    background-color: var(--list-text-secondary-hover);
+    background-color: var(--uds-list-text-secondary-hover);
 }
 
 .list-item--secondary.list-item--filled:active .checkmark::after,
 .list-item--secondary.list-item--filled.active .checkmark::after,
 .list-item--secondary.list-item--filled:active .chevron::before,
 .list-item--secondary.list-item--filled.active .chevron::before {
-    background-color: var(--list-text-secondary-pressed);
+    background-color: var(--uds-list-text-secondary-pressed);
 }
 
 .list-item--secondary.list-item--filled[disabled] .checkmark::after,
 .list-item--secondary.list-item--filled[disabled] .chevron::before {
-    background-color: var(--list-text-secondary-disabled);
+    background-color: var(--uds-list-text-secondary-disabled);
 }
 
 :host([sublist-open]) .list-item--secondary.list-item--filled .checkmark::after,
 :host([sublist-open]) .list-item--secondary.list-item--filled .chevron::before {
-    background-color: var(--list-text-secondary-hover);
+    background-color: var(--uds-list-text-secondary-hover);
 }
 
 /* Outline / Ghost / Text - Primary */
@@ -522,7 +522,7 @@
 .list-item--primary.list-item--outline .chevron::before,
 .list-item--primary.list-item--ghost .chevron::before,
 .list-item--primary.list-item--text .chevron::before {
-    background-color: var(--list-text-primary-opaque-default);
+    background-color: var(--uds-list-text-primary-opaque-default);
 }
 
 .list-item--primary.list-item--outline:hover .checkmark::after,
@@ -531,7 +531,7 @@
 .list-item--primary.list-item--outline:hover .chevron::before,
 .list-item--primary.list-item--ghost:hover .chevron::before,
 .list-item--primary.list-item--text:hover .chevron::before {
-    background-color: var(--list-text-primary-opaque-hover);
+    background-color: var(--uds-list-text-primary-opaque-hover);
 }
 
 .list-item--primary.list-item--outline:active .checkmark::after,
@@ -546,7 +546,7 @@
 .list-item--primary.list-item--outline.active .chevron::before,
 .list-item--primary.list-item--ghost.active .chevron::before,
 .list-item--primary.list-item--text.active .chevron::before {
-    background-color: var(--list-text-primary-opaque-hover);
+    background-color: var(--uds-list-text-primary-opaque-hover);
 }
 
 .list-item--primary.list-item--outline[disabled] .checkmark::after,
@@ -555,7 +555,7 @@
 .list-item--primary.list-item--outline[disabled] .chevron::before,
 .list-item--primary.list-item--ghost[disabled] .chevron::before,
 .list-item--primary.list-item--text[disabled] .chevron::before {
-    background-color: var(--list-text-primary-opaque-disabled);
+    background-color: var(--uds-list-text-primary-opaque-disabled);
 }
 
 :host([sublist-open]) .list-item--primary.list-item--outline .checkmark::after,
@@ -564,7 +564,7 @@
 :host([sublist-open]) .list-item--primary.list-item--outline .chevron::before,
 :host([sublist-open]) .list-item--primary.list-item--ghost .chevron::before,
 :host([sublist-open]) .list-item--primary.list-item--text .chevron::before {
-    background-color: var(--list-text-primary-opaque-hover);
+    background-color: var(--uds-list-text-primary-opaque-hover);
 }
 
 /* Outline / Ghost / Text - Secondary */
@@ -575,7 +575,7 @@
 .list-item--secondary.list-item--outline .chevron::before,
 .list-item--secondary.list-item--ghost .chevron::before,
 .list-item--secondary.list-item--text .chevron::before {
-    background-color: var(--list-text-secondary-opaque-default);
+    background-color: var(--uds-list-text-secondary-opaque-default);
 }
 
 .list-item--secondary.list-item--outline:hover .checkmark::after,
@@ -584,7 +584,7 @@
 .list-item--secondary.list-item--outline:hover .chevron::before,
 .list-item--secondary.list-item--ghost:hover .chevron::before,
 .list-item--secondary.list-item--text:hover .chevron::before {
-    background-color: var(--list-text-secondary-opaque-hover);
+    background-color: var(--uds-list-text-secondary-opaque-hover);
 }
 
 .list-item--secondary.list-item--outline:active .checkmark::after,
@@ -599,7 +599,7 @@
 .list-item--secondary.list-item--outline.active .chevron::before,
 .list-item--secondary.list-item--ghost.active .chevron::before,
 .list-item--secondary.list-item--text.active .chevron::before {
-    background-color: var(--list-text-secondary-opaque-pressed);
+    background-color: var(--uds-list-text-secondary-opaque-pressed);
 }
 
 .list-item--secondary.list-item--outline[disabled] .checkmark::after,
@@ -608,7 +608,7 @@
 .list-item--secondary.list-item--outline[disabled] .chevron::before,
 .list-item--secondary.list-item--ghost[disabled] .chevron::before,
 .list-item--secondary.list-item--text[disabled] .chevron::before {
-    background-color: var(--list-text-secondary-opaque-disabled);
+    background-color: var(--uds-list-text-secondary-opaque-disabled);
 }
 
 :host([sublist-open]) .list-item--secondary.list-item--outline .checkmark::after,
@@ -617,7 +617,7 @@
 :host([sublist-open]) .list-item--secondary.list-item--outline .chevron::before,
 :host([sublist-open]) .list-item--secondary.list-item--ghost .chevron::before,
 :host([sublist-open]) .list-item--secondary.list-item--text .chevron::before {
-    background-color: var(--list-text-secondary-opaque-hover);
+    background-color: var(--uds-list-text-secondary-opaque-hover);
 }
 
 
@@ -629,13 +629,13 @@
 */
 
 :host-context(uds-list[mode="listbox-classic"]):host([selected]) .list-item--filled.list-item--primary {
-    background-color: var(--list-backs-primary-hover);
-    color: var(--list-text-primary-hover);
+    background-color: var(--uds-list-backs-primary-hover);
+    color: var(--uds-list-text-primary-hover);
 }
 
 :host-context(uds-list[mode="listbox-classic"]):host([selected]) .list-item--filled.list-item--secondary {
-    background-color: var(--list-backs-secondary-hover);
-    color: var(--list-text-secondary-hover);
+    background-color: var(--uds-list-backs-secondary-hover);
+    color: var(--uds-list-text-secondary-hover);
 }
 
 
@@ -648,18 +648,18 @@
 
 .button-1,
 .button-2 {
-    --button-text-primary-opaque-default: currentColor;
-    --button-text-primary-opaque-hover: currentColor;
-    --button-text-primary-opaque-pressed: currentColor;
-    --button-text-primary-opaque-disabled: currentColor;
+    --uds-button-text-primary-opaque-default: currentColor;
+    --uds-button-text-primary-opaque-hover: currentColor;
+    --uds-button-text-primary-opaque-pressed: currentColor;
+    --uds-button-text-primary-opaque-disabled: currentColor;
 
-    --button-text-secondary-opaque-default: currentColor;
-    --button-text-secondary-opaque-hover: currentColor;
-    --button-text-secondary-opaque-pressed: currentColor;
-    --button-text-secondary-opaque-disabled: currentColor;
+    --uds-button-text-secondary-opaque-default: currentColor;
+    --uds-button-text-secondary-opaque-hover: currentColor;
+    --uds-button-text-secondary-opaque-pressed: currentColor;
+    --uds-button-text-secondary-opaque-disabled: currentColor;
 
-    --button-text-danger-opaque-default: currentColor;
-    --button-text-danger-opaque-hover: currentColor;
-    --button-text-danger-opaque-pressed: currentColor;
-    --button-text-danger-opaque-disabled: currentColor;
+    --uds-button-text-danger-opaque-default: currentColor;
+    --uds-button-text-danger-opaque-hover: currentColor;
+    --uds-button-text-danger-opaque-pressed: currentColor;
+    --uds-button-text-danger-opaque-disabled: currentColor;
 }

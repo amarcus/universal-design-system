@@ -9,17 +9,17 @@
 .toggle {
     display: inline-flex;
     align-items: flex-start;
-    gap: var(--gap-tiny);
+    gap: var(--uds-gap-tiny);
     box-sizing: border-box;
-    font-family: var(--font-sans);
-    font-size: var(--font-size-medium);
+    font-family: var(--uds-font-sans);
+    font-size: var(--uds-font-size-medium);
     line-height: 1.2;
     cursor: pointer;
     user-select: none;
 }
 
 .toggle:focus-visible {
-    outline: 2px solid var(--focus-ring);
+    outline: 2px solid var(--uds-focus-ring);
     outline-offset: 1px;
 }
 
@@ -51,8 +51,8 @@
     display: inline-flex;
     width: 100%;
     flex: 0 0 auto;
-    margin: var(--padding-tiny) 0;
-    padding: var(--padding-tiny);
+    margin: var(--uds-padding-tiny) 0;
+    padding: var(--uds-padding-tiny);
     border-radius: 100px;
     box-sizing: border-box;
     transition: background-color 0.2s, opacity 0.2s;
@@ -67,7 +67,7 @@
 }
 
 .input:checked + .switch-wrapper .thumb {
-    background-color: var(--toggle-knobs-on-default);
+    background-color: var(--uds-toggle-knobs-on-default);
 }
 
 .content {
@@ -129,7 +129,7 @@
 
 .toggle--small .switch-wrapper {
     width: 28px;
-    height: var(--height-small);
+    height: var(--uds-height-small);
 }
 
 .toggle--small .switch {
@@ -146,25 +146,25 @@
 }
 
 .toggle--small .wrapper {
-    height: var(--height-small);
+    height: var(--uds-height-small);
 }
 
 .toggle--small .label {
-    padding: 0 var(--padding-tiny);
+    padding: 0 var(--uds-padding-tiny);
 }
 
 :host:has(.toggle--small) .description {
-    padding: 0 var(--padding-tiny);
-    margin-top: calc(-1 * var(--padding-tiny));
+    padding: 0 var(--uds-padding-tiny);
+    margin-top: calc(-1 * var(--uds-padding-tiny));
 }
 
 .toggle--small .counter {
-    margin-right: var(--padding-tiny);
+    margin-right: var(--uds-padding-tiny);
 }
 
 .toggle--medium .switch-wrapper {
     width: 36px;
-    height: var(--height-medium);
+    height: var(--uds-height-medium);
 }
 
 .toggle--medium .switch {
@@ -181,25 +181,25 @@
 }
 
 .toggle--medium .wrapper {
-    height: var(--height-medium);
+    height: var(--uds-height-medium);
 }
 
 .toggle--medium .label {
-    padding: 0 var(--padding-small);
+    padding: 0 var(--uds-padding-small);
 }
 
 :host:has(.toggle--medium) .description {
-    padding: 0 var(--padding-small);
-    margin-top: calc(-1 * var(--padding-small));
+    padding: 0 var(--uds-padding-small);
+    margin-top: calc(-1 * var(--uds-padding-small));
 }
 
 .toggle--medium .counter {
-    margin-right: var(--padding-small);
+    margin-right: var(--uds-padding-small);
 }
 
 .toggle--large .switch-wrapper {
     width: 44px;
-    height: var(--height-large);
+    height: var(--uds-height-large);
 }
 
 .toggle--large .switch {
@@ -216,122 +216,122 @@
 }
 
 .toggle--large .label {
-    padding: 0 var(--padding-small);
+    padding: 0 var(--uds-padding-small);
 }
 
 :host:has(.toggle--large) .description {
-    padding: 0 var(--padding-small);
-    margin-top: calc(-1 * var(--padding-medium));
+    padding: 0 var(--uds-padding-small);
+    margin-top: calc(-1 * var(--uds-padding-medium));
 }
 
 .toggle--large .counter {
-    margin-right: var(--padding-small);
+    margin-right: var(--uds-padding-small);
 }
 
 .toggle--large .wrapper {
-    height: var(--height-large);
+    height: var(--uds-height-large);
 }
 
 
 /* States - Off */
 
 .toggle {
-    color: var(--toggle-text-off-default);
+    color: var(--uds-toggle-text-off-default);
 }
 
 .toggle .switch {
-    background-color: var(--toggle-backs-off-default);
+    background-color: var(--uds-toggle-backs-off-default);
 }
 
 .toggle .thumb {
-    background-color: var(--toggle-knobs-off-default);
+    background-color: var(--uds-toggle-knobs-off-default);
 }
 
 .toggle:hover {
-    color: var(--toggle-text-off-hover);
+    color: var(--uds-toggle-text-off-hover);
 }
 
 .toggle:hover .switch {
-    background-color: var(--toggle-backs-off-hover);
+    background-color: var(--uds-toggle-backs-off-hover);
 }
 
 .toggle:hover .thumb {
-    background-color: var(--toggle-knobs-off-hover);
+    background-color: var(--uds-toggle-knobs-off-hover);
 }
 
 .toggle:active {
-    color: var(--toggle-text-off-pressed);
+    color: var(--uds-toggle-text-off-pressed);
 }
 
 .toggle:active .switch {
-    background-color: var(--toggle-backs-off-pressed);
+    background-color: var(--uds-toggle-backs-off-pressed);
 }
 
 .toggle:active .thumb {
-    background-color: var(--toggle-knobs-off-pressed);
+    background-color: var(--uds-toggle-knobs-off-pressed);
 }
 
 .toggle:has(.input:disabled) {
-    color: var(--toggle-text-off-disabled);
+    color: var(--uds-toggle-text-off-disabled);
 }
 
 .input:disabled + .switch-wrapper .switch {
-    background-color: var(--toggle-backs-off-disabled);
+    background-color: var(--uds-toggle-backs-off-disabled);
 }
 
 .input:disabled + .switch-wrapper .thumb {
-    background-color: var(--toggle-knobs-off-disabled);
+    background-color: var(--uds-toggle-knobs-off-disabled);
 }
 
 
 /* States - On */
 
 .toggle:has(.input:checked) {
-    color: var(--toggle-text-on-default);
+    color: var(--uds-toggle-text-on-default);
 }
 
 .input:checked + .switch-wrapper .switch {
-    background-color: var(--toggle-backs-on-default);
+    background-color: var(--uds-toggle-backs-on-default);
 }
 
 .input:checked + .switch-wrapper .thumb {
-    background-color: var(--toggle-knobs-on-default);
+    background-color: var(--uds-toggle-knobs-on-default);
 }
 
 .toggle:has(.input:checked:not(:disabled)):hover {
-    color: var(--toggle-text-on-hover);
+    color: var(--uds-toggle-text-on-hover);
 }
 
 .toggle:has(.input:checked:not(:disabled)):hover .switch {
-    background-color: var(--toggle-backs-on-hover);
+    background-color: var(--uds-toggle-backs-on-hover);
 }
 
 .toggle:has(.input:checked:not(:disabled)):hover .thumb {
-    background-color: var(--toggle-knobs-on-hover);
+    background-color: var(--uds-toggle-knobs-on-hover);
 }
 
 .toggle:has(.input:checked:not(:disabled)):active {
-    color: var(--toggle-text-on-pressed);
+    color: var(--uds-toggle-text-on-pressed);
 }
 
 .toggle:has(.input:checked:not(:disabled)):active .switch {
-    background-color: var(--toggle-backs-on-pressed);
+    background-color: var(--uds-toggle-backs-on-pressed);
 }
 
 .toggle:has(.input:checked:not(:disabled)):active .thumb {
-    background-color: var(--toggle-knobs-on-pressed);
+    background-color: var(--uds-toggle-knobs-on-pressed);
 }
 
 .toggle:has(.input:checked:disabled) {
-    color: var(--toggle-text-on-disabled);
+    color: var(--uds-toggle-text-on-disabled);
 }
 
 .input:checked:disabled + .switch-wrapper .switch {
-    background-color: var(--toggle-backs-on-disabled);
+    background-color: var(--uds-toggle-backs-on-disabled);
 }
 
 .input:checked:disabled + .switch-wrapper .thumb {
-    background-color: var(--toggle-knobs-on-disabled);
+    background-color: var(--uds-toggle-knobs-on-disabled);
 }
 
 
@@ -346,5 +346,5 @@
 }
 
 .toggle--disabled .content {
-    color: var(--toggle-text-off-disabled);
+    color: var(--uds-toggle-text-off-disabled);
 }

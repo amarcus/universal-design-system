@@ -27,8 +27,8 @@
 
 .tabs--l1 {
     padding: 6px 12px 0 12px;
-    background-color: var(--semantics-backs-gray-default);
-    border-radius: var(--radius-large) var(--radius-large) 0 0;
+    background-color: var(--uds-semantics-backs-gray-default);
+    border-radius: var(--uds-radius-large) var(--uds-radius-large) 0 0;
 }
 
 
@@ -37,8 +37,8 @@
 .tabs--l2 {
     padding: 2px;
     gap: 2px;
-    background-color: var(--semantics-backs-gray-default);
-    border-radius: var(--radius-large);
+    background-color: var(--uds-semantics-backs-gray-default);
+    border-radius: var(--uds-radius-large);
 }
 
 
@@ -67,8 +67,8 @@
     height: 0;
     opacity: 0;
     pointer-events: none;
-    background-color: var(--semantics-backs-white-default, #fff);
-    border-radius: var(--radius-medium);
+    background-color: var(--uds-semantics-backs-white-default, #fff);
+    border-radius: var(--uds-radius-medium);
     box-shadow: var(--shadow-small, 0 1px 2px rgba(0, 0, 0, 0.08));
     transform: translate3d(0, 0, 0);
     transition:
@@ -93,12 +93,12 @@
 
 .tabs--l1.tabs--sliding .tabs__indicator {
     top: 6px;
-    border-radius: var(--radius-large) var(--radius-large) 0 0;
+    border-radius: var(--uds-radius-large) var(--uds-radius-large) 0 0;
     box-shadow: none;
 }
 
 .tabs--l2.tabs--sliding .tabs__indicator {
-    border-radius: calc(var(--radius-large) - 2px);
+    border-radius: calc(var(--uds-radius-large) - 2px);
     box-shadow: none;
 }
 

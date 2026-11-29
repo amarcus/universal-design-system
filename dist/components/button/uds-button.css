@@ -13,7 +13,7 @@
     white-space: nowrap;
     gap: 0;
     line-height: 1.2;
-    font-family: var(--font-sans);
+    font-family: var(--uds-font-sans);
     padding: 0 8px;
     cursor: pointer;
     border: 1px solid transparent;
@@ -25,7 +25,7 @@
 }
 
 .button:focus-visible {
-    outline: 2px solid var(--focus-ring);
+    outline: 2px solid var(--uds-focus-ring);
     outline-offset: 1px;
 }
 
@@ -107,24 +107,24 @@
 /* Sizes */
 
 .button--small {
-    font-size: var(--font-size-small);
-    border-radius: var(--uds-button-radius, var(--radius-small));
-    padding: var(--uds-button-padding-y, var(--padding-small)) var(--uds-button-padding-x, calc(var(--padding-small) - 1px));
-    height: var(--uds-button-height, var(--height-small));
+    font-size: var(--uds-font-size-small);
+    border-radius: var(--uds-button-radius, var(--uds-radius-small));
+    padding: var(--uds-button-padding-y, var(--uds-padding-small)) var(--uds-button-padding-x, calc(var(--uds-padding-small) - 1px));
+    height: var(--uds-button-height, var(--uds-height-small));
 }
 
 .button--medium {
-    font-size: var(--font-size-medium);
-    border-radius: var(--uds-button-radius, var(--radius-medium));
-    padding: var(--padding-medium) calc(var(--padding-medium) - 1px);
-    height: var(--height-medium);
+    font-size: var(--uds-font-size-medium);
+    border-radius: var(--uds-button-radius, var(--uds-radius-medium));
+    padding: var(--uds-padding-medium) calc(var(--uds-padding-medium) - 1px);
+    height: var(--uds-height-medium);
 }
 
 .button--large {
-    font-size: var(--font-size-large);
-    border-radius: var(--uds-button-radius, var(--radius-large));
-    padding: var(--padding-large) calc(var(--padding-large) - 1px);
-    height: var(--height-large);
+    font-size: var(--uds-font-size-large);
+    border-radius: var(--uds-button-radius, var(--uds-radius-large));
+    padding: var(--uds-padding-large) calc(var(--uds-padding-large) - 1px);
+    height: var(--uds-height-large);
 }
 
 .button--small:not(.button--text) .counter {
@@ -168,220 +168,220 @@
 /* Filled - Primary */
 
 .button--filled.button--primary {
-    background-color: var(--button-backs-primary-default);
-    color: var(--button-text-primary-default);
+    background-color: var(--uds-button-backs-primary-default);
+    color: var(--uds-button-text-primary-default);
 }
 
 .button--filled.button--primary:hover {
-    background-color: var(--button-backs-primary-hover);
-    color: var(--button-text-primary-hover);
+    background-color: var(--uds-button-backs-primary-hover);
+    color: var(--uds-button-text-primary-hover);
 }
 
 .button--filled.button--primary:active,
 .button--filled.button--primary.active {
-    background-color: var(--button-backs-primary-pressed);
-    color: var(--button-text-primary-pressed);
+    background-color: var(--uds-button-backs-primary-pressed);
+    color: var(--uds-button-text-primary-pressed);
 }
 
 .button--filled.button--primary[disabled] {
-    background-color: var(--button-backs-primary-disabled);
-    color: var(--button-text-primary-disabled);
+    background-color: var(--uds-button-backs-primary-disabled);
+    color: var(--uds-button-text-primary-disabled);
 }
 
 /* Filled - Secondary */
 
 .button--filled.button--secondary {
-    background-color: var(--button-backs-secondary-default);
-    color: var(--button-text-secondary-default);
+    background-color: var(--uds-button-backs-secondary-default);
+    color: var(--uds-button-text-secondary-default);
 }
 
 .button--filled.button--secondary:hover {
-    background-color: var(--button-backs-secondary-hover);
-    color: var(--button-text-secondary-hover);
+    background-color: var(--uds-button-backs-secondary-hover);
+    color: var(--uds-button-text-secondary-hover);
 }
 
 .button--filled.button--secondary:active,
 .button--filled.button--secondary.active {
-    background-color: var(--button-backs-secondary-pressed);
-    color: var(--button-text-secondary-pressed);
+    background-color: var(--uds-button-backs-secondary-pressed);
+    color: var(--uds-button-text-secondary-pressed);
 }
 
 .button--filled.button--secondary[disabled] {
-    background-color: var(--button-backs-secondary-disabled);
-    color: var(--button-text-secondary-disabled);
+    background-color: var(--uds-button-backs-secondary-disabled);
+    color: var(--uds-button-text-secondary-disabled);
 }
 
 /* Filled - Danger */
 
 .button--filled.button--danger {
-    background-color: var(--button-backs-danger-default);
-    color: var(--button-text-danger-default);
+    background-color: var(--uds-button-backs-danger-default);
+    color: var(--uds-button-text-danger-default);
 }
 
 .button--filled.button--danger:hover {
-    background-color: var(--button-backs-danger-hover);
-    color: var(--button-text-danger-hover);
+    background-color: var(--uds-button-backs-danger-hover);
+    color: var(--uds-button-text-danger-hover);
 }
 
 .button--filled.button--danger:active,
 .button--filled.button--danger.active {
-    background-color: var(--button-backs-danger-pressed);
-    color: var(--button-text-danger-pressed);
+    background-color: var(--uds-button-backs-danger-pressed);
+    color: var(--uds-button-text-danger-pressed);
 }
 
 .button--filled.button--danger[disabled] {
-    background-color: var(--button-backs-danger-disabled);
-    color: var(--button-text-danger-disabled);
+    background-color: var(--uds-button-backs-danger-disabled);
+    color: var(--uds-button-text-danger-disabled);
 }
 
 /* Outlined - Primary */
 
 .button--outline.button--primary {
     background-color: transparent;
-    color: var(--button-text-primary-opaque-default);
-    border-color: var(--button-borders-primary-default);
+    color: var(--uds-button-text-primary-opaque-default);
+    border-color: var(--uds-button-borders-primary-default);
 }
 
 .button--outline.button--primary:hover {
-    background-color: var(--button-backs-primary-opaque-hover);
-    color: var(--button-text-primary-opaque-hover);
-    border-color: var(--button-borders-primary-default);
+    background-color: var(--uds-button-backs-primary-opaque-hover);
+    color: var(--uds-button-text-primary-opaque-hover);
+    border-color: var(--uds-button-borders-primary-default);
 }
 
 .button--outline.button--primary:active,
 .button--outline.button--primary.active {
-    background-color: var(--button-backs-primary-opaque-pressed);
-    color: var(--button-text-primary-opaque-pressed);
-    border-color: var(--button-borders-primary-default);
+    background-color: var(--uds-button-backs-primary-opaque-pressed);
+    color: var(--uds-button-text-primary-opaque-pressed);
+    border-color: var(--uds-button-borders-primary-default);
 }
 
 .button--outline.button--primary[disabled] {
     background-color: transparent;
-    color: var(--button-text-primary-opaque-disabled);
-    border-color: var(--button-borders-primary-disabled);
+    color: var(--uds-button-text-primary-opaque-disabled);
+    border-color: var(--uds-button-borders-primary-disabled);
 }
 
 /* Outline - Secondary */
 
 .button--outline.button--secondary {
     background-color: transparent;
-    color: var(--button-text-secondary-opaque-default);
-    border-color: var(--button-borders-secondary-default);
+    color: var(--uds-button-text-secondary-opaque-default);
+    border-color: var(--uds-button-borders-secondary-default);
 }
 
 .button--outline.button--secondary:hover {
-    background-color: var(--button-backs-secondary-opaque-hover);
-    color: var(--button-text-secondary-opaque-hover);
-    border-color: var(--button-borders-secondary-default);
+    background-color: var(--uds-button-backs-secondary-opaque-hover);
+    color: var(--uds-button-text-secondary-opaque-hover);
+    border-color: var(--uds-button-borders-secondary-default);
 }
 
 .button--outline.button--secondary:active,
 .button--outline.button--secondary.active {
-    background-color: var(--button-backs-secondary-opaque-pressed);
-    color: var(--button-text-secondary-opaque-pressed);
-    border-color: var(--button-borders-secondary-default);
+    background-color: var(--uds-button-backs-secondary-opaque-pressed);
+    color: var(--uds-button-text-secondary-opaque-pressed);
+    border-color: var(--uds-button-borders-secondary-default);
 }
 
 .button--outline.button--secondary[disabled] {
     background-color: transparent;
-    color: var(--button-text-secondary-opaque-disabled);
-    border-color: var(--button-borders-secondary-disabled);
+    color: var(--uds-button-text-secondary-opaque-disabled);
+    border-color: var(--uds-button-borders-secondary-disabled);
 }
 
 /* Outline - Danger */
 
 .button--outline.button--danger {
     background-color: transparent;
-    color: var(--button-text-danger-opaque-default);
-    border-color: var(--button-borders-danger-default);
+    color: var(--uds-button-text-danger-opaque-default);
+    border-color: var(--uds-button-borders-danger-default);
 }
 
 .button--outline.button--danger:hover {
-    background-color: var(--button-backs-danger-opaque-hover);
-    color: var(--button-text-danger-opaque-hover);
-    border-color: var(--button-borders-danger-default);
+    background-color: var(--uds-button-backs-danger-opaque-hover);
+    color: var(--uds-button-text-danger-opaque-hover);
+    border-color: var(--uds-button-borders-danger-default);
 }
 
 .button--outline.button--danger:active,
 .button--outline.button--danger.active {
-    background-color: var(--button-backs-danger-opaque-pressed);
-    color: var(--button-text-danger-opaque-pressed);
-    border-color: var(--button-borders-danger-default);
+    background-color: var(--uds-button-backs-danger-opaque-pressed);
+    color: var(--uds-button-text-danger-opaque-pressed);
+    border-color: var(--uds-button-borders-danger-default);
 }
 
 .button--outline.button--danger[disabled] {
     background-color: transparent;
-    color: var(--button-text-danger-opaque-disabled);
-    border-color: var(--button-borders-danger-disabled);
+    color: var(--uds-button-text-danger-opaque-disabled);
+    border-color: var(--uds-button-borders-danger-disabled);
 }
 
 /* Ghost - Primary */
 
 .button--ghost.button--primary {
     background-color: transparent;
-    color: var(--button-text-primary-opaque-default);
+    color: var(--uds-button-text-primary-opaque-default);
 }
 
 .button--ghost.button--primary:hover {
-    background-color: var(--button-backs-primary-opaque-hover);
-    color: var(--button-text-primary-opaque-hover);
+    background-color: var(--uds-button-backs-primary-opaque-hover);
+    color: var(--uds-button-text-primary-opaque-hover);
 }
 
 .button--ghost.button--primary:active,
 .button--ghost.button--primary.active {
-    background-color: var(--button-backs-primary-opaque-pressed);
-    color: var(--button-text-primary-opaque-pressed);
+    background-color: var(--uds-button-backs-primary-opaque-pressed);
+    color: var(--uds-button-text-primary-opaque-pressed);
 }
 
 .button--ghost.button--primary[disabled] { 
     background-color: transparent;
-    color: var(--button-text-primary-opaque-disabled);
+    color: var(--uds-button-text-primary-opaque-disabled);
 }
 
 /* Ghost - Secondary */
 
 .button--ghost.button--secondary {
     background-color: transparent;
-    color: var(--button-text-secondary-opaque-default);
+    color: var(--uds-button-text-secondary-opaque-default);
 }
 
 .button--ghost.button--secondary:hover {
-    background-color: var(--button-backs-secondary-opaque-hover);
-    color: var(--button-text-secondary-opaque-hover);
+    background-color: var(--uds-button-backs-secondary-opaque-hover);
+    color: var(--uds-button-text-secondary-opaque-hover);
 }
 
 .button--ghost.button--secondary:active,
 .button--ghost.button--secondary.active {
-    background-color: var(--button-backs-secondary-opaque-pressed);
-    color: var(--button-text-secondary-opaque-pressed);
+    background-color: var(--uds-button-backs-secondary-opaque-pressed);
+    color: var(--uds-button-text-secondary-opaque-pressed);
 }
 
 .button--ghost.button--secondary[disabled] {
     background-color: transparent;
-    color: var(--button-text-secondary-opaque-disabled); 
+    color: var(--uds-button-text-secondary-opaque-disabled); 
 }
 
 /* Ghost - Danger */
 
 .button--ghost.button--danger {
     background-color: transparent;
-    color: var(--button-text-danger-opaque-default);
+    color: var(--uds-button-text-danger-opaque-default);
 }
 
 .button--ghost.button--danger:hover {
-    background-color: var(--button-backs-danger-opaque-hover);
-    color: var(--button-text-danger-opaque-hover);
+    background-color: var(--uds-button-backs-danger-opaque-hover);
+    color: var(--uds-button-text-danger-opaque-hover);
 }
 
 .button--ghost.button--danger:active,
 .button--ghost.button--danger.active {
-    background-color: var(--button-backs-danger-opaque-pressed);
-    color: var(--button-text-danger-opaque-pressed);
+    background-color: var(--uds-button-backs-danger-opaque-pressed);
+    color: var(--uds-button-text-danger-opaque-pressed);
 }
 
 .button--ghost.button--danger[disabled] { 
     background-color: transparent;
-    color: var(--button-text-danger-opaque-disabled); 
+    color: var(--uds-button-text-danger-opaque-disabled); 
 }
 
 /* Text - Common */
@@ -391,65 +391,65 @@
     border-color: transparent;
     border-width: 0;
     padding: 0;
-    height: var(--uds-button-height, var(--height-text));
+    height: var(--uds-button-height, var(--uds-height-text));
 }
 
 /* Text - Primary */
 
 .button--text.button--primary {
-    color: var(--button-text-primary-opaque-default);
+    color: var(--uds-button-text-primary-opaque-default);
 }
 
 .button--text.button--primary:hover {
-    color: var(--button-text-primary-opaque-hover);
+    color: var(--uds-button-text-primary-opaque-hover);
 }
 
 .button--text.button--primary:active,
 .button--text.button--primary.active {
-    color: var(--button-text-primary-opaque-pressed);
+    color: var(--uds-button-text-primary-opaque-pressed);
 }
 
 .button--text.button--primary[disabled] { 
     background-color: transparent;
-    color: var(--button-text-primary-opaque-disabled); 
+    color: var(--uds-button-text-primary-opaque-disabled); 
 }
 
 /* Text - Secondary */
 
 .button--text.button--secondary {
-    color: var(--button-text-secondary-opaque-default);
+    color: var(--uds-button-text-secondary-opaque-default);
 }
 
 .button--text.button--secondary:hover {
-    color: var(--button-text-secondary-opaque-hover);
+    color: var(--uds-button-text-secondary-opaque-hover);
 }
 
 .button--text.button--secondary:active,
 .button--text.button--secondary.active {
-    color: var(--button-text-secondary-opaque-pressed);
+    color: var(--uds-button-text-secondary-opaque-pressed);
 }
 
 .button--text.button--secondary[disabled] { 
     background-color: transparent;
-    color: var(--button-text-secondary-opaque-disabled); 
+    color: var(--uds-button-text-secondary-opaque-disabled); 
 }
 
 /* Text - Danger */
 
 .button--text.button--danger {
-    color: var(--button-text-danger-opaque-default);
+    color: var(--uds-button-text-danger-opaque-default);
 }
 
 .button--text.button--danger:hover {
-    color: var(--button-text-danger-opaque-hover);
+    color: var(--uds-button-text-danger-opaque-hover);
 }
 
 .button--text.button--danger:active,
 .button--text.button--danger.active {
-    color: var(--button-text-danger-opaque-pressed);
+    color: var(--uds-button-text-danger-opaque-pressed);
 }
 
 .button--text.button--danger[disabled] { 
     background-color: transparent;
-    color: var(--button-text-danger-opaque-disabled); 
+    color: var(--uds-button-text-danger-opaque-disabled); 
 }

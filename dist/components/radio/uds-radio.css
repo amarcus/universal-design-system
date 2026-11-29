@@ -13,18 +13,18 @@
     cursor: pointer;
     user-select: none;
     line-height: 1.2;
-    font-family: var(--font-sans);
+    font-family: var(--uds-font-sans);
     pointer-events: auto;
     box-sizing: border-box;
     border: 1px solid transparent;
     transition: background-color 0.2s, transform 0.12s, opacity 0.2s;
     overflow: hidden;
     user-select: none;
-    gap: var(--gap-tiny);
+    gap: var(--uds-gap-tiny);
 }
 
 .radio-container:focus-visible {
-    outline: 2px solid var(--focus-ring);
+    outline: 2px solid var(--uds-focus-ring);
     outline-offset: 1px;
 }
 
@@ -36,7 +36,7 @@
     box-sizing: border-box;
     align-items: flex-start;
     white-space: nowrap;
-    gap: var(--gap-tiny);
+    gap: var(--uds-gap-tiny);
     flex-direction: column;
 }
 
@@ -98,24 +98,24 @@ label {
 /* Sizes */
 
 .radio-container.radio--small {
-    font-size: var(--font-size-small);
-    min-height: var(--height-small);
-    border-radius: var(--radius-small);
-    padding: calc(var(--padding-small) - 1px);
+    font-size: var(--uds-font-size-small);
+    min-height: var(--uds-height-small);
+    border-radius: var(--uds-radius-small);
+    padding: calc(var(--uds-padding-small) - 1px);
 }
 
 .radio-container.radio--medium {
-    font-size: var(--font-size-medium);
-    min-height: var(--height-medium);
-    border-radius: var(--radius-medium);
-    padding: calc(var(--padding-medium) - 1px);
+    font-size: var(--uds-font-size-medium);
+    min-height: var(--uds-height-medium);
+    border-radius: var(--uds-radius-medium);
+    padding: calc(var(--uds-padding-medium) - 1px);
 }
 
 .radio-container.radio--large {
-    font-size: var(--font-size-large);
-    min-height: var(--height-large);
-    border-radius: var(--radius-large);
-    padding: calc(var(--padding-large) - 1px);
+    font-size: var(--uds-font-size-large);
+    min-height: var(--uds-height-large);
+    border-radius: var(--uds-radius-large);
+    padding: calc(var(--uds-padding-large) - 1px);
 }
 
 .radio-container.radio--text {
@@ -127,29 +127,29 @@ label {
 
 .radio-container.radio--small .label,
 :host:has(.radio--small) .description {
-    padding: 0 var(--padding-tiny);
+    padding: 0 var(--uds-padding-tiny);
 }
 
 .radio-container.radio--medium .label,
 :host:has(.radio--medium) .description {
-    padding: 0 var(--padding-small);
+    padding: 0 var(--uds-padding-small);
 }
 
 .radio-container.radio--large .label,
 :host:has(.radio--large) .description {
-    padding: 0 var(--padding-small);
+    padding: 0 var(--uds-padding-small);
 }
 
 .radio-container.radio--small .counter {
-    margin-right: var(--padding-tiny);
+    margin-right: var(--uds-padding-tiny);
 }
 
 .radio-container.radio--medium .counter {
-    margin-right: var(--padding-small);
+    margin-right: var(--uds-padding-small);
 }
 
 .radio-container.radio--large .counter {
-    margin-right: var(--padding-small);
+    margin-right: var(--uds-padding-small);
 }
 
 
@@ -188,70 +188,70 @@ label {
 /* Filled - Primary */
 
 .radio--primary.radio--filled {
-    background-color: var(--button-backs-primary-default);
-    color: var(--button-text-primary-default);
+    background-color: var(--uds-button-backs-primary-default);
+    color: var(--uds-button-text-primary-default);
 }
 
 .radio--primary.radio--filled:hover {
-    background-color: var(--button-backs-primary-hover);
-    color: var(--button-text-primary-hover);
+    background-color: var(--uds-button-backs-primary-hover);
+    color: var(--uds-button-text-primary-hover);
 }
 
 .radio--primary.radio--filled:active,
 .radio--primary.radio--filled.active {
-    background-color: var(--button-backs-primary-pressed);
-    color: var(--button-text-primary-pressed);
+    background-color: var(--uds-button-backs-primary-pressed);
+    color: var(--uds-button-text-primary-pressed);
 }
 
 .radio--primary.radio--filled[disabled] {
-    background-color: var(--button-backs-primary-disabled);
-    color: var(--button-text-primary-disabled);
+    background-color: var(--uds-button-backs-primary-disabled);
+    color: var(--uds-button-text-primary-disabled);
 }
 
 /* Filled - Secondary */
 
 .radio--secondary.radio--filled {
-    background-color: var(--button-backs-secondary-default);
-    color: var(--button-text-secondary-default);
+    background-color: var(--uds-button-backs-secondary-default);
+    color: var(--uds-button-text-secondary-default);
 }
 
 .radio--secondary.radio--filled:hover {
-    background-color: var(--button-backs-secondary-hover);
-    color: var(--button-text-secondary-hover);
+    background-color: var(--uds-button-backs-secondary-hover);
+    color: var(--uds-button-text-secondary-hover);
 }
 
 .radio--secondary.radio--filled:active,
 .radio--secondary.radio--filled.active {
-    background-color: var(--button-backs-secondary-pressed);
-    color: var(--button-text-secondary-pressed);
+    background-color: var(--uds-button-backs-secondary-pressed);
+    color: var(--uds-button-text-secondary-pressed);
 }
 
 .radio--secondary.radio--filled[disabled] {
-    background-color: var(--button-backs-secondary-disabled);
-    color: var(--button-text-secondary-disabled);
+    background-color: var(--uds-button-backs-secondary-disabled);
+    color: var(--uds-button-text-secondary-disabled);
 }
 
 /* Filled - Danger */
 
 .radio--danger.radio--filled {
-    background-color: var(--button-backs-danger-default);
-    color: var(--button-text-danger-default);
+    background-color: var(--uds-button-backs-danger-default);
+    color: var(--uds-button-text-danger-default);
 }
 
 .radio--danger.radio--filled:hover {
-    background-color: var(--button-backs-danger-hover);
-    color: var(--button-text-danger-hover);
+    background-color: var(--uds-button-backs-danger-hover);
+    color: var(--uds-button-text-danger-hover);
 }
 
 .radio--danger.radio--filled:active,
 .radio--danger.radio--filled.active {
-    background-color: var(--button-backs-danger-pressed);
-    color: var(--button-text-danger-pressed);
+    background-color: var(--uds-button-backs-danger-pressed);
+    color: var(--uds-button-text-danger-pressed);
 }
 
 .radio--danger.radio--filled[disabled] {
-    background-color: var(--button-backs-danger-disabled);
-    color: var(--button-text-danger-disabled);
+    background-color: var(--uds-button-backs-danger-disabled);
+    color: var(--uds-button-text-danger-disabled);
 }
 
 /* Outline - Common */
@@ -263,196 +263,196 @@ label {
 /* Outline - Primary */
 
 .radio--primary.radio--outline {
-    border-color: var(--button-borders-primary-default);
-    color: var(--button-text-primary-opaque-default);
+    border-color: var(--uds-button-borders-primary-default);
+    color: var(--uds-button-text-primary-opaque-default);
 }
 
 .radio--primary.radio--outline:hover {
-    background-color: var(--button-backs-primary-opaque-hover);
-    color: var(--button-text-primary-opaque-hover);
+    background-color: var(--uds-button-backs-primary-opaque-hover);
+    color: var(--uds-button-text-primary-opaque-hover);
 }
 
 .radio--primary.radio--outline:active,
 .radio--primary.radio--outline.active {
-    background-color: var(--button-backs-primary-opaque-pressed);
-    color: var(--button-text-primary-opaque-pressed);
+    background-color: var(--uds-button-backs-primary-opaque-pressed);
+    color: var(--uds-button-text-primary-opaque-pressed);
 }
 
 .radio--primary.radio--outline[disabled] {
     background-color: transparent;
-    border-color: var(--button-borders-primary-disabled);
-    color: var(--button-text-primary-opaque-disabled);
+    border-color: var(--uds-button-borders-primary-disabled);
+    color: var(--uds-button-text-primary-opaque-disabled);
 }
 
 /* Outline - Secondary */
 
 .radio--secondary.radio--outline {
-    border-color: var(--button-borders-secondary-default);
-    color: var(--button-text-secondary-opaque-default);
+    border-color: var(--uds-button-borders-secondary-default);
+    color: var(--uds-button-text-secondary-opaque-default);
 }
 
 .radio--secondary.radio--outline:hover {
-    background-color: var(--button-backs-secondary-opaque-hover);
-    color: var(--button-text-secondary-opaque-hover);
+    background-color: var(--uds-button-backs-secondary-opaque-hover);
+    color: var(--uds-button-text-secondary-opaque-hover);
 }
 
 .radio--secondary.radio--outline:active,
 .radio--secondary.radio--outline.active {
-    background-color: var(--button-backs-secondary-opaque-pressed);
-    color: var(--button-text-secondary-opaque-pressed);
+    background-color: var(--uds-button-backs-secondary-opaque-pressed);
+    color: var(--uds-button-text-secondary-opaque-pressed);
 }
 
 .radio--secondary.radio--outline[disabled] {
     background-color: transparent;
-    border-color: var(--button-borders-secondary-disabled);
-    color: var(--button-text-secondary-opaque-disabled);
+    border-color: var(--uds-button-borders-secondary-disabled);
+    color: var(--uds-button-text-secondary-opaque-disabled);
 }
 
 /* Outline - Danger */
 
 .radio--danger.radio--outline {
-    border-color: var(--button-borders-danger-default);
-    color: var(--button-text-danger-opaque-default);
+    border-color: var(--uds-button-borders-danger-default);
+    color: var(--uds-button-text-danger-opaque-default);
 }
 
 .radio--danger.radio--outline:hover {
-    background-color: var(--button-backs-danger-opaque-hover);
-    color: var(--button-text-danger-opaque-hover);
+    background-color: var(--uds-button-backs-danger-opaque-hover);
+    color: var(--uds-button-text-danger-opaque-hover);
 }
 
 .radio--danger.radio--outline:active,
 .radio--danger.radio--outline.active {
-    background-color: var(--button-backs-danger-opaque-pressed);
-    color: var(--button-text-danger-opaque-pressed);
+    background-color: var(--uds-button-backs-danger-opaque-pressed);
+    color: var(--uds-button-text-danger-opaque-pressed);
 }
 
 .radio--danger.radio--outline[disabled] {
     background-color: transparent;
-    border-color: var(--button-borders-danger-disabled);
-    color: var(--button-text-danger-opaque-disabled);
+    border-color: var(--uds-button-borders-danger-disabled);
+    color: var(--uds-button-text-danger-opaque-disabled);
 }
 
 /* Ghost - Primary */
 
 .radio--primary.radio--ghost {
-    color: var(--button-text-primary-opaque-default);
+    color: var(--uds-button-text-primary-opaque-default);
 }
 
 .radio--primary.radio--ghost:hover {
-    background-color: var(--button-backs-primary-opaque-hover);
-    color: var(--button-text-primary-opaque-hover);
+    background-color: var(--uds-button-backs-primary-opaque-hover);
+    color: var(--uds-button-text-primary-opaque-hover);
 }
 
 .radio--primary.radio--ghost:active,
 .radio--primary.radio--ghost.active {
-    background-color: var(--button-backs-primary-opaque-pressed);
-    color: var(--button-text-primary-opaque-pressed);
+    background-color: var(--uds-button-backs-primary-opaque-pressed);
+    color: var(--uds-button-text-primary-opaque-pressed);
 }
 
 .radio--primary.radio--ghost[disabled] {
     background-color: transparent;
-    color: var(--button-text-primary-opaque-disabled);
+    color: var(--uds-button-text-primary-opaque-disabled);
 }
 
 /* Ghost - Secondary */
 
 .radio--secondary.radio--ghost {
-    color: var(--button-text-secondary-opaque-default);
+    color: var(--uds-button-text-secondary-opaque-default);
 }
 
 .radio--secondary.radio--ghost:hover {
-    background-color: var(--button-backs-secondary-opaque-hover);
-    color: var(--button-text-secondary-opaque-hover);
+    background-color: var(--uds-button-backs-secondary-opaque-hover);
+    color: var(--uds-button-text-secondary-opaque-hover);
 }
 
 .radio--secondary.radio--ghost:active,
 .radio--secondary.radio--ghost.active {
-    background-color: var(--button-backs-secondary-opaque-pressed);
-    color: var(--button-text-secondary-opaque-pressed);
+    background-color: var(--uds-button-backs-secondary-opaque-pressed);
+    color: var(--uds-button-text-secondary-opaque-pressed);
 }
 
 .radio--secondary.radio--ghost[disabled] {
     background-color: transparent;
-    color: var(--button-text-secondary-opaque-disabled);
+    color: var(--uds-button-text-secondary-opaque-disabled);
 }
 
 /* Ghost - Danger */
 
 .radio--danger.radio--ghost {
-    color: var(--button-text-danger-opaque-default);
+    color: var(--uds-button-text-danger-opaque-default);
 }
 
 .radio--danger.radio--ghost:hover {
-    background-color: var(--button-backs-danger-opaque-hover);
-    color: var(--button-text-danger-opaque-hover);
+    background-color: var(--uds-button-backs-danger-opaque-hover);
+    color: var(--uds-button-text-danger-opaque-hover);
 }
 
 .radio--danger.radio--ghost:active,
 .radio--danger.radio--ghost.active {
-    background-color: var(--button-backs-danger-opaque-pressed);
-    color: var(--button-text-danger-opaque-pressed);
+    background-color: var(--uds-button-backs-danger-opaque-pressed);
+    color: var(--uds-button-text-danger-opaque-pressed);
 }
 
 .radio--danger.radio--ghost[disabled] {
     background-color: transparent;
-    color: var(--button-text-danger-opaque-disabled);
+    color: var(--uds-button-text-danger-opaque-disabled);
 }
 
 /* Text - Primary */
 
 .radio--primary.radio--text {
-    color: var(--button-text-secondary-opaque-default);
+    color: var(--uds-button-text-secondary-opaque-default);
 }
 
 .radio--primary.radio--text:hover {
-    color: var(--button-text-secondary-opaque-hover);
+    color: var(--uds-button-text-secondary-opaque-hover);
 }
 
 .radio--primary.radio--text:active,
 .radio--primary.radio--text.active {
-    color: var(--button-text-secondary-opaque-pressed);
+    color: var(--uds-button-text-secondary-opaque-pressed);
 }
 
 .radio--primary.radio--text[disabled] {
-    color: var(--button-text-secondary-opaque-disabled);
+    color: var(--uds-button-text-secondary-opaque-disabled);
 }
 
 /* Text - Secondary */
 
 .radio--secondary.radio--text {
-    color: var(--button-text-secondary-opaque-default);
+    color: var(--uds-button-text-secondary-opaque-default);
 }
 
 .radio--secondary.radio--text:hover {
-    color: var(--button-text-secondary-opaque-hover);
+    color: var(--uds-button-text-secondary-opaque-hover);
 }
 
 .radio--secondary.radio--text:active,
 .radio--secondary.radio--text.active {
-    color: var(--button-text-secondary-opaque-pressed);
+    color: var(--uds-button-text-secondary-opaque-pressed);
 }
 
 .radio--secondary.radio--text[disabled] {
-    color: var(--button-text-secondary-opaque-disabled);
+    color: var(--uds-button-text-secondary-opaque-disabled);
 }
 
 /* Text - Danger */
 
 .radio--danger.radio--text {
-    color: var(--button-text-danger-opaque-default);
+    color: var(--uds-button-text-danger-opaque-default);
 }
 
 .radio--danger.radio--text:hover {
-    color: var(--button-text-danger-opaque-hover);
+    color: var(--uds-button-text-danger-opaque-hover);
 }
 
 .radio--danger.radio--text:active,
 .radio--danger.radio--text.active {
-    color: var(--button-text-danger-opaque-pressed);
+    color: var(--uds-button-text-danger-opaque-pressed);
 }
 
 .radio--danger.radio--text[disabled] {
-    color: var(--button-text-danger-opaque-disabled);
+    color: var(--uds-button-text-danger-opaque-disabled);
 }
 
 
@@ -498,166 +498,166 @@ label {
 /* Filled - Primary */
 
 .radio--primary.radio--filled .radiomark {
-    border-color: var(--checks-borders-white-border-default);
+    border-color: var(--uds-checks-borders-white-border-default);
 }
 
 .radio--primary.radio--filled:hover .radiomark {
-    background-color: var(--checks-backs-blue-opaque-hover);
+    background-color: var(--uds-checks-backs-blue-opaque-hover);
 }
 
 .radio--primary.radio--filled:active .radiomark,
 .radio--primary.radio--filled.active .radiomark {
-    background-color: var(--checks-backs-blue-opaque-pressed);
+    background-color: var(--uds-checks-backs-blue-opaque-pressed);
 }
 
 .radio--primary.radio--filled[disabled] .radiomark {
-    border-color: var(--checks-borders-white-border-disabled);
+    border-color: var(--uds-checks-borders-white-border-disabled);
     background-color: transparent;
 }
 
 .radio--primary.radio--filled .input:checked ~ .radiomark {
     border-color: transparent;
-    background-color: var(--checks-backs-white-default);
+    background-color: var(--uds-checks-backs-white-default);
 }
 
 .radio--primary.radio--filled:hover .input:checked ~ .radiomark {
-    background-color: var(--checks-backs-white-hover);
+    background-color: var(--uds-checks-backs-white-hover);
 }
 
 .radio--primary.radio--filled:active .input:checked ~ .radiomark,
 .radio--primary.radio--filled.active .input:checked ~ .radiomark {
-    background-color: var(--checks-backs-white-pressed);
+    background-color: var(--uds-checks-backs-white-pressed);
 }
 
 .radio--primary.radio--filled[disabled] .input:checked ~ .radiomark {
-    background-color: var(--checks-backs-white-disabled);
+    background-color: var(--uds-checks-backs-white-disabled);
 }
 
 .radio--primary.radio--filled .input:checked ~ .radiomark::after {
-    background-color: var(--checks-marks-blue-default);
+    background-color: var(--uds-checks-marks-blue-default);
 }
 
 .radio--primary.radio--filled:hover .input:checked ~ .radiomark::after {
-    background-color: var(--checks-marks-blue-hover);
+    background-color: var(--uds-checks-marks-blue-hover);
 }
 
 .radio--primary.radio--filled:active .input:checked ~ .radiomark::after,
 .radio--primary.radio--filled.active .input:checked ~ .radiomark::after {
-    background-color: var(--checks-marks-blue-pressed);
+    background-color: var(--uds-checks-marks-blue-pressed);
 }
 
 .radio--primary.radio--filled[disabled] .input:checked ~ .radiomark::after {
-    background-color: var(--checks-marks-blue-disabled);
+    background-color: var(--uds-checks-marks-blue-disabled);
 }
 
 /* Filled - Secondary */
 
 .radio--secondary.radio--filled .radiomark {
-    border-color: var(--checks-borders-gray-default);
+    border-color: var(--uds-checks-borders-gray-default);
 }
 
 .radio--secondary.radio--filled:hover .radiomark {
-    background-color: var(--checks-backs-gray-opaque-hover);
+    background-color: var(--uds-checks-backs-gray-opaque-hover);
 }
 
 .radio--secondary.radio--filled:active .radiomark,
 .radio--secondary.radio--filled.active .radiomark {
-    background-color: var(--checks-backs-gray-opaque-pressed);
+    background-color: var(--uds-checks-backs-gray-opaque-pressed);
 }
 
 .radio--secondary.radio--filled[disabled] .radiomark {
-    border-color: var(--checks-borders-gray-disabled);
+    border-color: var(--uds-checks-borders-gray-disabled);
     background-color: transparent;
 }
 
 .radio--secondary.radio--filled .input:checked ~ .radiomark {
     border-color: transparent;
-    background-color: var(--checks-backs-white-default);
+    background-color: var(--uds-checks-backs-white-default);
 }
 
 .radio--secondary.radio--filled:hover .input:checked ~ .radiomark {
-    background-color: var(--checks-backs-white-hover);
+    background-color: var(--uds-checks-backs-white-hover);
 }
 
 .radio--secondary.radio--filled:active .input:checked ~ .radiomark,
 .radio--secondary.radio--filled.active .input:checked ~ .radiomark {
-    background-color: var(--checks-backs-white-pressed);
+    background-color: var(--uds-checks-backs-white-pressed);
 }
 
 .radio--secondary.radio--filled[disabled] .input:checked ~ .radiomark {
-    background-color: var(--checks-backs-white-disabled);
+    background-color: var(--uds-checks-backs-white-disabled);
 }
 
 .radio--secondary.radio--filled .input:checked ~ .radiomark::after {
-    background-color: var(--checks-marks-gray-default);
+    background-color: var(--uds-checks-marks-gray-default);
 }
 
 .radio--secondary.radio--filled:hover .input:checked ~ .radiomark::after {
-    background-color: var(--checks-marks-gray-hover);
+    background-color: var(--uds-checks-marks-gray-hover);
 }
 
 .radio--secondary.radio--filled:active .input:checked ~ .radiomark::after,
 .radio--secondary.radio--filled.active .input:checked ~ .radiomark::after {
-    background-color: var(--checks-marks-gray-pressed);
+    background-color: var(--uds-checks-marks-gray-pressed);
 }
 
 .radio--secondary.radio--filled[disabled] .input:checked ~ .radiomark::after {
-    background-color: var(--checks-marks-gray-disabled);
+    background-color: var(--uds-checks-marks-gray-disabled);
 }
 
 /* Filled - Danger */
 
 .radio--danger.radio--filled .radiomark {
-    border-color: var(--checks-borders-white-border-default);
+    border-color: var(--uds-checks-borders-white-border-default);
 }
 
 .radio--danger.radio--filled:hover .radiomark {
-    background-color: var(--checks-backs-red-opaque-hover);
+    background-color: var(--uds-checks-backs-red-opaque-hover);
 }
 
 .radio--danger.radio--filled:active .radiomark,
 .radio--danger.radio--filled.active .radiomark {
-    background-color: var(--checks-backs-red-opaque-pressed);
+    background-color: var(--uds-checks-backs-red-opaque-pressed);
 }
 
 .radio--danger.radio--filled[disabled] .radiomark {
-    border-color: var(--checks-borders-white-border-disabled);
+    border-color: var(--uds-checks-borders-white-border-disabled);
     background-color: transparent;
 }
 
 .radio--danger.radio--filled .input:checked ~ .radiomark {
     border-color: transparent;
-    background-color: var(--checks-backs-white-default);
+    background-color: var(--uds-checks-backs-white-default);
 }
 
 .radio--danger.radio--filled:hover .input:checked ~ .radiomark {
-    background-color: var(--checks-backs-white-hover);
+    background-color: var(--uds-checks-backs-white-hover);
 }
 
 .radio--danger.radio--filled:active .input:checked ~ .radiomark,
 .radio--danger.radio--filled.active .input:checked ~ .radiomark {
-    background-color: var(--checks-backs-white-pressed);
+    background-color: var(--uds-checks-backs-white-pressed);
 }
 
 .radio--danger.radio--filled[disabled] .input:checked ~ .radiomark {
-    background-color: var(--checks-backs-white-disabled);
+    background-color: var(--uds-checks-backs-white-disabled);
 }
 
 .radio--danger.radio--filled .input:checked ~ .radiomark::after {
-    background-color: var(--checks-marks-red-default);
+    background-color: var(--uds-checks-marks-red-default);
 }
 
 .radio--danger.radio--filled:hover .input:checked ~ .radiomark::after {
-    background-color: var(--checks-marks-red-hover);
+    background-color: var(--uds-checks-marks-red-hover);
 }
 
 .radio--danger.radio--filled:active .input:checked ~ .radiomark::after,
 .radio--danger.radio--filled.active .input:checked ~ .radiomark::after {
-    background-color: var(--checks-marks-red-pressed);
+    background-color: var(--uds-checks-marks-red-pressed);
 }
 
 .radio--danger.radio--filled[disabled] .input:checked ~ .radiomark::after {
-    background-color: var(--checks-marks-red-disabled);
+    background-color: var(--uds-checks-marks-red-disabled);
 }
 
 /* Outline, Ghost, Text - Primary */
@@ -665,14 +665,14 @@ label {
 .radio--primary.radio--outline .radiomark,
 .radio--primary.radio--ghost .radiomark,
 .radio--primary.radio--text .radiomark {
-    border-color: var(--checks-borders-blue-default);
+    border-color: var(--uds-checks-borders-blue-default);
     background-color: transparent;
 }
 
 .radio--primary.radio--outline:hover .radiomark,
 .radio--primary.radio--ghost:hover .radiomark,
 .radio--primary.radio--text:hover .radiomark {
-    background-color: var(--checks-backs-blue-opaque-hover);
+    background-color: var(--uds-checks-backs-blue-opaque-hover);
 }
 
 .radio--primary.radio--outline:active .radiomark,
@@ -681,19 +681,19 @@ label {
 .radio--primary.radio--outline.active .radiomark,
 .radio--primary.radio--ghost.active .radiomark,
 .radio--primary.radio--text.active .radiomark {
-    background-color: var(--checks-backs-blue-opaque-pressed);
+    background-color: var(--uds-checks-backs-blue-opaque-pressed);
 }
 
 .radio--primary.radio--outline .input:checked ~ .radiomark::after,
 .radio--primary.radio--ghost .input:checked ~ .radiomark::after,
 .radio--primary.radio--text .input:checked ~ .radiomark::after {
-    background-color: var(--checks-marks-blue-default);
+    background-color: var(--uds-checks-marks-blue-default);
 }
 
 .radio--primary.radio--outline:hover .input:checked ~ .radiomark::after,
 .radio--primary.radio--ghost:hover .input:checked ~ .radiomark::after,
 .radio--primary.radio--text:hover .input:checked ~ .radiomark::after {
-    background-color: var(--checks-marks-blue-hover);
+    background-color: var(--uds-checks-marks-blue-hover);
 }
 
 .radio--primary.radio--outline:active .input:checked ~ .radiomark::after,
@@ -702,20 +702,20 @@ label {
 .radio--primary.radio--ghost.active .input:checked ~ .radiomark::after,
 .radio--primary.radio--text:active .input:checked ~ .radiomark::after,
 .radio--primary.radio--text.active .input:checked ~ .radiomark::after {
-    background-color: var(--checks-marks-blue-pressed);
+    background-color: var(--uds-checks-marks-blue-pressed);
 }
 
 .radio--primary.radio--outline[disabled] .radiomark,
 .radio--primary.radio--ghost[disabled] .radiomark,
 .radio--primary.radio--text[disabled] .radiomark {
-    border-color: var(--checks-borders-blue-disabled);
+    border-color: var(--uds-checks-borders-blue-disabled);
     background-color: transparent;
 }
 
 .radio--primary.radio--outline[disabled] .input:checked ~ .radiomark::after,
 .radio--primary.radio--ghost[disabled] .input:checked ~ .radiomark::after,
 .radio--primary.radio--text[disabled] .input:checked ~ .radiomark::after {
-    background-color: var(--checks-marks-blue-disabled);
+    background-color: var(--uds-checks-marks-blue-disabled);
 }
 
 /* Outline, Ghost, Text - Secondary */
@@ -723,14 +723,14 @@ label {
 .radio--secondary.radio--outline .radiomark,
 .radio--secondary.radio--ghost .radiomark,
 .radio--secondary.radio--text .radiomark {
-    border-color: var(--checks-borders-gray-default);
+    border-color: var(--uds-checks-borders-gray-default);
     background-color: transparent;
 }
 
 .radio--secondary.radio--outline:hover .radiomark,
 .radio--secondary.radio--ghost:hover .radiomark,
 .radio--secondary.radio--text:hover .radiomark {
-    background-color: var(--checks-backs-gray-opaque-hover);
+    background-color: var(--uds-checks-backs-gray-opaque-hover);
 }
 
 .radio--secondary.radio--outline:active .radiomark,
@@ -739,19 +739,19 @@ label {
 .radio--secondary.radio--outline.active .radiomark,
 .radio--secondary.radio--ghost.active .radiomark,
 .radio--secondary.radio--text.active .radiomark {
-    background-color: var(--checks-backs-gray-opaque-pressed);
+    background-color: var(--uds-checks-backs-gray-opaque-pressed);
 }
 
 .radio--secondary.radio--outline .input:checked ~ .radiomark::after,
 .radio--secondary.radio--ghost .input:checked ~ .radiomark::after,
 .radio--secondary.radio--text .input:checked ~ .radiomark::after {
-    background-color: var(--checks-marks-gray-default);
+    background-color: var(--uds-checks-marks-gray-default);
 }
 
 .radio--secondary.radio--outline:hover .input:checked ~ .radiomark::after,
 .radio--secondary.radio--ghost:hover .input:checked ~ .radiomark::after,
 .radio--secondary.radio--text:hover .input:checked ~ .radiomark::after {
-    background-color: var(--checks-marks-gray-hover);
+    background-color: var(--uds-checks-marks-gray-hover);
 }
 
 .radio--secondary.radio--outline:active .input:checked ~ .radiomark::after,
@@ -760,20 +760,20 @@ label {
 .radio--secondary.radio--ghost.active .input:checked ~ .radiomark::after,
 .radio--secondary.radio--text:active .input:checked ~ .radiomark::after,
 .radio--secondary.radio--text.active .input:checked ~ .radiomark::after {
-    background-color: var(--checks-marks-gray-pressed);
+    background-color: var(--uds-checks-marks-gray-pressed);
 }
 
 .radio--secondary.radio--outline[disabled] .radiomark,
 .radio--secondary.radio--ghost[disabled] .radiomark,
 .radio--secondary.radio--text[disabled] .radiomark {
-    border-color: var(--checks-borders-gray-disabled);
+    border-color: var(--uds-checks-borders-gray-disabled);
     background-color: transparent;
 }
 
 .radio--secondary.radio--outline[disabled] .input:checked ~ .radiomark::after,
 .radio--secondary.radio--ghost[disabled] .input:checked ~ .radiomark::after,
 .radio--secondary.radio--text[disabled] .input:checked ~ .radiomark::after {
-    background-color: var(--checks-marks-gray-disabled);
+    background-color: var(--uds-checks-marks-gray-disabled);
 }
 
 /* Outline, Ghost, Text - Danger */
@@ -781,14 +781,14 @@ label {
 .radio--danger.radio--outline .radiomark,
 .radio--danger.radio--ghost .radiomark,
 .radio--danger.radio--text .radiomark {
-    border-color: var(--checks-borders-red-border-default);
+    border-color: var(--uds-checks-borders-red-border-default);
     background-color: transparent;
 }
 
 .radio--danger.radio--outline:hover .radiomark,
 .radio--danger.radio--ghost:hover .radiomark,
 .radio--danger.radio--text:hover .radiomark {
-    background-color: var(--checks-backs-red-opaque-hover);
+    background-color: var(--uds-checks-backs-red-opaque-hover);
 }
 
 .radio--danger.radio--outline:active .radiomark,
@@ -797,19 +797,19 @@ label {
 .radio--danger.radio--outline.active .radiomark,
 .radio--danger.radio--ghost.active .radiomark,
 .radio--danger.radio--text.active .radiomark {
-    background-color: var(--checks-backs-red-opaque-pressed);
+    background-color: var(--uds-checks-backs-red-opaque-pressed);
 }
 
 .radio--danger.radio--outline .input:checked ~ .radiomark::after,
 .radio--danger.radio--ghost .input:checked ~ .radiomark::after,
 .radio--danger.radio--text .input:checked ~ .radiomark::after {
-    background-color: var(--checks-marks-red-default);
+    background-color: var(--uds-checks-marks-red-default);
 }
 
 .radio--danger.radio--outline:hover .input:checked ~ .radiomark::after,
 .radio--danger.radio--ghost:hover .input:checked ~ .radiomark::after,
 .radio--danger.radio--text:hover .input:checked ~ .radiomark::after {
-    background-color: var(--checks-marks-red-hover);
+    background-color: var(--uds-checks-marks-red-hover);
 }
 
 .radio--danger.radio--outline:active .input:checked ~ .radiomark::after,
@@ -818,18 +818,18 @@ label {
 .radio--danger.radio--ghost.active .input:checked ~ .radiomark::after,
 .radio--danger.radio--text:active .input:checked ~ .radiomark::after,
 .radio--danger.radio--text.active .input:checked ~ .radiomark::after {
-    background-color: var(--checks-marks-red-pressed);
+    background-color: var(--uds-checks-marks-red-pressed);
 }
 
 .radio--danger.radio--outline[disabled] .radiomark,
 .radio--danger.radio--ghost[disabled] .radiomark,
 .radio--danger.radio--text[disabled] .radiomark {
-    border-color: var(--checks-borders-red-border-disabled);
+    border-color: var(--uds-checks-borders-red-border-disabled);
     background-color: transparent;
 }
 
 .radio--danger.radio--outline[disabled] .input:checked ~ .radiomark::after,
 .radio--danger.radio--ghost[disabled] .input:checked ~ .radiomark::after,
 .radio--danger.radio--text[disabled] .input:checked ~ .radiomark::after {
-    background-color: var(--checks-marks-red-disabled);
+    background-color: var(--uds-checks-marks-red-disabled);
 }

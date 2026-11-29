@@ -12,14 +12,14 @@
     box-sizing: border-box;
     padding: 8px;
     border-radius: 12px;
-    background: var(--general-backs-light);
+    background: var(--uds-general-backs-light);
     box-shadow: 0 14px 20px 0 rgba(0, 0, 0, 0.20);
 }
 
 :host([mode="listbox"]) .list,
 :host([mode="listbox-classic"]) .list {
     box-shadow: none;
-    border: 1px solid var(--list-borders-secondary-disabled);
+    border: 1px solid var(--uds-list-borders-secondary-disabled);
 }
 
 :host([sublist]) {
