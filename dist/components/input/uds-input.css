@@ -102,7 +102,7 @@
 }
 
 .description {
-    margin-top: 2px;
+    margin-top: var(--gap-tiny);
     color: var(--general-text-light);
     font-size: 12px;
     opacity: 0.75;
@@ -151,7 +151,7 @@
 }
 
 .input-container.input--small.has-suffix .input {
-    padding-right: calc(var(--padding-small) + var(--suffix-width) + var(--padding-medium) + var(--gap-tiny) - 1px);
+    padding-right: calc(var(--padding-small) + var(--suffix-width) + var(--padding-medium) - 1px);
 }
 
 .input-container.input--small .suffix {
@@ -167,7 +167,7 @@
 }
 
 .input-container.input--medium.has-suffix .input {
-    padding-right: calc(var(--padding-medium) + var(--suffix-width) + var(--padding-medium) + var(--gap-small) - 1px);
+    padding-right: calc(var(--padding-medium) + var(--suffix-width) + var(--padding-medium) - 1px);
 }
 
 .input-container.input--medium .suffix {
@@ -183,7 +183,7 @@
 }
 
 .input-container.input--large.has-suffix .input {
-    padding-right: calc(var(--padding-large) + var(--suffix-width) + var(--padding-medium) + var(--gap-small) - 1px);
+    padding-right: calc(var(--padding-large) + var(--suffix-width) + var(--padding-medium) - 1px);
 }
 
 .input-container.input--large .suffix {
