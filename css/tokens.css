@@ -2,31 +2,6 @@
 
 :root {
 
-    /* TODO
-        0. Component slots must support ANY components not just icons or buttons ???
-        1. Rename all tokens with uds- prefix
-        2. Make focus ring variable
-        3. Export font variables
-        4. Rename: .button--sm -> .button--small
-        5. Make transparent backgrounds variables
-        6. Replace all properties with nameless: "size=small" -> small
-        7. Inconsistent border colors in checkboxes
-        8. --checks-borders-gray-default but --checks-borders-white-border-default
-        9. Description 12px make variable
-        10. Indeterminate state of checkbox needs full revision
-        11. Group of checkboxes
-        12. Checkbox and radiobutton in text style should not have size
-        13. Placeholder text color is secondary/placeholder everywhere in Figma
-        14. Replace right icons with buttons
-        15. Looks like there's no "Pressed" state for inputs
-        16. Add 'label-little' for input description and other font styles
-        17. Slot for input errors
-        18. Loading must be separate mode, not state
-        19. Add readonly state for text
-        20. In input-type="number" html forces showing up/down buttons
-        21. Finish up input events (blur, change, etc)
-    */
-
     --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, Helvetica, Arial;
     --focus-ring: rgba(0, 122, 255, 0.5);
 
