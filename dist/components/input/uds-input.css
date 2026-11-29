@@ -14,7 +14,7 @@
 
 :host(:focus-within) .input-container:not(.input--text) .input {
     outline: 2px solid var(--uds-fields-focus-ring-strong);
-    outline-offset: 1px;
+    outline-offset: 0;
 }
 
 :host(:focus-within) .input-container.input--outline .input {
