@@ -27,6 +27,7 @@
     --uds-radius-medium: 10px;
     --uds-radius-large: 12px;
     --uds-radius-extra-large: 14px;
+    --uds-radius-round: 999px;
 
     --uds-spacing-2: 2px;
     --uds-spacing-4: 4px;
@@ -147,9 +148,9 @@
     --uds-semantics-backs-blue-active-hover: light-dark(var(--uds-palette-blue-900), var(--uds-palette-blue-300));
     --uds-semantics-backs-blue-active: light-dark(var(--uds-palette-blue-800), var(--uds-palette-blue-400));
     --uds-semantics-backs-blue-active-pressed: light-dark(var(--uds-palette-blue-950), var(--uds-palette-blue-200));
-    --uds-semantics-backs-blue-active-opaque-hover: light-dark(var(--uds-palette-blue-opaque-30), var(--uds-palette-blue-opaque-30));
-    --uds-semantics-backs-blue-active-opaque-pressed: light-dark(var(--uds-palette-blue-opaque-40), var(--uds-palette-blue-opaque-40));
-    --uds-semantics-backs-blue-active-opaque: light-dark(var(--uds-palette-blue-opaque-20), var(--uds-palette-blue-opaque-20));
+    --uds-semantics-backs-blue-opaque-active-hover: light-dark(var(--uds-palette-blue-opaque-30), var(--uds-palette-blue-opaque-30));
+    --uds-semantics-backs-blue-opaque-active-pressed: light-dark(var(--uds-palette-blue-opaque-40), var(--uds-palette-blue-opaque-40));
+    --uds-semantics-backs-blue-opaque-active: light-dark(var(--uds-palette-blue-opaque-20), var(--uds-palette-blue-opaque-20));
 
     --uds-semantics-backs-gray-default: light-dark(var(--uds-palette-gray-100), var(--uds-palette-gray-400));
     --uds-semantics-backs-gray-hover: light-dark(var(--uds-palette-gray-200), var(--uds-palette-gray-300));
@@ -157,12 +158,15 @@
     --uds-semantics-backs-gray-disabled: light-dark(var(--uds-palette-gray-opaque-10), var(--uds-palette-gray-opaque-10));
     --uds-semantics-backs-gray-opaque-hover: light-dark(var(--uds-palette-gray-opaque-10), var(--uds-palette-gray-opaque-10));
     --uds-semantics-backs-gray-opaque-pressed: light-dark(var(--uds-palette-gray-opaque-20), var(--uds-palette-gray-opaque-20));
+    --uds-semantics-backs-gray-opaque-emphasis: light-dark(var(--uds-palette-gray-opaque-10), var(--uds-palette-gray-opaque-20));
+    --uds-semantics-backs-gray-opaque-emphasis-hover: light-dark(var(--uds-palette-gray-opaque-20), var(--uds-palette-gray-opaque-30));
+    --uds-semantics-backs-gray-opaque-emphasis-pressed: light-dark(var(--uds-palette-gray-opaque-30), var(--uds-palette-gray-opaque-40));
     --uds-semantics-backs-gray-active-pressed: light-dark(var(--uds-palette-gray-500), var(--uds-palette-gray-50));
-    --uds-semantics-backs-gray-active-opaque: light-dark(var(--uds-palette-gray-opaque-20), var(--uds-palette-gray-opaque-20));
+    --uds-semantics-backs-gray-opaque-active: light-dark(var(--uds-palette-gray-opaque-20), var(--uds-palette-gray-opaque-20));
     --uds-semantics-backs-gray-active-hover: light-dark(var(--uds-palette-gray-400), var(--uds-palette-gray-100));
     --uds-semantics-backs-gray-active: light-dark(var(--uds-palette-gray-300), var(--uds-palette-gray-200));
-    --uds-semantics-backs-gray-active-opaque-pressed: light-dark(var(--uds-palette-gray-opaque-40), var(--uds-palette-gray-opaque-40));
-    --uds-semantics-backs-gray-active-opaque-hover: light-dark(var(--uds-palette-gray-opaque-30), var(--uds-palette-gray-opaque-30));
+    --uds-semantics-backs-gray-opaque-active-pressed: light-dark(var(--uds-palette-gray-opaque-40), var(--uds-palette-gray-opaque-40));
+    --uds-semantics-backs-gray-opaque-active-hover: light-dark(var(--uds-palette-gray-opaque-30), var(--uds-palette-gray-opaque-30));
 
     --uds-semantics-backs-red-default: light-dark(var(--uds-palette-red-500), var(--uds-palette-red-500));
     --uds-semantics-backs-red-hover: light-dark(var(--uds-palette-red-600), var(--uds-palette-red-400));
@@ -171,11 +175,11 @@
     --uds-semantics-backs-red-active-pressed: light-dark(var(--uds-palette-red-900), var(--uds-palette-red-100));
     --uds-semantics-backs-red-active-hover: light-dark(var(--uds-palette-red-800), var(--uds-palette-red-200));
     --uds-semantics-backs-red-active: light-dark(var(--uds-palette-red-700), var(--uds-palette-red-300));
-    --uds-semantics-backs-red-active-opaque: light-dark(var(--uds-palette-red-opaque-20), var(--uds-palette-red-opaque-20));
+    --uds-semantics-backs-red-opaque-active: light-dark(var(--uds-palette-red-opaque-20), var(--uds-palette-red-opaque-20));
     --uds-semantics-backs-red-opaque-pressed: light-dark(var(--uds-palette-red-opaque-20), var(--uds-palette-red-opaque-20));
     --uds-semantics-backs-red-opaque-hover: light-dark(var(--uds-palette-red-opaque-10), var(--uds-palette-red-opaque-10));
-    --uds-semantics-backs-red-active-opaque-pressed: light-dark(var(--uds-palette-red-opaque-40), var(--uds-palette-red-opaque-40));
-    --uds-semantics-backs-red-active-opaque-hover: light-dark(var(--uds-palette-red-opaque-30), var(--uds-palette-red-opaque-30));
+    --uds-semantics-backs-red-opaque-active-pressed: light-dark(var(--uds-palette-red-opaque-40), var(--uds-palette-red-opaque-40));
+    --uds-semantics-backs-red-opaque-active-hover: light-dark(var(--uds-palette-red-opaque-30), var(--uds-palette-red-opaque-30));
 
     --uds-semantics-backs-white-default: light-dark(var(--uds-palette-white-100), var(--uds-palette-white-100));
     --uds-semantics-backs-white-hover: light-dark(var(--uds-palette-white-opaque-90), var(--uds-palette-white-opaque-90));
@@ -247,9 +251,9 @@
     --uds-button-backs-primary-active: light-dark(var(--uds-semantics-backs-blue-active), var(--uds-semantics-backs-blue-active));
     --uds-button-backs-primary-active-hover: light-dark(var(--uds-semantics-backs-blue-active-hover), var(--uds-semantics-backs-blue-active-hover));
     --uds-button-backs-primary-active-pressed: light-dark(var(--uds-semantics-backs-blue-active-pressed), var(--uds-semantics-backs-blue-active-pressed));
-    --uds-button-backs-primary-active-opaque: light-dark(var(--uds-semantics-backs-blue-active-opaque), var(--uds-semantics-backs-blue-active-opaque));
-    --uds-button-backs-primary-active-opaque-hover: light-dark(var(--uds-semantics-backs-blue-active-opaque-hover), var(--uds-semantics-backs-blue-active-opaque-hover));
-    --uds-button-backs-primary-active-opaque-pressed: light-dark(var(--uds-semantics-backs-blue-active-opaque-pressed), var(--uds-semantics-backs-blue-active-opaque-pressed));
+    --uds-button-backs-primary-opaque-active: light-dark(var(--uds-semantics-backs-blue-opaque-active), var(--uds-semantics-backs-blue-opaque-active));
+    --uds-button-backs-primary-opaque-active-hover: light-dark(var(--uds-semantics-backs-blue-opaque-active-hover), var(--uds-semantics-backs-blue-opaque-active-hover));
+    --uds-button-backs-primary-opaque-active-pressed: light-dark(var(--uds-semantics-backs-blue-opaque-active-pressed), var(--uds-semantics-backs-blue-opaque-active-pressed));
 
     --uds-button-backs-secondary-default: light-dark(var(--uds-semantics-backs-gray-default), var(--uds-semantics-backs-gray-default));
     --uds-button-backs-secondary-hover: light-dark(var(--uds-semantics-backs-gray-hover), var(--uds-semantics-backs-gray-hover));
@@ -260,9 +264,9 @@
     --uds-button-backs-secondary-active: light-dark(var(--uds-semantics-backs-gray-active), var(--uds-semantics-backs-gray-active));
     --uds-button-backs-secondary-active-hover: light-dark(var(--uds-semantics-backs-gray-active-hover), var(--uds-semantics-backs-gray-active-hover));
     --uds-button-backs-secondary-active-pressed: light-dark(var(--uds-semantics-backs-gray-active-pressed), var(--uds-semantics-backs-gray-active-pressed));
-    --uds-button-backs-secondary-active-opaque: light-dark(var(--uds-semantics-backs-gray-active-opaque), var(--uds-semantics-backs-gray-active-opaque));
-    --uds-button-backs-secondary-active-opaque-hover: light-dark(var(--uds-semantics-backs-gray-active-opaque-hover), var(--uds-semantics-backs-gray-active-opaque-hover));
-    --uds-button-backs-secondary-active-opaque-pressed: light-dark(var(--uds-semantics-backs-gray-active-opaque-pressed), var(--uds-semantics-backs-gray-active-opaque-pressed));
+    --uds-button-backs-secondary-opaque-active: light-dark(var(--uds-semantics-backs-gray-opaque-active), var(--uds-semantics-backs-gray-opaque-active));
+    --uds-button-backs-secondary-opaque-active-hover: light-dark(var(--uds-semantics-backs-gray-opaque-active-hover), var(--uds-semantics-backs-gray-opaque-active-hover));
+    --uds-button-backs-secondary-opaque-active-pressed: light-dark(var(--uds-semantics-backs-gray-opaque-active-pressed), var(--uds-semantics-backs-gray-opaque-active-pressed));
 
     --uds-button-backs-danger-default: light-dark(var(--uds-semantics-backs-red-default), var(--uds-semantics-backs-red-default));
     --uds-button-backs-danger-hover: light-dark(var(--uds-semantics-backs-red-hover), var(--uds-semantics-backs-red-hover));
@@ -273,9 +277,9 @@
     --uds-button-backs-danger-active: light-dark(var(--uds-semantics-backs-red-active), var(--uds-semantics-backs-red-active));
     --uds-button-backs-danger-active-hover: light-dark(var(--uds-semantics-backs-red-active-hover), var(--uds-semantics-backs-red-active-hover));
     --uds-button-backs-danger-active-pressed: light-dark(var(--uds-semantics-backs-red-active-pressed), var(--uds-semantics-backs-red-active-pressed));
-    --uds-button-backs-danger-active-opaque: light-dark(var(--uds-semantics-backs-red-active-opaque), var(--uds-semantics-backs-red-active-opaque));
-    --uds-button-backs-danger-active-opaque-hover: light-dark(var(--uds-semantics-backs-red-active-opaque-hover), var(--uds-semantics-backs-red-active-opaque-hover));
-    --uds-button-backs-danger-active-opaque-pressed: light-dark(var(--uds-semantics-backs-red-active-opaque-pressed), var(--uds-semantics-backs-red-active-opaque-pressed));
+    --uds-button-backs-danger-opaque-active: light-dark(var(--uds-semantics-backs-red-opaque-active), var(--uds-semantics-backs-red-opaque-active));
+    --uds-button-backs-danger-opaque-active-hover: light-dark(var(--uds-semantics-backs-red-opaque-active-hover), var(--uds-semantics-backs-red-opaque-active-hover));
+    --uds-button-backs-danger-opaque-active-pressed: light-dark(var(--uds-semantics-backs-red-opaque-active-pressed), var(--uds-semantics-backs-red-opaque-active-pressed));
 
     /* Button border */
     --uds-button-borders-primary-default: light-dark(var(--uds-semantics-borders-blue-default), var(--uds-semantics-borders-blue-default));
@@ -366,10 +370,10 @@
     --uds-checks-backs-white-disabled: light-dark(var(--uds-palette-white-opaque-30), var(--uds-palette-white-opaque-20));
     --uds-checks-borders-gray-default: light-dark(var(--uds-semantics-borders-gray-default), var(--uds-semantics-borders-gray-default));
     --uds-checks-borders-gray-disabled: light-dark(var(--uds-semantics-borders-gray-disabled), var(--uds-semantics-borders-gray-disabled));
-    --uds-checks-borders-red-border-default: light-dark(var(--uds-semantics-borders-red-default), var(--uds-semantics-borders-red-default));
-    --uds-checks-borders-red-border-disabled: light-dark(var(--uds-semantics-borders-red-disabled), var(--uds-semantics-borders-red-disabled));
-    --uds-checks-borders-white-border-default: light-dark(var(--uds-palette-white-opaque-40), var(--uds-palette-white-opaque-30));
-    --uds-checks-borders-white-border-disabled: light-dark(var(--uds-semantics-borders-white-disabled), var(--uds-palette-white-opaque-20));
+    --uds-checks-borders-red-default: light-dark(var(--uds-semantics-borders-red-default), var(--uds-semantics-borders-red-default));
+    --uds-checks-borders-red-disabled: light-dark(var(--uds-semantics-borders-red-disabled), var(--uds-semantics-borders-red-disabled));
+    --uds-checks-borders-white-default: light-dark(var(--uds-palette-white-opaque-40), var(--uds-palette-white-opaque-30));
+    --uds-checks-borders-white-disabled: light-dark(var(--uds-semantics-borders-white-disabled), var(--uds-palette-white-opaque-20));
     --uds-checks-marks-blue-default: light-dark(var(--uds-semantics-backs-blue-default), var(--uds-semantics-backs-blue-default));
     --uds-checks-marks-blue-hover: light-dark(var(--uds-semantics-backs-blue-hover), var(--uds-semantics-backs-blue-hover));
     --uds-checks-marks-blue-pressed: light-dark(var(--uds-semantics-backs-blue-pressed), var(--uds-semantics-backs-blue-pressed));
@@ -495,29 +499,29 @@
     --uds-slider-tracks-filled-hover: light-dark(var(--uds-semantics-backs-blue-hover), var(--uds-semantics-backs-blue-hover));
     --uds-slider-tracks-filled-pressed: light-dark(var(--uds-semantics-backs-blue-pressed), var(--uds-semantics-backs-blue-pressed));
     --uds-slider-tracks-filled-disabled: light-dark(var(--uds-palette-blue-100), var(--uds-palette-blue-100));
-    --uds-slider-knobs-default-default: light-dark(var(--uds-palette-white-100), var(--uds-palette-gray-900));
-    --uds-slider-knobs-default-hover: light-dark(var(--uds-palette-gray-50), var(--uds-palette-gray-800));
-    --uds-slider-knobs-default-pressed: light-dark(var(--uds-palette-gray-100), var(--uds-palette-gray-700));
-    --uds-slider-knobs-default-disabled: light-dark(var(--uds-palette-white-100), var(--uds-palette-gray-300));
+    --uds-slider-knobs-default: light-dark(var(--uds-palette-white-100), var(--uds-palette-gray-900));
+    --uds-slider-knobs-hover: light-dark(var(--uds-palette-gray-50), var(--uds-palette-gray-800));
+    --uds-slider-knobs-pressed: light-dark(var(--uds-palette-gray-100), var(--uds-palette-gray-700));
+    --uds-slider-knobs-disabled: light-dark(var(--uds-palette-white-100), var(--uds-palette-gray-300));
 
 
 
     /* Fields */
     --uds-fields-backs-primary-default: light-dark(var(--uds-semantics-backs-blue-opaque-hover), var(--uds-semantics-backs-blue-opaque-hover));
     --uds-fields-backs-primary-hover: light-dark(var(--uds-semantics-backs-blue-opaque-pressed), var(--uds-semantics-backs-blue-opaque-pressed));
-    --uds-fields-backs-primary-pressed: light-dark(var(--uds-semantics-backs-blue-active-opaque-hover), var(--uds-semantics-backs-blue-active-opaque-hover));
+    --uds-fields-backs-primary-pressed: light-dark(var(--uds-semantics-backs-blue-opaque-active-hover), var(--uds-semantics-backs-blue-opaque-active-hover));
     --uds-fields-backs-primary-disabled: light-dark(var(--uds-semantics-backs-blue-opaque-hover), var(--uds-semantics-backs-blue-opaque-hover));
     --uds-fields-backs-primary-opaque-hover: light-dark(var(--uds-semantics-backs-blue-opaque-hover), var(--uds-semantics-backs-blue-opaque-hover));
     --uds-fields-backs-primary-opaque-pressed: light-dark(var(--uds-semantics-backs-blue-opaque-pressed), var(--uds-semantics-backs-blue-opaque-pressed));
     --uds-fields-backs-secondary-default: light-dark(var(--uds-semantics-backs-gray-opaque-hover), var(--uds-semantics-backs-gray-opaque-hover));
     --uds-fields-backs-secondary-hover: light-dark(var(--uds-semantics-backs-gray-opaque-pressed), var(--uds-semantics-backs-gray-opaque-pressed));
-    --uds-fields-backs-secondary-pressed: light-dark(var(--uds-semantics-backs-gray-active-opaque-hover), var(--uds-semantics-backs-gray-active-opaque-hover));
+    --uds-fields-backs-secondary-pressed: light-dark(var(--uds-semantics-backs-gray-opaque-active-hover), var(--uds-semantics-backs-gray-opaque-active-hover));
     --uds-fields-backs-secondary-disabled: light-dark(var(--uds-semantics-backs-gray-opaque-hover), var(--uds-semantics-backs-gray-opaque-hover));
     --uds-fields-backs-secondary-opaque-hover: light-dark(var(--uds-semantics-backs-gray-opaque-hover), var(--uds-semantics-backs-gray-opaque-hover));
     --uds-fields-backs-secondary-opaque-pressed: light-dark(var(--uds-semantics-backs-gray-opaque-pressed), var(--uds-semantics-backs-gray-opaque-pressed));
     --uds-fields-backs-danger-default: light-dark(var(--uds-semantics-backs-red-opaque-hover), var(--uds-semantics-backs-red-opaque-hover));
     --uds-fields-backs-danger-hover: light-dark(var(--uds-semantics-backs-red-opaque-pressed), var(--uds-semantics-backs-red-opaque-pressed));
-    --uds-fields-backs-danger-pressed: light-dark(var(--uds-semantics-backs-red-active-opaque-hover), var(--uds-semantics-backs-red-active-opaque-hover));
+    --uds-fields-backs-danger-pressed: light-dark(var(--uds-semantics-backs-red-opaque-active-hover), var(--uds-semantics-backs-red-opaque-active-hover));
     --uds-fields-backs-danger-disabled: light-dark(var(--uds-semantics-backs-red-opaque-hover), var(--uds-semantics-backs-red-opaque-hover));
     --uds-fields-backs-danger-opaque-hover: light-dark(var(--uds-semantics-backs-red-opaque-hover), var(--uds-semantics-backs-red-opaque-hover));
     --uds-fields-backs-danger-opaque-pressed: light-dark(var(--uds-semantics-backs-red-opaque-pressed), var(--uds-semantics-backs-red-opaque-pressed));
@@ -582,6 +586,10 @@
     --uds-tags-text-primary-opaque-pressed: light-dark(var(--uds-button-text-primary-opaque-pressed), var(--uds-button-text-primary-opaque-pressed));
     --uds-tags-text-primary-opaque-hover: light-dark(var(--uds-button-text-primary-opaque-hover), var(--uds-button-text-primary-opaque-hover));
     --uds-tags-text-primary-opaque-default: light-dark(var(--uds-button-text-primary-opaque-default), var(--uds-button-text-primary-opaque-default));
+    --uds-tags-text-primary-default: light-dark(var(--uds-semantics-text-white-default), var(--uds-semantics-text-white-default));
+    --uds-tags-text-primary-hover: light-dark(var(--uds-semantics-text-white-hover), var(--uds-semantics-text-white-hover));
+    --uds-tags-text-primary-pressed: light-dark(var(--uds-semantics-text-white-pressed), var(--uds-semantics-text-white-pressed));
+    --uds-tags-text-primary-disabled: light-dark(var(--uds-semantics-text-white-disabled), var(--uds-semantics-text-white-disabled));
     --uds-tags-text-secondary-opaque-pressed: light-dark(var(--uds-semantics-text-gray-pressed), var(--uds-semantics-text-gray-pressed));
     --uds-tags-text-secondary-opaque-disabled: light-dark(var(--uds-semantics-text-gray-disabled), var(--uds-semantics-text-gray-disabled));
     --uds-tags-text-secondary-opaque-hover: light-dark(var(--uds-semantics-text-gray-hover), var(--uds-semantics-text-gray-hover));

@@ -229,7 +229,7 @@
 
 .input--round,
 .input--round .input {
-    border-radius: 100px !important;
+    border-radius: var(--uds-radius-round) !important;
 }
 
 

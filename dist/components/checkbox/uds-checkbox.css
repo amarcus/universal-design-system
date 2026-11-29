@@ -170,11 +170,11 @@ label {
 }
 
 .checkbox--round {
-    border-radius: 100px !important;
+    border-radius: var(--uds-radius-round) !important;
 }
 
 .checkbox--round .checkmark {
-    border-radius: 100px !important;
+    border-radius: var(--uds-radius-round) !important;
 }
 
 
@@ -505,7 +505,7 @@ label {
 /* Filled - Primary */
 
 .checkbox--primary.checkbox--filled .checkmark {
-    border-color: var(--uds-checks-borders-white-border-default);
+    border-color: var(--uds-checks-borders-white-default);
 }
 
 .checkbox--primary.checkbox--filled:hover .checkmark {
@@ -518,7 +518,7 @@ label {
 }
 
 .checkbox--primary.checkbox--filled[disabled] .checkmark {
-    border-color: var(--uds-checks-borders-white-border-disabled);
+    border-color: var(--uds-checks-borders-white-disabled);
     background-color: transparent;
 }
 
@@ -635,7 +635,7 @@ label {
 /* Filled - Danger */
 
 .checkbox--danger.checkbox--filled .checkmark {
-    border-color: var(--uds-checks-borders-white-border-default);
+    border-color: var(--uds-checks-borders-white-default);
 }
 
 .checkbox--danger.checkbox--filled:hover .checkmark {
@@ -648,7 +648,7 @@ label {
 }
 
 .checkbox--danger.checkbox--filled[disabled] .checkmark {
-    border-color: var(--uds-checks-borders-white-border-disabled);
+    border-color: var(--uds-checks-borders-white-disabled);
     background-color: transparent;
 }
 
@@ -848,7 +848,7 @@ label {
 .checkbox--danger.checkbox--outline .checkmark,
 .checkbox--danger.checkbox--ghost .checkmark,
 .checkbox--danger.checkbox--text .checkmark {
-    border-color: var(--uds-checks-borders-red-border-default);
+    border-color: var(--uds-checks-borders-red-default);
     background-color: transparent;
 }
 
@@ -903,7 +903,7 @@ label {
 .checkbox--danger.checkbox--outline[disabled] .checkmark,
 .checkbox--danger.checkbox--ghost[disabled] .checkmark,
 .checkbox--danger.checkbox--text[disabled] .checkmark {
-    border-color: var(--uds-checks-borders-red-border-disabled);
+    border-color: var(--uds-checks-borders-red-disabled);
     background-color: transparent;
 }
 

@@ -53,7 +53,7 @@
     flex: 0 0 auto;
     margin: var(--uds-padding-tiny) 0;
     padding: var(--uds-padding-tiny);
-    border-radius: 100px;
+    border-radius: var(--uds-radius-round);
     box-sizing: border-box;
     transition: background-color 0.2s, opacity 0.2s;
 }
@@ -61,7 +61,7 @@
 .thumb {
     position: absolute;
     display: block;
-    border-radius: 100px;
+    border-radius: var(--uds-radius-round);
     transition: transform 0.2s, background-color 0.2s;
     transform: translateX(0);
 }

@@ -73,27 +73,27 @@
 /* Round */
 
 .segment--small.segment--round ::slotted(uds-button[segment-first]) {
-    --uds-button-radius: 999px 0 0 999px;
+    --uds-button-radius: var(--uds-radius-round) 0 0 var(--uds-radius-round);
 }
 
 .segment--small.segment--round ::slotted(uds-button[segment-last]) {
-    --uds-button-radius: 0 999px 999px 0;
+    --uds-button-radius: 0 var(--uds-radius-round) var(--uds-radius-round) 0;
 }
 
 .segment--medium.segment--round ::slotted(uds-button[segment-first]) {
-    --uds-button-radius: 999px 0 0 999px;
+    --uds-button-radius: var(--uds-radius-round) 0 0 var(--uds-radius-round);
 }
 
 .segment--medium.segment--round ::slotted(uds-button[segment-last]) {
-    --uds-button-radius: 0 999px 999px 0;
+    --uds-button-radius: 0 var(--uds-radius-round) var(--uds-radius-round) 0;
 }
 
 .segment--large.segment--round ::slotted(uds-button[segment-first]) {
-    --uds-button-radius: 999px 0 0 999px;
+    --uds-button-radius: var(--uds-radius-round) 0 0 var(--uds-radius-round);
 }
 
 .segment--large.segment--round ::slotted(uds-button[segment-last]) {
-    --uds-button-radius: 0 999px 999px 0;
+    --uds-button-radius: 0 var(--uds-radius-round) var(--uds-radius-round) 0;
 }
 
 

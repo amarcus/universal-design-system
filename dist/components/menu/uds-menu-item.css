@@ -124,7 +124,7 @@
 }
 
 .menu-item--round {
-    border-radius: 100px !important;
+    border-radius: var(--uds-radius-round) !important;
 }
 
 

@@ -170,11 +170,11 @@ label {
 }
 
 .radio--round {
-    border-radius: 100px !important;
+    border-radius: var(--uds-radius-round) !important;
 }
 
 .radio--round .radiomark {
-    border-radius: 100px !important;
+    border-radius: var(--uds-radius-round) !important;
 }
 
 
@@ -468,7 +468,7 @@ label {
     width: 18px;
     background-color: transparent;
     border: 1px solid;
-    border-radius: 100px;
+    border-radius: var(--uds-radius-round);
     transition: all 0.2s ease-in-out;
 }
 
@@ -480,7 +480,7 @@ label {
     top: 5px;
     width: 8px;
     height: 8px;
-    border-radius: 100px;
+    border-radius: var(--uds-radius-round);
 }
 
 .input:checked ~ .radiomark::after {
@@ -498,7 +498,7 @@ label {
 /* Filled - Primary */
 
 .radio--primary.radio--filled .radiomark {
-    border-color: var(--uds-checks-borders-white-border-default);
+    border-color: var(--uds-checks-borders-white-default);
 }
 
 .radio--primary.radio--filled:hover .radiomark {
@@ -511,7 +511,7 @@ label {
 }
 
 .radio--primary.radio--filled[disabled] .radiomark {
-    border-color: var(--uds-checks-borders-white-border-disabled);
+    border-color: var(--uds-checks-borders-white-disabled);
     background-color: transparent;
 }
 
@@ -608,7 +608,7 @@ label {
 /* Filled - Danger */
 
 .radio--danger.radio--filled .radiomark {
-    border-color: var(--uds-checks-borders-white-border-default);
+    border-color: var(--uds-checks-borders-white-default);
 }
 
 .radio--danger.radio--filled:hover .radiomark {
@@ -621,7 +621,7 @@ label {
 }
 
 .radio--danger.radio--filled[disabled] .radiomark {
-    border-color: var(--uds-checks-borders-white-border-disabled);
+    border-color: var(--uds-checks-borders-white-disabled);
     background-color: transparent;
 }
 
@@ -781,7 +781,7 @@ label {
 .radio--danger.radio--outline .radiomark,
 .radio--danger.radio--ghost .radiomark,
 .radio--danger.radio--text .radiomark {
-    border-color: var(--uds-checks-borders-red-border-default);
+    border-color: var(--uds-checks-borders-red-default);
     background-color: transparent;
 }
 
@@ -824,7 +824,7 @@ label {
 .radio--danger.radio--outline[disabled] .radiomark,
 .radio--danger.radio--ghost[disabled] .radiomark,
 .radio--danger.radio--text[disabled] .radiomark {
-    border-color: var(--uds-checks-borders-red-border-disabled);
+    border-color: var(--uds-checks-borders-red-disabled);
     background-color: transparent;
 }
 
