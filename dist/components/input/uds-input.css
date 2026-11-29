@@ -13,8 +13,12 @@
 }
 
 :host(:focus-within) .input-container:not(.input--text) .input {
-    outline: 2px solid var(--uds-focus-ring);
+    outline: 2px solid var(--uds-fields-focus-ring-strong);
     outline-offset: 1px;
+}
+
+:host(:focus-within) .input-container.input--outline .input {
+    outline-color: var(--uds-fields-focus-ring);
 }
 
 .input-container {
