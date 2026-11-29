@@ -48,7 +48,7 @@ class UdsToggle extends HTMLElement {
     _descriptionVisible = true;
   
     static get observedAttributes() {
-        return ['round', 'disabled', 'scale', 'counter', 'description'];
+        return ['round', 'disabled', 'scale', 'counter', 'description', 'checked', 'size'];
     }
 
     constructor() {
@@ -56,6 +56,7 @@ class UdsToggle extends HTMLElement {
 
         this._onClick = this._onClick.bind(this);
         this._onKeyDown = this._onKeyDown.bind(this);
+        this._onInputChange = this._onInputChange.bind(this);
         this.attachShadow({ mode: 'open', delegatesFocus: true });
 
         this.ready = new Promise(resolve => {
@@ -116,6 +117,8 @@ class UdsToggle extends HTMLElement {
         this._counterElement = this.shadowRoot.querySelector('.counter');
         this._description = this.shadowRoot.querySelector('.description');
 
+        this._input.addEventListener('change', this._onInputChange);
+
         if (this._labelSlot) {
             this._labelSlot.addEventListener('slotchange', () => this._updateState());
         }
@@ -129,6 +132,7 @@ class UdsToggle extends HTMLElement {
         
         if (this._input) {
             this._input.disabled = this.disabled;
+            this._input.checked = this.checked;
             this._input.tabIndex = this.disabled ? -1 : 0;
             this._input.setAttribute('aria-disabled', String(this.disabled));
         }
@@ -169,6 +173,18 @@ class UdsToggle extends HTMLElement {
         }
     }
 
+    _onInputChange() {
+        this.checked = this._input.checked;
+
+        this.dispatchEvent(new CustomEvent('uds-change', {
+            bubbles: true,
+            composed: true,
+            detail: {
+                checked: this.checked
+            }
+        }));
+    }
+
     _onKeyDown(event) {
         if (this.disabled) return;
 
@@ -185,6 +201,14 @@ class UdsToggle extends HTMLElement {
         }
     }
   
+    get checked() {
+        return this.hasAttribute('checked');
+    }
+
+    set checked(value) {
+        this.toggleAttribute('checked', !!value);
+    }
+
     get disabled() {
         return this.hasAttribute('disabled');
     }

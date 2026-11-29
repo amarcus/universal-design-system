@@ -9,7 +9,7 @@
 .toggle {
     display: inline-flex;
     align-items: flex-start;
-    gap: 2px;
+    gap: var(--gap-tiny);
     box-sizing: border-box;
     font-family: var(--font-sans);
     font-size: var(--font-size-medium);
@@ -51,8 +51,8 @@
     display: inline-flex;
     width: 100%;
     flex: 0 0 auto;
-    margin: 2px 0;
-    padding: 2px;
+    margin: var(--padding-tiny) 0;
+    padding: var(--padding-tiny);
     border-radius: 100px;
     box-sizing: border-box;
     transition: background-color 0.2s, opacity 0.2s;
@@ -89,21 +89,6 @@
     display: inline-flex;
     align-items: center;
     white-space: nowrap;
-}
-
-:host:has(.description:not(:empty)) {
-    height: auto;
-    align-items: flex-start;
-}
-
-.description {
-    white-space: normal;
-    max-width: 100%;
-    font-size: 12px;
-}
-
-.description:empty {
-    display: none;
 }
 
 .counter {
@@ -165,16 +150,16 @@
 }
 
 .toggle--small .label {
-    padding: 0 2px;
+    padding: 0 var(--padding-tiny);
 }
 
 :host:has(.toggle--small) .description {
-    padding: 0 2px;
-    margin-top: -2px;
+    padding: 0 var(--padding-tiny);
+    margin-top: calc(-1 * var(--padding-tiny));
 }
 
 .toggle--small .counter {
-    margin-right: 2px;
+    margin-right: var(--padding-tiny);
 }
 
 .toggle--medium .switch-wrapper {
@@ -200,16 +185,16 @@
 }
 
 .toggle--medium .label {
-    padding: 0 4px;
+    padding: 0 var(--padding-small);
 }
 
 :host:has(.toggle--medium) .description {
-    padding: 0 4px;
-    margin-top: -4px;
+    padding: 0 var(--padding-small);
+    margin-top: calc(-1 * var(--padding-small));
 }
 
 .toggle--medium .counter {
-    margin-right: 4px;
+    margin-right: var(--padding-small);
 }
 
 .toggle--large .switch-wrapper {
@@ -231,16 +216,16 @@
 }
 
 .toggle--large .label {
-    padding: 0 4px;
+    padding: 0 var(--padding-small);
 }
 
 :host:has(.toggle--large) .description {
-    padding: 0 4px;
-    margin-top: -8px;
+    padding: 0 var(--padding-small);
+    margin-top: calc(-1 * var(--padding-medium));
 }
 
 .toggle--large .counter {
-    margin-right: 4px;
+    margin-right: var(--padding-small);
 }
 
 .toggle--large .wrapper {
