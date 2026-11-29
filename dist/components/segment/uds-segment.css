@@ -24,7 +24,7 @@
 }
 
 .segment ::slotted(uds-button:not([segment-first])) {
-    margin-left: -1px;
+    margin-left: var(--gap-collapse);
 }
 
 
@@ -32,17 +32,14 @@
 
 .segment--small {
     border-radius: var(--radius-small);
-    height: var(--height-small);
 }
 
 .segment--medium {
     border-radius: var(--radius-medium);
-    height: var(--height-medium);
 }
 
 .segment--large {
     border-radius: var(--radius-large);
-    height: var(--height-large);
 }
 
 
@@ -97,4 +94,23 @@
 
 .segment--large.segment--round ::slotted(uds-button[segment-last]) {
     --uds-button-radius: 0 999px 999px 0;
+}
+
+
+/* Ghost and Text */
+
+.segment--small.segment--ghost ::slotted(uds-button) {
+    --uds-button-radius: var(--radius-small);
+}
+
+.segment--medium.segment--ghost ::slotted(uds-button) {
+    --uds-button-radius: var(--radius-medium);
+}
+
+.segment--large.segment--ghost ::slotted(uds-button) {
+    --uds-button-radius: var(--radius-large);
+}
+
+.segment.segment--text ::slotted(uds-button) {
+    --uds-button-radius: 0;
 }

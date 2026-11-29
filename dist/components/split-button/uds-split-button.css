@@ -16,7 +16,7 @@
 }
 
 .split-button.split-button--outline ::slotted(uds-toggle-button) {
-    margin-left: -1px;
+    margin-left: var(--gap-collapse);
 }
 
 .split-button.split-button--text {
