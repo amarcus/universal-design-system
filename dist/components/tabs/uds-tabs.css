@@ -26,8 +26,8 @@
 /* Level 1 - Browser-like tabs */
 
 .tabs--l1 {
-    padding: 6px 12px 0 12px;
-    background-color: var(--uds-semantics-backs-gray-default);
+    padding: var(--uds-padding-medium-compact) var(--uds-padding-large) 0;
+    background-color: var(--uds-tabs-backs-secondary-default);
     border-radius: var(--uds-radius-large) var(--uds-radius-large) 0 0;
 }
 
@@ -35,9 +35,9 @@
 /* Level 2 - Body tab */
 
 .tabs--l2 {
-    padding: 2px;
-    gap: 2px;
-    background-color: var(--uds-semantics-backs-gray-default);
+    padding: var(--uds-padding-tiny);
+    gap: var(--uds-gap-tiny);
+    background-color: var(--uds-tabs-backs-secondary-default);
     border-radius: var(--uds-radius-large);
 }
 
@@ -45,7 +45,7 @@
 /* Level 3 - Section tab */
 
 .tabs--l3 {
-    gap: 2px;
+    gap: var(--uds-gap-tiny);
 }
 
 
@@ -67,7 +67,7 @@
     height: 0;
     opacity: 0;
     pointer-events: none;
-    background-color: var(--uds-semantics-backs-white-default, #fff);
+    background-color: var(--uds-general-backs-main);
     border-radius: var(--uds-radius-medium);
     box-shadow: var(--shadow-small, 0 1px 2px rgba(0, 0, 0, 0.08));
     transform: translate3d(0, 0, 0);

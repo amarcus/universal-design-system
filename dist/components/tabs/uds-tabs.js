@@ -465,6 +465,7 @@ class UdsTabs extends HTMLElement {
 
         this._onClick = this._onClick.bind(this);
         this._onSlotChange = this._collectTabs.bind(this);
+        this._updateDelimiters = this._updateDelimiters.bind(this);
         this._updateIndicator = this._updateIndicator.bind(this);
         this.attachShadow({ mode: 'open', delegatesFocus: true });
 
@@ -482,10 +483,14 @@ class UdsTabs extends HTMLElement {
         });
 
         this.addEventListener('click', this._onClick);
+        this.addEventListener('pointerover', this._updateDelimiters);
+        this.addEventListener('pointerleave', this._updateDelimiters);
     }
 
     disconnectedCallback() {
         this.removeEventListener('click', this._onClick);
+        this.removeEventListener('pointerover', this._updateDelimiters);
+        this.removeEventListener('pointerleave', this._updateDelimiters);
         this._slot?.removeEventListener('slotchange', this._onSlotChange);
         this._resizeObserver?.disconnect();
 
@@ -577,24 +582,39 @@ class UdsTabs extends HTMLElement {
             return;
         }
 
-        const activeIndex = this._tabs.findIndex((tab, index) => {
-            const tabValue = tab.getAttribute('value') ?? String(index);
-            return tabValue === this.value;
-        });
-
         this._tabs.forEach((tab, index) => {
             const tabValue = tab.getAttribute('value') ?? String(index);
             const isActive = tabValue === this.value;
-            const showDelimiter = this.delimiters && index > 0 && index !== activeIndex && index !== activeIndex + 1;
 
             tab.level = this.level;
             tab.active = isActive;
-            tab.delimiters = showDelimiter;
             tab.fill = this.fill;
             tab.sliding = this.sliding;
         });
 
+        this._updateDelimiters();
         this._queueIndicatorUpdate();
+    }
+
+    _updateDelimiters() {
+        const isPanel = this.level === 'l4';
+
+        this._tabs.forEach((tab, index) => {
+            const previousTab = this._tabs[index - 1];
+            let isVisible = this.delimiters && index > 0;
+
+            if (isVisible && !isPanel) {
+                isVisible = !this._isHighlighted(previousTab) && !this._isHighlighted(tab);
+            }
+
+            tab.delimiters = isVisible;
+        });
+    }
+
+    _isHighlighted(tab) {
+        const isHovered = tab.matches(':hover') && !tab.disabled;
+
+        return tab.active || isHovered;
     }
 
     _collectTabs() {
