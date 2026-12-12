@@ -6,7 +6,7 @@ import { HIDDEN_CONTROL } from './helpers/axes.js';
 const LEVELS = ['browser', 'panel', 'section', 'body'];
 const DELIMITER_MODES = ['default', 'with delimiters'];
 const DELIMITED_MODE = 'with delimiters';
-const FILL_WIDTH = '600px';
+const STRETCH_WIDTH = '600px';
 
 const TABS = [
   { value: 'overview', label: 'Overview' },
@@ -19,7 +19,7 @@ function renderCloseButton(args) {
     return nothing;
   }
   return html`
-    <uds-button slot="button" type="secondary" variant="ghost" size="small">
+    <uds-button slot="button" type="secondary" variant="text" size="small">
       <i slot="icon" data-lucide="x"></i>
     </uds-button>
   `;
@@ -42,7 +42,7 @@ function renderTabs(args) {
       level=${args.level}
       value=${TABS[0].value}
       ?delimiters=${args.delimiters}
-      ?fill=${args.fill}
+      ?stretch=${args.stretch}
       ?sliding=${args.sliding}
     >
       ${TABS.map(tab => renderTab(tab, args))}
@@ -62,7 +62,7 @@ export default {
     counter: { control: 'text' },
     closeButton: { control: 'boolean' },
     delimiters: { control: 'boolean' },
-    fill: { control: 'boolean' },
+    stretch: { control: 'boolean' },
     sliding: { control: 'boolean' }
   },
   args: {
@@ -72,7 +72,7 @@ export default {
     counter: '',
     closeButton: true,
     delimiters: false,
-    fill: false,
+    stretch: false,
     sliding: false
   }
 };
@@ -87,9 +87,9 @@ export const WithDelimiters = {
   args: { delimiters: true }
 };
 
-export const Fill = {
-  args: { fill: true },
-  render: args => html`<div style="width: ${FILL_WIDTH};">${renderTabs(args)}</div>`
+export const Stretch = {
+  args: { stretch: true },
+  render: args => html`<div style="width: ${STRETCH_WIDTH};">${renderTabs(args)}</div>`
 };
 
 export const Sliding = {
@@ -100,7 +100,7 @@ export const AllLevels = {
   argTypes: {
     level: HIDDEN_CONTROL,
     delimiters: HIDDEN_CONTROL,
-    fill: HIDDEN_CONTROL
+    stretch: HIDDEN_CONTROL
   },
   render: args => renderMatrix(
     {

@@ -66,25 +66,25 @@
     display: block;
 }
 
-:host([fill]) {
+:host([stretch]) {
     display: block;
 }
 
-:host([fill]) .tab {
+:host([stretch]) .tab {
     width: 100%;
 }
 
-:host([fill]) .cell {
+:host([stretch]) .cell {
     display: flex;
     width: 100%;
 }
 
-:host([fill]) .wrapper {
+:host([stretch]) .wrapper {
     display: flex;
     width: 100%;
 }
 
-:host([fill]) .content {
+:host([stretch]) .content {
     display: flex;
     width: 100%;
     justify-content: center;
@@ -229,7 +229,7 @@
     height: 20px;
 }
 
-:host([fill]) .tab--l1 .label {
+:host([stretch]) .tab--l1 .label {
     width: 100%;
     text-align: left;
 }

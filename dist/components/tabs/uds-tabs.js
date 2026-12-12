@@ -110,7 +110,7 @@ class UdsTab extends HTMLElement {
 
   
     static get observedAttributes() {
-        return ['level', 'active', 'disabled', 'counter', 'delimiters', 'fill', 'sliding'];
+        return ['level', 'active', 'disabled', 'counter', 'delimiters', 'stretch', 'sliding'];
     }
 
     constructor() {
@@ -315,12 +315,12 @@ class UdsTab extends HTMLElement {
     }
 
 
-    get fill() {
-        return this.hasAttribute('fill');
+    get stretch() {
+        return this.hasAttribute('stretch');
     }
 
-    set fill(value) {
-        this.toggleAttribute('fill', Boolean(value));
+    set stretch(value) {
+        this.toggleAttribute('stretch', Boolean(value));
     }
 
     get sliding() {
@@ -457,7 +457,7 @@ class UdsTabs extends HTMLElement {
     _indicatorTransitionTimeout = 0;
   
     static get observedAttributes() {
-        return ['level', 'value', 'delimiters', 'fill', 'width', 'sliding'];
+        return ['level', 'value', 'delimiters', 'stretch', 'width', 'sliding'];
     }
 
     constructor() {
@@ -556,7 +556,7 @@ class UdsTabs extends HTMLElement {
         this._tabBar.classList.remove('tabs--l1', 'tabs--l2', 'tabs--l3', 'tabs--l4');
         this._tabBar.classList.add(`tabs--${this.level}`);
         this._tabBar.classList.toggle('tabs--delimiters', this.delimiters);
-        this._tabBar.classList.toggle('tabs--fill', this.fill);
+        this._tabBar.classList.toggle('tabs--stretch', this.stretch);
         this._tabBar.classList.toggle('tabs--sliding', this.sliding);
 
         if (this.sliding && !this._indicatorInitialized && this._indicator) {
@@ -574,7 +574,7 @@ class UdsTabs extends HTMLElement {
             }
         }
 
-        this.style.width = this.width || (this.fill ? '100%' : '');
+        this.style.width = this.width || (this.stretch ? '100%' : '');
 
         if (!this.value && this._tabs.length > 0) {
             const firstValue = this._tabs[0].getAttribute('value') ?? '0';
@@ -588,7 +588,7 @@ class UdsTabs extends HTMLElement {
 
             tab.level = this.level;
             tab.active = isActive;
-            tab.fill = this.fill;
+            tab.stretch = this.stretch;
             tab.sliding = this.sliding;
         });
 
@@ -750,12 +750,12 @@ class UdsTabs extends HTMLElement {
         this.toggleAttribute('delimiters', Boolean(value));
     }
 
-    get fill() {
-        return this.hasAttribute('fill');
+    get stretch() {
+        return this.hasAttribute('stretch');
     }
 
-    set fill(value) {
-        this.toggleAttribute('fill', Boolean(value));
+    set stretch(value) {
+        this.toggleAttribute('stretch', Boolean(value));
     }
 
     get sliding() {

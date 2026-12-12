@@ -64,7 +64,7 @@
                                 <i slot="icon" data-lucide="star"></i>
                                 Overview
                                 <i slot="icon-right" data-lucide="info"></i>
-                                <uds-button slot="button" type="secondary" variant="ghost" size="small">
+                                <uds-button slot="button" type="secondary" variant="text" size="small">
                                     <i slot="icon" data-lucide="x"></i>
                                 </uds-button>
                             </uds-tab>
@@ -72,7 +72,7 @@
                                 <i slot="icon" data-lucide="star"></i>
                                 Details
                                 <i slot="icon-right" data-lucide="info"></i>
-                                <uds-button slot="button" type="secondary" variant="ghost" size="small">
+                                <uds-button slot="button" type="secondary" variant="text" size="small">
                                     <i slot="icon" data-lucide="x"></i>
                                 </uds-button>
                             </uds-tab>
@@ -80,7 +80,7 @@
                                 <i slot="icon" data-lucide="star"></i>
                                 Settings
                                 <i slot="icon-right" data-lucide="info"></i>
-                                <uds-button slot="button" type="secondary" variant="ghost" size="small">
+                                <uds-button slot="button" type="secondary" variant="text" size="small">
                                     <i slot="icon" data-lucide="x"></i>
                                 </uds-button>
                             </uds-tab>
@@ -95,7 +95,7 @@
                                 <i slot="icon" data-lucide="star"></i>
                                 Overview
                                 <i slot="icon-right" data-lucide="info"></i>
-                                <uds-button slot="button" type="secondary" variant="ghost" size="small">
+                                <uds-button slot="button" type="secondary" variant="text" size="small">
                                     <i slot="icon" data-lucide="x"></i>
                                 </uds-button>
                             </uds-tab>
@@ -103,7 +103,7 @@
                                 <i slot="icon" data-lucide="star"></i>
                                 Details
                                 <i slot="icon-right" data-lucide="info"></i>
-                                <uds-button slot="button" type="secondary" variant="ghost" size="small">
+                                <uds-button slot="button" type="secondary" variant="text" size="small">
                                     <i slot="icon" data-lucide="x"></i>
                                 </uds-button>
                             </uds-tab>
@@ -111,7 +111,7 @@
                                 <i slot="icon" data-lucide="star"></i>
                                 Settings
                                 <i slot="icon-right" data-lucide="info"></i>
-                                <uds-button slot="button" type="secondary" variant="ghost" size="small">
+                                <uds-button slot="button" type="secondary" variant="text" size="small">
                                     <i slot="icon" data-lucide="x"></i>
                                 </uds-button>
                             </uds-tab>
@@ -325,21 +325,21 @@
             </div>
         </div>
 
-        <!-- Fill -->
-        <div class="period" data-period="fill">
-            <div class="period-title">Fill</div>
+        <!-- Stretch -->
+        <div class="period" data-period="stretch">
+            <div class="period-title">Stretch</div>
 
             <div class="row">
                 <div class="cell row-title">Browser</div>
 
                 <div class="group" data-group="default">
                     <div class="cell">
-                        <uds-tabs level="browser" value="overview" fill>
+                        <uds-tabs level="browser" value="overview" stretch>
                             <uds-tab value="overview">
                                 <i slot="icon" data-lucide="star"></i>
                                 Overview
                                 <i slot="icon-right" data-lucide="info"></i>
-                                <uds-button slot="button" type="secondary" variant="ghost" size="small">
+                                <uds-button slot="button" type="secondary" variant="text" size="small">
                                     <i slot="icon" data-lucide="x"></i>
                                 </uds-button>
                             </uds-tab>
@@ -347,7 +347,7 @@
                                 <i slot="icon" data-lucide="star"></i>
                                 Details
                                 <i slot="icon-right" data-lucide="info"></i>
-                                <uds-button slot="button" type="secondary" variant="ghost" size="small">
+                                <uds-button slot="button" type="secondary" variant="text" size="small">
                                     <i slot="icon" data-lucide="x"></i>
                                 </uds-button>
                             </uds-tab>
@@ -355,7 +355,7 @@
                                 <i slot="icon" data-lucide="star"></i>
                                 Settings
                                 <i slot="icon-right" data-lucide="info"></i>
-                                <uds-button slot="button" type="secondary" variant="ghost" size="small">
+                                <uds-button slot="button" type="secondary" variant="text" size="small">
                                     <i slot="icon" data-lucide="x"></i>
                                 </uds-button>
                             </uds-tab>
@@ -365,12 +365,12 @@
 
                 <div class="group" data-group="delimiters">
                     <div class="cell">
-                        <uds-tabs level="browser" value="overview" delimiters fill>
+                        <uds-tabs level="browser" value="overview" delimiters stretch>
                             <uds-tab value="overview">
                                 <i slot="icon" data-lucide="star"></i>
                                 Overview
                                 <i slot="icon-right" data-lucide="info"></i>
-                                <uds-button slot="button" type="secondary" variant="ghost" size="small">
+                                <uds-button slot="button" type="secondary" variant="text" size="small">
                                     <i slot="icon" data-lucide="x"></i>
                                 </uds-button>
                             </uds-tab>
@@ -378,7 +378,7 @@
                                 <i slot="icon" data-lucide="star"></i>
                                 Details
                                 <i slot="icon-right" data-lucide="info"></i>
-                                <uds-button slot="button" type="secondary" variant="ghost" size="small">
+                                <uds-button slot="button" type="secondary" variant="text" size="small">
                                     <i slot="icon" data-lucide="x"></i>
                                 </uds-button>
                             </uds-tab>
@@ -386,7 +386,7 @@
                                 <i slot="icon" data-lucide="star"></i>
                                 Settings
                                 <i slot="icon-right" data-lucide="info"></i>
-                                <uds-button slot="button" type="secondary" variant="ghost" size="small">
+                                <uds-button slot="button" type="secondary" variant="text" size="small">
                                     <i slot="icon" data-lucide="x"></i>
                                 </uds-button>
                             </uds-tab>
@@ -400,7 +400,7 @@
 
                 <div class="group" data-group="default">
                     <div class="cell">
-                        <uds-tabs level="body" value="overview" fill>
+                        <uds-tabs level="body" value="overview" stretch>
                             <uds-tab value="overview" counter="3">
                                 <i slot="icon-top" data-lucide="star"></i>
                                 <i slot="icon" data-lucide="star"></i>
@@ -434,7 +434,7 @@
 
                 <div class="group" data-group="delimiters">
                     <div class="cell">
-                        <uds-tabs level="body" value="overview" delimiters fill>
+                        <uds-tabs level="body" value="overview" delimiters stretch>
                             <uds-tab value="overview" counter="3">
                                 <i slot="icon-top" data-lucide="star"></i>
                                 <i slot="icon" data-lucide="star"></i>
@@ -472,7 +472,7 @@
 
                 <div class="group" data-group="default">
                     <div class="cell">
-                        <uds-tabs level="section" value="overview" fill>
+                        <uds-tabs level="section" value="overview" stretch>
                             <uds-tab value="overview">
                                 <i slot="icon" data-lucide="star"></i>
                                 Overview
@@ -503,7 +503,7 @@
 
                 <div class="group" data-group="delimiters">
                     <div class="cell">
-                        <uds-tabs level="section" value="overview" delimiters fill>
+                        <uds-tabs level="section" value="overview" delimiters stretch>
                             <uds-tab value="overview">
                                 <i slot="icon" data-lucide="star"></i>
                                 Overview
@@ -538,7 +538,7 @@
 
                 <div class="group" data-group="default">
                     <div class="cell">
-                        <uds-tabs level="panel" value="overview" fill>
+                        <uds-tabs level="panel" value="overview" stretch>
                             <uds-tab value="overview">
                                 <i slot="icon" data-lucide="star"></i>
                                 Overview
@@ -569,7 +569,7 @@
 
                 <div class="group" data-group="delimiters">
                     <div class="cell">
-                        <uds-tabs level="panel" value="overview" delimiters fill>
+                        <uds-tabs level="panel" value="overview" delimiters stretch>
                             <uds-tab value="overview">
                                 <i slot="icon" data-lucide="star"></i>
                                 Overview

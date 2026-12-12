@@ -13,11 +13,11 @@
     isolation: isolate;
 }
 
-.tabs--fill {
+.tabs--stretch {
     width: 100%;
 }
 
-.tabs--fill ::slotted(uds-tab) {
+.tabs--stretch ::slotted(uds-tab) {
     flex: 1 1 0;
     min-width: 0;
 }
