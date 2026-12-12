@@ -92,8 +92,6 @@ class UdsInput extends HTMLElement {
         this._buttonSlot?.addEventListener('slotchange', this._onSuffixSlotsChange);
         this._clearButtonSlot?.addEventListener('slotchange', this._onSuffixSlotsChange);
 
-        this._resizer?.addEventListener('mousedown', this._boundResizerHandler);
-
         this._suffixResizeObserver = new ResizeObserver(() => {
             this._updateSuffixWidth();
         });
@@ -131,8 +129,6 @@ class UdsInput extends HTMLElement {
         this._iconSlot?.removeEventListener('slotchange', this._onIconSlotChange);
         this._buttonSlot?.removeEventListener('slotchange', this._onSuffixSlotsChange);
         this._clearButtonSlot?.removeEventListener('slotchange', this._onSuffixSlotsChange);
-
-        this._resizer?.removeEventListener('mousedown', this._boundResizerHandler);
 
         this._suffixResizeObserver?.disconnect();
     }
@@ -177,10 +173,7 @@ class UdsInput extends HTMLElement {
         this._clearButtonSlot = this.shadowRoot.querySelector('slot[name="clear-button"]');
         this._counterElement = this.shadowRoot.querySelector('.counter');
         this._descriptionElement = this.shadowRoot.querySelector('.description');
-        this._resizer = this.shadowRoot.querySelector('.resizer');
         this._suffix = this.shadowRoot.querySelector('.suffix');
-        
-        this._boundResizerHandler = this._onResizerMouseDown.bind(this);
 
         this._updateState();
         this._resolveReady();
@@ -270,10 +263,6 @@ class UdsInput extends HTMLElement {
         this._input.required = this.required;
         this._textarea.required = this.required;
 
-        if (this._resizer) {
-            this._resizer.style.display = this.hasAttribute('resizer') ? '' : 'none';
-        }
-
         this._onIconSlotChange();
         this._onSuffixSlotsChange();
     }
@@ -322,26 +311,6 @@ class UdsInput extends HTMLElement {
             composed: true,
             detail: { value: this.value }
         }));
-    }
-  
-    _onResizerMouseDown(event) {
-        event.preventDefault();
-        
-        const startY = event.clientY;
-        const startHeight = this._textarea.offsetHeight;
-        
-        const onMouseMove = (moveEvent) => {
-            const deltaY = moveEvent.clientY - startY;
-            this._textarea.style.height = `${startHeight + deltaY}px`;
-        };
-        
-        const onMouseUp = () => {
-            document.removeEventListener('mousemove', onMouseMove);
-            document.removeEventListener('mouseup', onMouseUp);
-        };
-        
-        document.addEventListener('mousemove', onMouseMove);
-        document.addEventListener('mouseup', onMouseUp);
     }
 
     _onIconSlotChange() {
