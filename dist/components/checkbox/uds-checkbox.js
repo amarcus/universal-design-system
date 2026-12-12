@@ -131,7 +131,7 @@ class UdsCheckbox extends HTMLElement {
     _updateState() {
         if (!this._container || !this._checkbox) return;
 
-        this._container.classList.remove('checkbox--filled', 'checkbox--outline', 'checkbox--ghost', 'checkbox--text');
+        this._container.classList.remove('checkbox--fill', 'checkbox--outline', 'checkbox--ghost', 'checkbox--text');
         this._container.classList.add(`checkbox--${this.variant}`);
 
         this._container.classList.remove('checkbox--primary', 'checkbox--secondary', 'checkbox--danger');

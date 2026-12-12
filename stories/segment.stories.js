@@ -27,7 +27,7 @@ export default {
     round: { control: 'boolean' }
   },
   args: {
-    variant: 'filled',
+    variant: 'fill',
     type: 'primary',
     size: 'medium',
     value: 'day',

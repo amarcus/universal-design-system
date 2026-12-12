@@ -67,14 +67,14 @@
             </div>
         </div>
 
-        <!-- Filled -->
-        <div class="period" data-period="filled">
+        <!-- Fill -->
+        <div class="period" data-period="fill">
             <div class="row">
-                <div class="cell row-title">Filled</div>
+                <div class="cell row-title">Fill</div>
 
                 <div class="group" data-group="primary">
                     <div class="cell" data-cell="small">
-                        <uds-split-button type="primary" size="small" variant="filled" counter="3">
+                        <uds-split-button type="primary" size="small" variant="fill" counter="3">
                             <uds-button>Action</uds-button>
                             <uds-toggle-button>
                                 <i slot="icon-right" data-lucide="chevron-down"></i>
@@ -82,7 +82,7 @@
                         </uds-split-button>
                     </div>
                     <div class="cell" data-cell="medium">
-                        <uds-split-button type="primary" size="medium" variant="filled" counter="3">
+                        <uds-split-button type="primary" size="medium" variant="fill" counter="3">
                             <uds-button>Action</uds-button>
                             <uds-toggle-button>
                                 <i slot="icon-right" data-lucide="chevron-down"></i>
@@ -90,7 +90,7 @@
                         </uds-split-button>
                     </div>
                     <div class="cell" data-cell="large">
-                        <uds-split-button type="primary" size="large" variant="filled" counter="3">
+                        <uds-split-button type="primary" size="large" variant="fill" counter="3">
                             <uds-button>Action</uds-button>
                             <uds-toggle-button>
                                 <i slot="icon-right" data-lucide="chevron-down"></i>
@@ -101,7 +101,7 @@
 
                 <div class="group" data-group="secondary">
                     <div class="cell" data-cell="small">
-                        <uds-split-button type="secondary" size="small" variant="filled" counter="3">
+                        <uds-split-button type="secondary" size="small" variant="fill" counter="3">
                             <uds-button>Action</uds-button>
                             <uds-toggle-button>
                                 <i slot="icon-right" data-lucide="chevron-down"></i>
@@ -109,7 +109,7 @@
                         </uds-split-button>
                     </div>
                     <div class="cell" data-cell="medium">
-                        <uds-split-button type="secondary" size="medium" variant="filled" counter="3">
+                        <uds-split-button type="secondary" size="medium" variant="fill" counter="3">
                             <uds-button>Action</uds-button>
                             <uds-toggle-button>
                                 <i slot="icon-right" data-lucide="chevron-down"></i>
@@ -117,7 +117,7 @@
                         </uds-split-button>
                     </div>
                     <div class="cell" data-cell="large">
-                        <uds-split-button type="secondary" size="large" variant="filled" counter="3">
+                        <uds-split-button type="secondary" size="large" variant="fill" counter="3">
                             <uds-button>Action</uds-button>
                             <uds-toggle-button>
                                 <i slot="icon-right" data-lucide="chevron-down"></i>
@@ -128,7 +128,7 @@
 
                 <div class="group" data-group="danger">
                     <div class="cell" data-cell="small">
-                        <uds-split-button type="danger" size="small" variant="filled" counter="3">
+                        <uds-split-button type="danger" size="small" variant="fill" counter="3">
                             <uds-button>Action</uds-button>
                             <uds-toggle-button>
                                 <i slot="icon-right" data-lucide="chevron-down"></i>
@@ -136,7 +136,7 @@
                         </uds-split-button>
                     </div>
                     <div class="cell" data-cell="medium">
-                        <uds-split-button type="danger" size="medium" variant="filled" counter="3">
+                        <uds-split-button type="danger" size="medium" variant="fill" counter="3">
                             <uds-button>Action</uds-button>
                             <uds-toggle-button>
                                 <i slot="icon-right" data-lucide="chevron-down"></i>
@@ -144,7 +144,7 @@
                         </uds-split-button>
                     </div>
                     <div class="cell" data-cell="large">
-                        <uds-split-button type="danger" size="large" variant="filled" counter="3">
+                        <uds-split-button type="danger" size="large" variant="fill" counter="3">
                             <uds-button>Action</uds-button>
                             <uds-toggle-button>
                                 <i slot="icon-right" data-lucide="chevron-down"></i>

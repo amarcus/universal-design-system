@@ -82,7 +82,7 @@ class UdsSplitButton extends HTMLElement {
 
     _initDefaults() {
         if (!this.hasAttribute('type')) this.type = 'primary';
-        if (!this.hasAttribute('variant')) this.variant = 'filled';
+        if (!this.hasAttribute('variant')) this.variant = 'fill';
         if (!this.hasAttribute('size')) this.size = 'medium';
     }
 
@@ -111,7 +111,7 @@ class UdsSplitButton extends HTMLElement {
     _updateState() {
         if (!this._splitButton) return;
         
-        this._splitButton.classList.remove('split-button--filled', 'split-button--outline', 'split-button--ghost', 'split-button--text');
+        this._splitButton.classList.remove('split-button--fill', 'split-button--outline', 'split-button--ghost', 'split-button--text');
         this._splitButton.classList.add(`split-button--${this.variant}`);
         
         this._splitButton.classList.remove('split-button--primary', 'split-button--secondary', 'split-button--danger');

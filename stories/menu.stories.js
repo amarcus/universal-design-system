@@ -66,7 +66,7 @@ export default {
     variant: { control: 'inline-radio', options: VARIANTS }
   },
   args: {
-    variant: 'filled'
+    variant: 'fill'
   }
 };
 

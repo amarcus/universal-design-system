@@ -94,7 +94,7 @@ class UdsButton extends HTMLElement {
 
     _initDefaults() {
         if (!this.hasAttribute('type')) this.type = 'primary';
-        if (!this.hasAttribute('variant')) this.variant = 'filled';
+        if (!this.hasAttribute('variant')) this.variant = 'fill';
         if (!this.hasAttribute('size')) this.size = 'medium';
     }
 
@@ -129,7 +129,7 @@ class UdsButton extends HTMLElement {
     _updateState() {
         if (!this._button) return;
         
-        this._button.classList.remove('button--filled', 'button--outline', 'button--ghost', 'button--text');
+        this._button.classList.remove('button--fill', 'button--outline', 'button--ghost', 'button--text');
         this._button.classList.add(`button--${this.variant}`);
         
         this._button.classList.remove('button--primary', 'button--secondary', 'button--danger');

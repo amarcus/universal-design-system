@@ -225,7 +225,7 @@ function onSizeChange() {
 
 function onStyleChange() {
     const visibleStyles = {
-        filled: document.querySelector('input[name="component-style"][value="filled"]').checked,
+        fill: document.querySelector('input[name="component-style"][value="fill"]').checked,
         outline: document.querySelector('input[name="component-style"][value="outline"]').checked,
         ghost: document.querySelector('input[name="component-style"][value="ghost"]').checked,
         text: document.querySelector('input[name="component-style"][value="text"]').checked
@@ -426,7 +426,7 @@ function updateTable() {
 function updateStandardTable() {
     const getVisibleComponentWidth = (size) => {
         const cells = Array.from(
-            document.querySelectorAll(`div[data-period="filled"] div[data-group="primary"] div[data-cell="${size}"]`)
+            document.querySelectorAll(`div[data-period="fill"] div[data-group="primary"] div[data-cell="${size}"]`)
         );
 
         const visibleCell = cells.find(cell => cell.offsetParent !== null);
@@ -467,15 +467,15 @@ function updateStandardTable() {
 
 function updateSegmentTable() {
     const componentSmallWidth = document.querySelector(
-        `div[data-period="filled"] div[data-group="primary"] div[data-cell="small"] uds-segment`
+        `div[data-period="fill"] div[data-group="primary"] div[data-cell="small"] uds-segment`
     ).getBoundingClientRect().width;
 
     const componentMediumWidth = document.querySelector(
-        `div[data-period="filled"] div[data-group="primary"] div[data-cell="medium"] uds-segment`
+        `div[data-period="fill"] div[data-group="primary"] div[data-cell="medium"] uds-segment`
     ).getBoundingClientRect().width;
 
     const componentLargeWidth = document.querySelector(
-        `div[data-period="filled"] div[data-group="primary"] div[data-cell="large"] uds-segment`
+        `div[data-period="fill"] div[data-group="primary"] div[data-cell="large"] uds-segment`
     ).getBoundingClientRect().width;
 
     const smallCells = document.querySelectorAll('.header div[data-group="small"]');
@@ -1454,7 +1454,7 @@ function onTabsNumberChange() {
 
                 tab.removeAttribute('active');
                 tab.removeAttribute('delimiters');
-                tab.removeAttribute('fill');
+                tab.removeAttribute('stretch');
 
                 tab.setAttribute('value', `tab${i + 1}`);
                 tab.label = labels[i] || `Item ${i + 1}`;
@@ -1488,7 +1488,7 @@ function onInputWidthChange() {
     const value = inputWidth.value.trim();
 
     if (document.body.id === 'page-tabs') {
-        const cells = document.querySelectorAll('#page-tabs .period[data-period="fill"] .group > .cell');
+        const cells = document.querySelectorAll('#page-tabs .period[data-period="stretch"] .group > .cell');
 
         if (!value) {
             cells.forEach(cell => {

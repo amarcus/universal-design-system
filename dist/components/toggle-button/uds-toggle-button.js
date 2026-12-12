@@ -96,7 +96,7 @@ class UdsToggleButton extends HTMLElement {
 
     _initDefaults() {
         if (!this.hasAttribute('type')) this.type = 'primary';
-        if (!this.hasAttribute('variant')) this.variant = 'filled';
+        if (!this.hasAttribute('variant')) this.variant = 'fill';
         if (!this.hasAttribute('size')) this.size = 'medium';
     }
 
@@ -141,7 +141,7 @@ class UdsToggleButton extends HTMLElement {
     _updateState() {
         if (!this._button) return;
         
-        this._button.classList.remove('toggle-button--filled', 'toggle-button--outline', 'toggle-button--ghost', 'toggle-button--text');
+        this._button.classList.remove('toggle-button--fill', 'toggle-button--outline', 'toggle-button--ghost', 'toggle-button--text');
         this._button.classList.add(`toggle-button--${this.variant}`);
         
         this._button.classList.remove('toggle-button--primary', 'toggle-button--secondary', 'toggle-button--danger');

@@ -26,7 +26,7 @@
             </div>
         </div>
 
-        <div class="period" data-period="filled">
+        <div class="period" data-period="fill">
             <div class="row">
                 <div class="cell row-title">
                     <uds-toggle size="small" counter="3">

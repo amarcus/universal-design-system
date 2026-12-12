@@ -291,153 +291,153 @@
     color: var(--uds-fields-text-danger-placeholder);
 }
 
-/* Filled - Primary */
+/* Fill - Primary */
 
-.input--primary.input--filled {
+.input--primary.input--fill {
     color: var(--uds-fields-text-primary-default);
 }
 
-.input--primary.input--filled .input,
-.input--primary.input--filled .textarea {
+.input--primary.input--fill .input,
+.input--primary.input--fill .textarea {
     background-color: var(--uds-fields-backs-primary-default);
 }
 
-.input--primary.input--filled:not(.input--readonly):hover {
+.input--primary.input--fill:not(.input--readonly):hover {
     color: var(--uds-fields-text-primary-hover);
 }
 
-.input--primary.input--filled:not(.input--readonly):hover .input,
-.input--primary.input--filled:not(.input--readonly):hover .textarea {
+.input--primary.input--fill:not(.input--readonly):hover .input,
+.input--primary.input--fill:not(.input--readonly):hover .textarea {
     background-color: var(--uds-fields-backs-primary-hover);
 }
 
-.input--primary.input--filled:not(.input--readonly):active,
-:host(:focus-within) .input--primary.input--filled:not(.input--readonly):active {
+.input--primary.input--fill:not(.input--readonly):active,
+:host(:focus-within) .input--primary.input--fill:not(.input--readonly):active {
     color: var(--uds-fields-text-primary-pressed);
 }
 
-.input--primary.input--filled:not(.input--readonly):active .input,
-.input--primary.input--filled:not(.input--readonly):active .textarea,
-:host(:focus-within) .input--primary.input--filled:not(.input--readonly):active .input,
-:host(:focus-within) .input--primary.input--filled:not(.input--readonly):active .textarea {
+.input--primary.input--fill:not(.input--readonly):active .input,
+.input--primary.input--fill:not(.input--readonly):active .textarea,
+:host(:focus-within) .input--primary.input--fill:not(.input--readonly):active .input,
+:host(:focus-within) .input--primary.input--fill:not(.input--readonly):active .textarea {
     background-color: var(--uds-fields-backs-primary-pressed);
 }
 
-:host(:focus-within) .input--primary.input--filled {
+:host(:focus-within) .input--primary.input--fill {
     color: var(--uds-fields-text-primary-default);
 }
 
-:host(:focus-within) .input--primary.input--filled .input,
-:host(:focus-within) .input--primary.input--filled .textarea {
+:host(:focus-within) .input--primary.input--fill .input,
+:host(:focus-within) .input--primary.input--fill .textarea {
     background-color: var(--uds-fields-backs-primary-focused);
 }
 
-:host([disabled]) .input--primary.input--filled {
+:host([disabled]) .input--primary.input--fill {
     color: var(--uds-fields-text-primary-disabled);
 }
 
-:host([disabled]) .input--primary.input--filled .input,
-:host([disabled]) .input--primary.input--filled .textarea {
+:host([disabled]) .input--primary.input--fill .input,
+:host([disabled]) .input--primary.input--fill .textarea {
     background-color: var(--uds-fields-backs-primary-disabled);
 }
 
-/* Filled - Secondary */
+/* Fill - Secondary */
 
-.input--secondary.input--filled {
+.input--secondary.input--fill {
     color: var(--uds-fields-text-secondary-default);
 }
 
-.input--secondary.input--filled .input,
-.input--secondary.input--filled .textarea {
+.input--secondary.input--fill .input,
+.input--secondary.input--fill .textarea {
     background-color: var(--uds-fields-backs-secondary-default);
 }
 
-.input--secondary.input--filled:not(.input--readonly):hover {
+.input--secondary.input--fill:not(.input--readonly):hover {
     color: var(--uds-fields-text-secondary-hover);
 }
 
-.input--secondary.input--filled:not(.input--readonly):hover .input,
-.input--secondary.input--filled:not(.input--readonly):hover .textarea {
+.input--secondary.input--fill:not(.input--readonly):hover .input,
+.input--secondary.input--fill:not(.input--readonly):hover .textarea {
     background-color: var(--uds-fields-backs-secondary-hover);
 }
 
-.input--secondary.input--filled:not(.input--readonly):active,
-:host(:focus-within) .input--secondary.input--filled:not(.input--readonly):active {
+.input--secondary.input--fill:not(.input--readonly):active,
+:host(:focus-within) .input--secondary.input--fill:not(.input--readonly):active {
     color: var(--uds-fields-text-secondary-pressed);
 }
 
-.input--secondary.input--filled:not(.input--readonly):active .input,
-.input--secondary.input--filled:not(.input--readonly):active .textarea,
-:host(:focus-within) .input--secondary.input--filled:not(.input--readonly):active .input,
-:host(:focus-within) .input--secondary.input--filled:not(.input--readonly):active .textarea {
+.input--secondary.input--fill:not(.input--readonly):active .input,
+.input--secondary.input--fill:not(.input--readonly):active .textarea,
+:host(:focus-within) .input--secondary.input--fill:not(.input--readonly):active .input,
+:host(:focus-within) .input--secondary.input--fill:not(.input--readonly):active .textarea {
     background-color: var(--uds-fields-backs-secondary-pressed);
 }
 
-:host(:focus-within) .input--secondary.input--filled {
+:host(:focus-within) .input--secondary.input--fill {
     color: var(--uds-fields-text-secondary-default);
 }
 
-:host(:focus-within) .input--secondary.input--filled .input,
-:host(:focus-within) .input--secondary.input--filled .textarea {
+:host(:focus-within) .input--secondary.input--fill .input,
+:host(:focus-within) .input--secondary.input--fill .textarea {
     background-color: var(--uds-fields-backs-secondary-focused);
 }
 
-:host([disabled]) .input--secondary.input--filled {
+:host([disabled]) .input--secondary.input--fill {
     color: var(--uds-fields-text-secondary-disabled);
 }
 
-:host([disabled]) .input--secondary.input--filled .input,
-:host([disabled]) .input--secondary.input--filled .textarea {
+:host([disabled]) .input--secondary.input--fill .input,
+:host([disabled]) .input--secondary.input--fill .textarea {
     background-color: var(--uds-fields-backs-secondary-disabled);
 }
 
-/* Filled - Danger */
+/* Fill - Danger */
 
-.input--danger.input--filled {
+.input--danger.input--fill {
     color: var(--uds-fields-text-danger-default);
 }
 
-.input--danger.input--filled .input,
-.input--danger.input--filled .textarea {
+.input--danger.input--fill .input,
+.input--danger.input--fill .textarea {
     background-color: var(--uds-fields-backs-danger-default);
 }
 
-.input--danger.input--filled:not(.input--readonly):hover {
+.input--danger.input--fill:not(.input--readonly):hover {
     color: var(--uds-fields-text-danger-hover);
 }
 
-.input--danger.input--filled:not(.input--readonly):hover .input,
-.input--danger.input--filled:not(.input--readonly):hover .textarea {
+.input--danger.input--fill:not(.input--readonly):hover .input,
+.input--danger.input--fill:not(.input--readonly):hover .textarea {
     background-color: var(--uds-fields-backs-danger-hover);
 }
 
-.input--danger.input--filled:not(.input--readonly):active,
-:host(:focus-within) .input--danger.input--filled:not(.input--readonly):active {
+.input--danger.input--fill:not(.input--readonly):active,
+:host(:focus-within) .input--danger.input--fill:not(.input--readonly):active {
     color: var(--uds-fields-text-danger-pressed);
 }
 
-.input--danger.input--filled:not(.input--readonly):active .input,
-.input--danger.input--filled:not(.input--readonly):active .textarea,
-:host(:focus-within) .input--danger.input--filled:not(.input--readonly):active .input,
-:host(:focus-within) .input--danger.input--filled:not(.input--readonly):active .textarea {
+.input--danger.input--fill:not(.input--readonly):active .input,
+.input--danger.input--fill:not(.input--readonly):active .textarea,
+:host(:focus-within) .input--danger.input--fill:not(.input--readonly):active .input,
+:host(:focus-within) .input--danger.input--fill:not(.input--readonly):active .textarea {
     background-color: var(--uds-fields-backs-danger-pressed);
 }
 
-:host(:focus-within) .input--danger.input--filled {
+:host(:focus-within) .input--danger.input--fill {
     color: var(--uds-fields-text-danger-default);
 }
 
-:host(:focus-within) .input--danger.input--filled .input,
-:host(:focus-within) .input--danger.input--filled .textarea {
+:host(:focus-within) .input--danger.input--fill .input,
+:host(:focus-within) .input--danger.input--fill .textarea {
     background-color: var(--uds-fields-backs-danger-focused);
 }
 
-:host([disabled]) .input--danger.input--filled {
+:host([disabled]) .input--danger.input--fill {
     color: var(--uds-fields-text-danger-disabled);
 }
 
-:host([disabled]) .input--danger.input--filled .input,
-:host([disabled]) .input--danger.input--filled .textarea {
+:host([disabled]) .input--danger.input--fill .input,
+:host([disabled]) .input--danger.input--fill .textarea {
     background-color: var(--uds-fields-backs-danger-disabled);
 }
 

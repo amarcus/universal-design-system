@@ -36,31 +36,31 @@
         </div>
 
         <!-- Primary -->
-        <!-- Filled -->
+        <!-- Fill -->
         <div class="period-group" data-period-group="primary">
-            <div class="period" data-period="filled">
+            <div class="period" data-period="fill">
                 <div class="period-title">Primary</div>
 
                 <div class="row">
-                    <div class="cell row-title">Filled</div>
+                    <div class="cell row-title">Fill</div>
 
                     <div class="group" data-group="primary">
                         <div class="cell" data-cell="small">
-                            <uds-segment type="primary" size="small" variant="filled" value="day">
+                            <uds-segment type="primary" size="small" variant="fill" value="day">
                                 <uds-button value="day">Day</uds-button>
                                 <uds-button value="week">Week</uds-button>
                                 <uds-button value="month">Month</uds-button>
                             </uds-segment>
                         </div>
                         <div class="cell" data-cell="medium">
-                            <uds-segment type="primary" size="medium" variant="filled" value="day">
+                            <uds-segment type="primary" size="medium" variant="fill" value="day">
                                 <uds-button value="day">Day</uds-button>
                                 <uds-button value="week">Week</uds-button>
                                 <uds-button value="month">Month</uds-button>
                             </uds-segment>
                         </div>
                         <div class="cell" data-cell="large">
-                            <uds-segment type="primary" size="large" variant="filled" value="day">
+                            <uds-segment type="primary" size="large" variant="fill" value="day">
                                 <uds-button value="day">Day</uds-button>
                                 <uds-button value="week">Week</uds-button>
                                 <uds-button value="month">Month</uds-button>
@@ -166,31 +166,31 @@
 
 
         <!-- Secondary -->
-        <!-- Filled -->
+        <!-- Fill -->
         <div class="period-group" data-period-group="secondary">
-            <div class="period" data-period="filled">
+            <div class="period" data-period="fill">
                 <div class="period-title">Secondary</div>
 
                 <div class="row">
-                    <div class="cell row-title">Filled</div>
+                    <div class="cell row-title">Fill</div>
 
                     <div class="group" data-group="secondary">
                         <div class="cell" data-cell="small">
-                            <uds-segment type="secondary" size="small" variant="filled" value="day">
+                            <uds-segment type="secondary" size="small" variant="fill" value="day">
                                 <uds-button value="day">Day</uds-button>
                                 <uds-button value="week">Week</uds-button>
                                 <uds-button value="month">Month</uds-button>
                             </uds-segment>
                         </div>
                         <div class="cell" data-cell="medium">
-                            <uds-segment type="secondary" size="medium" variant="filled" value="day">
+                            <uds-segment type="secondary" size="medium" variant="fill" value="day">
                                 <uds-button value="day">Day</uds-button>
                                 <uds-button value="week">Week</uds-button>
                                 <uds-button value="month">Month</uds-button>
                             </uds-segment>
                         </div>
                         <div class="cell" data-cell="large">
-                            <uds-segment type="secondary" size="large" variant="filled" value="day">
+                            <uds-segment type="secondary" size="large" variant="fill" value="day">
                                 <uds-button value="day">Day</uds-button>
                                 <uds-button value="week">Week</uds-button>
                                 <uds-button value="month">Month</uds-button>
@@ -296,31 +296,31 @@
 
 
         <!-- Danger -->
-        <!-- Filled -->
+        <!-- Fill -->
         <div class="period-group" data-period-group="danger">
-            <div class="period" data-period="filled">
+            <div class="period" data-period="fill">
                 <div class="period-title">Danger</div>
 
                 <div class="row">
-                    <div class="cell row-title">Filled</div>
+                    <div class="cell row-title">Fill</div>
 
                     <div class="group" data-group="danger">
                         <div class="cell" data-cell="small">
-                            <uds-segment type="danger" size="small" variant="filled" value="day">
+                            <uds-segment type="danger" size="small" variant="fill" value="day">
                                 <uds-button value="day">Day</uds-button>
                                 <uds-button value="week">Week</uds-button>
                                 <uds-button value="month">Month</uds-button>
                             </uds-segment>
                         </div>
                         <div class="cell" data-cell="medium">
-                            <uds-segment type="danger" size="medium" variant="filled" value="day">
+                            <uds-segment type="danger" size="medium" variant="fill" value="day">
                                 <uds-button value="day">Day</uds-button>
                                 <uds-button value="week">Week</uds-button>
                                 <uds-button value="month">Month</uds-button>
                             </uds-segment>
                         </div>
                         <div class="cell" data-cell="large">
-                            <uds-segment type="danger" size="large" variant="filled" value="day">
+                            <uds-segment type="danger" size="large" variant="fill" value="day">
                                 <uds-button value="day">Day</uds-button>
                                 <uds-button value="week">Week</uds-button>
                                 <uds-button value="month">Month</uds-button>

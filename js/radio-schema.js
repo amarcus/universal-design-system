@@ -35,7 +35,7 @@ const uds_schema = [
                 type: 'checkbox-group',
                 label: 'Style (variant)',
                 options: [
-                    { value: 'filled', label: 'Filled', checked: true },
+                    { value: 'fill', label: 'Fill', checked: true },
                     { value: 'outline', label: 'Outline', checked: true },
                     { value: 'ghost', label: 'Ghost', checked: true },
                     { value: 'text', label: 'Text', checked: true }

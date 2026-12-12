@@ -71,7 +71,7 @@ export default {
     buttons: { control: 'boolean' }
   },
   args: {
-    variant: 'filled',
+    variant: 'fill',
     type: 'primary',
     label: 'Label',
     sectionLabel: 'Section',

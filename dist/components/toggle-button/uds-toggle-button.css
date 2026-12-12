@@ -117,119 +117,119 @@
     
 */
 
-/* Filled - Common */
+/* Fill - Common */
 
-.toggle-button--filled {
+.toggle-button--fill {
     border-color: transparent;
 }
 
-/* Filled - Primary */
+/* Fill - Primary */
 
-.toggle-button--filled.toggle-button--primary {
+.toggle-button--fill.toggle-button--primary {
     background-color: var(--uds-button-backs-primary-default);
     color: var(--uds-button-text-primary-default);
 }
 
-.toggle-button--filled.toggle-button--primary:hover {
+.toggle-button--fill.toggle-button--primary:hover {
     background-color: var(--uds-button-backs-primary-hover);
     color: var(--uds-button-text-primary-hover);
 }
 
-.toggle-button--filled.toggle-button--primary:active {
+.toggle-button--fill.toggle-button--primary:active {
     background-color: var(--uds-button-backs-primary-pressed);
     color: var(--uds-button-text-primary-pressed);
 }
 
-:host([active]) .toggle-button--filled.toggle-button--primary {
+:host([active]) .toggle-button--fill.toggle-button--primary {
     background-color: var(--uds-button-backs-primary-active);
     color: var(--uds-button-text-primary-active);
 }
 
-:host([active]) .toggle-button--filled.toggle-button--primary:hover {
+:host([active]) .toggle-button--fill.toggle-button--primary:hover {
     background-color: var(--uds-button-backs-primary-active-hover);
     color: var(--uds-button-text-primary-active-hover);
 }
 
-:host([active]) .toggle-button--filled.toggle-button--primary:active {
+:host([active]) .toggle-button--fill.toggle-button--primary:active {
     background-color: var(--uds-button-backs-primary-active-pressed);
     color: var(--uds-button-text-primary-active-pressed);
 }
 
-.toggle-button--filled.toggle-button--primary[disabled] {
+.toggle-button--fill.toggle-button--primary[disabled] {
     background-color: var(--uds-button-backs-primary-disabled);
     color: var(--uds-button-text-primary-disabled);
 }
 
-/* Filled - Secondary */
+/* Fill - Secondary */
 
-.toggle-button--filled.toggle-button--secondary {
+.toggle-button--fill.toggle-button--secondary {
     background-color: var(--uds-button-backs-secondary-default);
     color: var(--uds-button-text-secondary-default);
 }
 
-.toggle-button--filled.toggle-button--secondary:hover {
+.toggle-button--fill.toggle-button--secondary:hover {
     background-color: var(--uds-button-backs-secondary-hover);
     color: var(--uds-button-text-secondary-hover);
 }
 
-.toggle-button--filled.toggle-button--secondary:active {
+.toggle-button--fill.toggle-button--secondary:active {
     background-color: var(--uds-button-backs-secondary-pressed);
     color: var(--uds-button-text-secondary-pressed);
 }
 
-:host([active]) .toggle-button--filled.toggle-button--secondary {
+:host([active]) .toggle-button--fill.toggle-button--secondary {
     background-color: var(--uds-button-backs-secondary-active);
     color: var(--uds-button-text-secondary-active);
 }
 
-:host([active]) .toggle-button--filled.toggle-button--secondary:hover {
+:host([active]) .toggle-button--fill.toggle-button--secondary:hover {
     background-color: var(--uds-button-backs-secondary-active-hover);
     color: var(--uds-button-text-secondary-active-hover);
 }
 
-:host([active]) .toggle-button--filled.toggle-button--secondary:active {
+:host([active]) .toggle-button--fill.toggle-button--secondary:active {
     background-color: var(--uds-button-backs-secondary-active-pressed);
     color: var(--uds-button-text-secondary-active-pressed);
 }
 
-.toggle-button--filled.toggle-button--secondary[disabled] {
+.toggle-button--fill.toggle-button--secondary[disabled] {
     background-color: var(--uds-button-backs-secondary-disabled);
     color: var(--uds-button-text-secondary-disabled);
 }
 
-/* Filled - Danger */
+/* Fill - Danger */
 
-.toggle-button--filled.toggle-button--danger {
+.toggle-button--fill.toggle-button--danger {
     background-color: var(--uds-button-backs-danger-default);
     color: var(--uds-button-text-danger-default);
 }
 
-.toggle-button--filled.toggle-button--danger:hover {
+.toggle-button--fill.toggle-button--danger:hover {
     background-color: var(--uds-button-backs-danger-hover);
     color: var(--uds-button-text-danger-hover);
 }
 
-.toggle-button--filled.toggle-button--danger:active {
+.toggle-button--fill.toggle-button--danger:active {
     background-color: var(--uds-button-backs-danger-pressed);
     color: var(--uds-button-text-danger-pressed);
 }
 
-:host([active]) .toggle-button--filled.toggle-button--danger {
+:host([active]) .toggle-button--fill.toggle-button--danger {
     background-color: var(--uds-button-backs-danger-active);
     color: var(--uds-button-text-danger-active);
 }
 
-:host([active]) .toggle-button--filled.toggle-button--danger:hover {
+:host([active]) .toggle-button--fill.toggle-button--danger:hover {
     background-color: var(--uds-button-backs-danger-active-hover);
     color: var(--uds-button-text-danger-active-hover);
 }
 
-:host([active]) .toggle-button--filled.toggle-button--danger:active {
+:host([active]) .toggle-button--fill.toggle-button--danger:active {
     background-color: var(--uds-button-backs-danger-active-pressed);
     color: var(--uds-button-text-danger-active-pressed);
 }
 
-.toggle-button--filled.toggle-button--danger[disabled] {
+.toggle-button--fill.toggle-button--danger[disabled] {
     background-color: var(--uds-button-backs-danger-disabled);
     color: var(--uds-button-text-danger-disabled);
 }

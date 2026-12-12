@@ -452,7 +452,7 @@ class UdsList extends HTMLElement {
     }
 
     _initDefaults() {
-        if (!this.hasAttribute('variant')) this.variant = 'filled';
+        if (!this.hasAttribute('variant')) this.variant = 'fill';
         if (!this.hasAttribute('type')) this.type = 'primary';
     }
 

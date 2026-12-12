@@ -81,7 +81,7 @@ class UdsSegment extends HTMLElement {
 
     _initDefaults() {
         if (!this.hasAttribute('type')) this.type = 'primary';
-        if (!this.hasAttribute('variant')) this.variant = 'filled';
+        if (!this.hasAttribute('variant')) this.variant = 'fill';
         if (!this.hasAttribute('size')) this.size = 'medium';
     }
 
@@ -111,7 +111,7 @@ class UdsSegment extends HTMLElement {
     _updateState() {
         if (!this._segment) return;
         
-        this._segment.classList.remove('segment--filled', 'segment--outline', 'segment--ghost', 'segment--text');
+        this._segment.classList.remove('segment--fill', 'segment--outline', 'segment--ghost', 'segment--text');
         this._segment.classList.add(`segment--${this.variant}`);
         
         this._segment.classList.remove('segment--primary', 'segment--secondary', 'segment--danger');

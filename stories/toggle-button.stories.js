@@ -7,7 +7,7 @@ const DROPDOWN_OPTIONS = ['Option 1', 'Option 2', 'Option 3', 'Option 4'];
 
 function renderDropdown() {
   return html`
-    <uds-list slot="dropdown" variant="filled" value="1">
+    <uds-list slot="dropdown" variant="fill" value="1">
       <uds-list-section>
         ${DROPDOWN_OPTIONS.map((label, index) => html`
           <uds-list-item value=${index + 1} ?selected=${index === 0}>${label}</uds-list-item>
@@ -52,7 +52,7 @@ export default {
     round: { control: 'boolean' }
   },
   args: {
-    variant: 'filled',
+    variant: 'fill',
     type: 'primary',
     size: 'medium',
     label: 'Action',

@@ -69,19 +69,19 @@
             </div>
         </div>
 
-        <!-- Filled -->
-        <div class="period" data-period="filled">
+        <!-- Fill -->
+        <div class="period" data-period="fill">
             <div class="row">
-                <div class="cell row-title">Filled</div>
+                <div class="cell row-title">Fill</div>
 
                 <div class="group" data-group="primary">
                     <div class="cell" data-cell="small">
-                        <uds-combo-box type="primary" variant="filled" size="small" placeholder="Placeholder" counter="3">
+                        <uds-combo-box type="primary" variant="fill" size="small" placeholder="Placeholder" counter="3">
                             <i slot="icon" data-lucide="search"></i>
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -89,12 +89,12 @@
                         </uds-combo-box>
                     </div>
                     <div class="cell" data-cell="medium">
-                        <uds-combo-box type="primary" variant="filled" size="medium" placeholder="Placeholder" counter="3">
+                        <uds-combo-box type="primary" variant="fill" size="medium" placeholder="Placeholder" counter="3">
                             <i slot="icon" data-lucide="search"></i>
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -102,12 +102,12 @@
                         </uds-combo-box>
                     </div>
                     <div class="cell" data-cell="large">
-                        <uds-combo-box type="primary" variant="filled" size="large" placeholder="Placeholder" counter="3">
+                        <uds-combo-box type="primary" variant="fill" size="large" placeholder="Placeholder" counter="3">
                             <i slot="icon" data-lucide="search"></i>
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -118,12 +118,12 @@
 
                 <div class="group" data-group="secondary">
                     <div class="cell" data-cell="small">
-                        <uds-combo-box type="secondary" variant="filled" size="small" placeholder="Placeholder" counter="3">
+                        <uds-combo-box type="secondary" variant="fill" size="small" placeholder="Placeholder" counter="3">
                             <i slot="icon" data-lucide="search"></i>
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -131,12 +131,12 @@
                         </uds-combo-box>
                     </div>
                     <div class="cell" data-cell="medium">
-                        <uds-combo-box type="secondary" variant="filled" size="medium" placeholder="Placeholder" counter="3">
+                        <uds-combo-box type="secondary" variant="fill" size="medium" placeholder="Placeholder" counter="3">
                             <i slot="icon" data-lucide="search"></i>
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -144,12 +144,12 @@
                         </uds-combo-box>
                     </div>
                     <div class="cell" data-cell="large">
-                        <uds-combo-box type="secondary" variant="filled" size="large" placeholder="Placeholder" counter="3">
+                        <uds-combo-box type="secondary" variant="fill" size="large" placeholder="Placeholder" counter="3">
                             <i slot="icon" data-lucide="search"></i>
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -160,12 +160,12 @@
 
                 <div class="group" data-group="danger">
                     <div class="cell" data-cell="small">
-                        <uds-combo-box type="danger" variant="filled" size="small" placeholder="Placeholder" counter="3">
+                        <uds-combo-box type="danger" variant="fill" size="small" placeholder="Placeholder" counter="3">
                             <i slot="icon" data-lucide="search"></i>
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -173,12 +173,12 @@
                         </uds-combo-box>
                     </div>
                     <div class="cell" data-cell="medium">
-                        <uds-combo-box type="danger" variant="filled" size="medium" placeholder="Placeholder" counter="3">
+                        <uds-combo-box type="danger" variant="fill" size="medium" placeholder="Placeholder" counter="3">
                             <i slot="icon" data-lucide="search"></i>
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -186,12 +186,12 @@
                         </uds-combo-box>
                     </div>
                     <div class="cell" data-cell="large">
-                        <uds-combo-box type="danger" variant="filled" size="large" placeholder="Placeholder" counter="3">
+                        <uds-combo-box type="danger" variant="fill" size="large" placeholder="Placeholder" counter="3">
                             <i slot="icon" data-lucide="search"></i>
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -214,7 +214,7 @@
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -227,7 +227,7 @@
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -240,7 +240,7 @@
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -256,7 +256,7 @@
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -269,7 +269,7 @@
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -282,7 +282,7 @@
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -298,7 +298,7 @@
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -311,7 +311,7 @@
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -324,7 +324,7 @@
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -347,7 +347,7 @@
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -360,7 +360,7 @@
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -373,7 +373,7 @@
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -389,7 +389,7 @@
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -402,7 +402,7 @@
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -415,7 +415,7 @@
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -431,7 +431,7 @@
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -444,7 +444,7 @@
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -457,7 +457,7 @@
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -480,7 +480,7 @@
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -493,7 +493,7 @@
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -506,7 +506,7 @@
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -522,7 +522,7 @@
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -535,7 +535,7 @@
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -548,7 +548,7 @@
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -564,7 +564,7 @@
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -577,7 +577,7 @@
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>
@@ -590,7 +590,7 @@
                             <uds-button slot="button" type="secondary" variant="text" size="small">
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
-                            <uds-list slot="dropdown" variant="filled">
+                            <uds-list slot="dropdown" variant="fill">
                                 <uds-list-item value="apple">Apple</uds-list-item>
                                 <uds-list-item value="banana">Banana</uds-list-item>
                                 <uds-list-item value="cherry">Cherry</uds-list-item>

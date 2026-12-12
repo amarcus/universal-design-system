@@ -109,7 +109,7 @@ class UdsListItem extends HTMLElement {
     }
 
     _initDefaults() {
-        if (!this.hasAttribute('variant')) this.variant = 'filled';
+        if (!this.hasAttribute('variant')) this.variant = 'fill';
     }
 
     async _render() {
@@ -160,7 +160,7 @@ class UdsListItem extends HTMLElement {
     _updateState() {
         if (!this._button) return;
         
-        this._button.classList.remove('list-item--filled', 'list-item--outline', 'list-item--ghost', 'list-item--text');
+        this._button.classList.remove('list-item--fill', 'list-item--outline', 'list-item--ghost', 'list-item--text');
         this._button.classList.add(`list-item--${this.variant}`);
         
         this._button.classList.remove('list-item--primary', 'list-item--secondary', 'list-item--danger');

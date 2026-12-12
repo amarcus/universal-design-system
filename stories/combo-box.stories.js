@@ -37,7 +37,7 @@ function renderComboBox(args) {
     >
       ${renderIcon('icon', args.leftIcon)}
       ${renderActionButton(args)}
-      <uds-list slot="dropdown" variant="filled">
+      <uds-list slot="dropdown" variant="fill">
         ${OPTIONS.map(option => html`<uds-list-item value=${option.value}>${option.label}</uds-list-item>`)}
       </uds-list>
     </uds-combo-box>
@@ -62,7 +62,7 @@ export default {
     customValue: { control: 'boolean' }
   },
   args: {
-    variant: 'filled',
+    variant: 'fill',
     type: 'secondary',
     size: 'medium',
     placeholder: 'Choose fruit',

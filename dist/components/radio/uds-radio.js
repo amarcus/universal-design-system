@@ -131,7 +131,7 @@ class UdsRadio extends HTMLElement {
     _updateState() {
         if (!this._container || !this._radio) return;
 
-        this._container.classList.remove('radio--filled', 'radio--outline', 'radio--ghost', 'radio--text');
+        this._container.classList.remove('radio--fill', 'radio--outline', 'radio--ghost', 'radio--text');
         this._container.classList.add(`radio--${this.variant}`);
 
         this._container.classList.remove('radio--primary', 'radio--secondary', 'radio--danger');

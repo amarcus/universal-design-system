@@ -96,7 +96,7 @@ class UdsComboBox extends HTMLElement {
 
     _initDefaults() {
         if (!this.hasAttribute('type')) this.type = 'secondary';
-        if (!this.hasAttribute('variant')) this.variant = 'filled';
+        if (!this.hasAttribute('variant')) this.variant = 'fill';
         if (!this.hasAttribute('size')) this.size = 'medium';
     }
 

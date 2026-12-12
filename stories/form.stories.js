@@ -37,7 +37,7 @@ function renderForm(args) {
             </uds-radio-group>
           `)}
           ${renderField('Segmented button', html`
-            <uds-segment type="secondary" size="medium" variant="filled" value="day">
+            <uds-segment type="secondary" size="medium" variant="fill" value="day">
               <uds-button value="day">Day</uds-button>
               <uds-button value="week">Week</uds-button>
               <uds-button value="month">Month</uds-button>

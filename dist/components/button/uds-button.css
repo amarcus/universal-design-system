@@ -159,77 +159,77 @@
     
 */
 
-/* Filled - Common */
+/* Fill - Common */
 
-.button--filled {
+.button--fill {
     border-color: transparent;
 }
 
-/* Filled - Primary */
+/* Fill - Primary */
 
-.button--filled.button--primary {
+.button--fill.button--primary {
     background-color: var(--uds-button-backs-primary-default);
     color: var(--uds-button-text-primary-default);
 }
 
-.button--filled.button--primary:hover {
+.button--fill.button--primary:hover {
     background-color: var(--uds-button-backs-primary-hover);
     color: var(--uds-button-text-primary-hover);
 }
 
-.button--filled.button--primary:active,
-.button--filled.button--primary.active {
+.button--fill.button--primary:active,
+.button--fill.button--primary.active {
     background-color: var(--uds-button-backs-primary-pressed);
     color: var(--uds-button-text-primary-pressed);
 }
 
-.button--filled.button--primary[disabled] {
+.button--fill.button--primary[disabled] {
     background-color: var(--uds-button-backs-primary-disabled);
     color: var(--uds-button-text-primary-disabled);
 }
 
-/* Filled - Secondary */
+/* Fill - Secondary */
 
-.button--filled.button--secondary {
+.button--fill.button--secondary {
     background-color: var(--uds-button-backs-secondary-default);
     color: var(--uds-button-text-secondary-default);
 }
 
-.button--filled.button--secondary:hover {
+.button--fill.button--secondary:hover {
     background-color: var(--uds-button-backs-secondary-hover);
     color: var(--uds-button-text-secondary-hover);
 }
 
-.button--filled.button--secondary:active,
-.button--filled.button--secondary.active {
+.button--fill.button--secondary:active,
+.button--fill.button--secondary.active {
     background-color: var(--uds-button-backs-secondary-pressed);
     color: var(--uds-button-text-secondary-pressed);
 }
 
-.button--filled.button--secondary[disabled] {
+.button--fill.button--secondary[disabled] {
     background-color: var(--uds-button-backs-secondary-disabled);
     color: var(--uds-button-text-secondary-disabled);
 }
 
-/* Filled - Danger */
+/* Fill - Danger */
 
-.button--filled.button--danger {
+.button--fill.button--danger {
     background-color: var(--uds-button-backs-danger-default);
     color: var(--uds-button-text-danger-default);
 }
 
-.button--filled.button--danger:hover {
+.button--fill.button--danger:hover {
     background-color: var(--uds-button-backs-danger-hover);
     color: var(--uds-button-text-danger-hover);
 }
 
-.button--filled.button--danger:active,
-.button--filled.button--danger.active {
+.button--fill.button--danger:active,
+.button--fill.button--danger.active {
     background-color: var(--uds-button-backs-danger-pressed);
     color: var(--uds-button-text-danger-pressed);
 }
 
-.button--filled.button--danger[disabled] {
+.button--fill.button--danger[disabled] {
     background-color: var(--uds-button-backs-danger-disabled);
     color: var(--uds-button-text-danger-disabled);
 }

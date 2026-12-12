@@ -102,7 +102,7 @@ class UdsMenuItem extends HTMLElement {
     }
 
     _initDefaults() {
-        if (!this.hasAttribute('variant')) this.variant = 'filled';
+        if (!this.hasAttribute('variant')) this.variant = 'fill';
     }
 
     async _render() {
@@ -141,7 +141,7 @@ class UdsMenuItem extends HTMLElement {
     _updateState() {
         if (!this._button) return;
         
-        this._button.classList.remove('menu-item--filled', 'menu-item--outline', 'menu-item--ghost', 'menu-item--text');
+        this._button.classList.remove('menu-item--fill', 'menu-item--outline', 'menu-item--ghost', 'menu-item--text');
         this._button.classList.add(`menu-item--${this.variant}`);
         
         this._button.classList.remove('menu-item--primary', 'menu-item--secondary', 'menu-item--danger');

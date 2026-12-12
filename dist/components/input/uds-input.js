@@ -147,7 +147,7 @@ class UdsInput extends HTMLElement {
 
     _initDefaults() {
         if (!this.hasAttribute('type')) this.type = 'secondary';
-        if (!this.hasAttribute('variant')) this.variant = 'filled';
+        if (!this.hasAttribute('variant')) this.variant = 'fill';
         if (!this.hasAttribute('size')) this.size = 'medium';
     }
 
@@ -182,7 +182,7 @@ class UdsInput extends HTMLElement {
     _updateState() {
         if (!this._container || (!this._input && !this._textarea)) return;
 
-        this._container.classList.remove('input--filled', 'input--outline', 'input--ghost', 'input--text');
+        this._container.classList.remove('input--fill', 'input--outline', 'input--ghost', 'input--text');
         this._container.classList.add(`input--${this.variant}`);
 
         this._container.classList.remove('input--primary', 'input--secondary', 'input--danger');

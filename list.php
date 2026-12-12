@@ -49,11 +49,11 @@
         <div class="flex-list-title">Primary</div>
 
         <div class="flex-list-content">
-            <!-- Filled -->
-            <div class="flex-list-column" data-column="filled">
-                <div class="column-title">Filled</div>
+            <!-- Fill -->
+            <div class="flex-list-column" data-column="fill">
+                <div class="column-title">Fill</div>
 
-                <uds-list variant="filled">
+                <uds-list variant="fill">
                     <uds-list-section label="Section">
                         <uds-list-item note="1" selected>
                             <i slot="icon" data-lucide="copy"></i>
@@ -680,9 +680,9 @@
         <div class="flex-list-title">Secondary</div>
 
         <div class="flex-list-content">
-            <!-- Filled -->
-            <div class="flex-list-column" data-column="filled">
-                <uds-list variant="filled" type="secondary">
+            <!-- Fill -->
+            <div class="flex-list-column" data-column="fill">
+                <uds-list variant="fill" type="secondary">
                     <uds-list-section label="Section">
                         <uds-list-item note="1" selected>
                             <i slot="icon" data-lucide="copy"></i>

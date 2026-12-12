@@ -193,11 +193,11 @@
                     <uds-field label="Option name">
                         <label slot="label">Dropdown list</label>
                         <i slot="label-icon" data-lucide="info"></i>
-                        <uds-toggle-button type="secondary" size="medium" variant="filled">
+                        <uds-toggle-button type="secondary" size="medium" variant="fill">
                             Not selected
                             <i slot="icon-right" data-lucide="chevrons-up-down"></i>
 
-                            <uds-list slot="dropdown" variant="filled" value="1">
+                            <uds-list slot="dropdown" variant="fill" value="1">
                                 <uds-list-section>
                                     <uds-list-item value="1" selected>Option 1</uds-list-item>
                                     <uds-list-item value="2">Option 2</uds-list-item>
@@ -212,7 +212,7 @@
                     <uds-field label="Option name">
                         <label slot="label">Segmented button</label>
                         <i slot="label-icon" data-lucide="info"></i>
-                        <uds-segment type="secondary" size="medium" variant="filled" value="day">
+                        <uds-segment type="secondary" size="medium" variant="fill" value="day">
                             <uds-button value="day">Day</uds-button>
                             <uds-button value="week">Week</uds-button>
                             <uds-button value="month">Month</uds-button>
@@ -230,7 +230,7 @@
                         <i slot="label-icon" data-lucide="info"></i>
 
                         <div class="color-select">
-                            <uds-toggle-button type="secondary" size="medium" variant="filled" id="color-select-button">
+                            <uds-toggle-button type="secondary" size="medium" variant="fill" id="color-select-button">
                                 Action
                                 <i slot="icon-right" data-lucide="chevron-down"></i>
                             </uds-toggle-button>

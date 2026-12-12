@@ -37,11 +37,11 @@
     <div class="flex-list">
 
         <div class="flex-list-content">
-            <!-- Filled -->
-            <div class="flex-list-column" data-column="filled">
-                <div class="column-title">Filled</div>
+            <!-- Fill -->
+            <div class="flex-list-column" data-column="fill">
+                <div class="column-title">Fill</div>
 
-                <uds-menu variant="filled">
+                <uds-menu variant="fill">
                     <uds-menu-section section-type="actions" label="File">
                         <uds-menu-item value="save" type="primary" note="⌘S">
                             <i slot="icon" data-lucide="save"></i>

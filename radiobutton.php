@@ -66,26 +66,26 @@
             </div>
         </div>
 
-        <!-- Filled -->
-        <div class="period" data-period="filled">
+        <!-- Fill -->
+        <div class="period" data-period="fill">
             <div class="row">
-                <div class="cell row-title">Filled</div>
+                <div class="cell row-title">Fill</div>
 
                 <div class="group" data-group="primary">
                     <div class="cell" data-cell="small">
-                        <uds-radio type="primary" size="small" variant="filled" counter="3">
+                        <uds-radio type="primary" size="small" variant="fill" counter="3">
                             Option
                             <i slot="icon-right" data-lucide="info"></i>
                         </uds-radio>
                     </div>
                     <div class="cell" data-cell="medium">
-                        <uds-radio type="primary" size="medium" variant="filled" counter="3">
+                        <uds-radio type="primary" size="medium" variant="fill" counter="3">
                             Option
                             <i slot="icon-right" data-lucide="info"></i>
                         </uds-radio>
                     </div>
                     <div class="cell" data-cell="large">
-                        <uds-radio type="primary" size="large" variant="filled" counter="3">
+                        <uds-radio type="primary" size="large" variant="fill" counter="3">
                             Option
                             <i slot="icon-right" data-lucide="info"></i>
                         </uds-radio>
@@ -94,19 +94,19 @@
 
                 <div class="group" data-group="secondary">
                     <div class="cell" data-cell="small">
-                        <uds-radio type="secondary" size="small" variant="filled" counter="3">
+                        <uds-radio type="secondary" size="small" variant="fill" counter="3">
                             Option
                             <i slot="icon-right" data-lucide="info"></i>
                         </uds-radio>
                     </div>
                     <div class="cell" data-cell="medium">
-                        <uds-radio type="secondary" size="medium" variant="filled" counter="3">
+                        <uds-radio type="secondary" size="medium" variant="fill" counter="3">
                             Option
                             <i slot="icon-right" data-lucide="info"></i>
                         </uds-radio>
                     </div>
                     <div class="cell" data-cell="large">
-                        <uds-radio type="secondary" size="large" variant="filled" counter="3">
+                        <uds-radio type="secondary" size="large" variant="fill" counter="3">
                             Option
                             <i slot="icon-right" data-lucide="info"></i>
                         </uds-radio>
@@ -115,19 +115,19 @@
 
                 <div class="group" data-group="danger">
                     <div class="cell" data-cell="small">
-                        <uds-radio type="danger" size="small" variant="filled" counter="3">
+                        <uds-radio type="danger" size="small" variant="fill" counter="3">
                             Option
                             <i slot="icon-right" data-lucide="info"></i>
                         </uds-radio>
                     </div>
                     <div class="cell" data-cell="medium">
-                        <uds-radio type="danger" size="medium" variant="filled" counter="3">
+                        <uds-radio type="danger" size="medium" variant="fill" counter="3">
                             Option
                             <i slot="icon-right" data-lucide="info"></i>
                         </uds-radio>
                     </div>
                     <div class="cell" data-cell="large">
-                        <uds-radio type="danger" size="large" variant="filled" counter="3">
+                        <uds-radio type="danger" size="large" variant="fill" counter="3">
                             Option
                             <i slot="icon-right" data-lucide="info"></i>
                         </uds-radio>

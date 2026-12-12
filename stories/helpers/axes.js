@@ -1,4 +1,4 @@
-export const VARIANTS = ['filled', 'outline', 'ghost', 'text'];
+export const VARIANTS = ['fill', 'outline', 'ghost', 'text'];
 export const TYPES = ['primary', 'secondary', 'danger'];
 export const SIZES = ['small', 'medium', 'large'];
 

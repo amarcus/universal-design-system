@@ -140,64 +140,64 @@
     
 */
 
-/* Filled - Common */
+/* Fill - Common */
 
-.list-item--filled {
+.list-item--fill {
     border-color: transparent;
 }
 
-/* Filled - Primary */
+/* Fill - Primary */
 
-.list-item--filled.list-item--primary {
+.list-item--fill.list-item--primary {
     background-color: transparent;
     color: var(--uds-list-text-primary-default);
 }
 
-.list-item--filled.list-item--primary:hover {
+.list-item--fill.list-item--primary:hover {
     background-color: var(--uds-list-backs-primary-hover);
     color: var(--uds-list-text-primary-hover);
 }
 
-.list-item--filled.list-item--primary:active,
-.list-item--filled.list-item--primary.active {
+.list-item--fill.list-item--primary:active,
+.list-item--fill.list-item--primary.active {
     background-color: var(--uds-list-backs-primary-pressed);
     color: var(--uds-list-text-primary-pressed);
 }
 
-.list-item--filled.list-item--primary[disabled] {
+.list-item--fill.list-item--primary[disabled] {
     background-color: transparent;
     color: var(--uds-list-text-primary-disabled);
 }
 
-:host([sublist-open]) .list-item--filled.list-item--primary {
+:host([sublist-open]) .list-item--fill.list-item--primary {
     background-color: var(--uds-list-backs-primary-hover);
     color: var(--uds-list-text-primary-hover);
 }
 
-/* Filled - Secondary */
+/* Fill - Secondary */
 
-.list-item--filled.list-item--secondary {
+.list-item--fill.list-item--secondary {
     background-color: transparent;
     color: var(--uds-list-text-secondary-default);
 }
 
-.list-item--filled.list-item--secondary:hover {
+.list-item--fill.list-item--secondary:hover {
     background-color: var(--uds-list-backs-secondary-hover);
     color: var(--uds-list-text-secondary-hover);
 }
 
-.list-item--filled.list-item--secondary:active,
-.list-item--filled.list-item--secondary.active {
+.list-item--fill.list-item--secondary:active,
+.list-item--fill.list-item--secondary.active {
     background-color: var(--uds-list-backs-secondary-pressed);
     color: var(--uds-list-text-secondary-pressed);
 }
 
-.list-item--filled.list-item--secondary[disabled] {
+.list-item--fill.list-item--secondary[disabled] {
     background-color: transparent;
     color: var(--uds-list-text-secondary-disabled);
 }
 
-:host([sublist-open]) .list-item--filled.list-item--secondary {
+:host([sublist-open]) .list-item--fill.list-item--secondary {
     background-color: var(--uds-list-backs-secondary-hover);
     color: var(--uds-list-text-secondary-hover);
 }
@@ -456,61 +456,61 @@
 
 */
 
-/* Filled - Primary */
+/* Fill - Primary */
 
-.list-item--primary.list-item--filled .checkmark::after,
-.list-item--primary.list-item--filled .chevron::before {
+.list-item--primary.list-item--fill .checkmark::after,
+.list-item--primary.list-item--fill .chevron::before {
     background-color: var(--uds-list-text-primary-default);
 }
 
-.list-item--primary.list-item--filled:hover .checkmark::after,
-.list-item--primary.list-item--filled:hover .chevron::before {
+.list-item--primary.list-item--fill:hover .checkmark::after,
+.list-item--primary.list-item--fill:hover .chevron::before {
     background-color: var(--uds-list-text-primary-hover);
 }
 
-.list-item--primary.list-item--filled:active .checkmark::after,
-.list-item--primary.list-item--filled.active .checkmark::after,
-.list-item--primary.list-item--filled:active .chevron::before,
-.list-item--primary.list-item--filled.active .chevron::before {
+.list-item--primary.list-item--fill:active .checkmark::after,
+.list-item--primary.list-item--fill.active .checkmark::after,
+.list-item--primary.list-item--fill:active .chevron::before,
+.list-item--primary.list-item--fill.active .chevron::before {
     background-color: var(--uds-list-text-primary-pressed);
 }
 
-.list-item--primary.list-item--filled[disabled] .checkmark::after,
-.list-item--primary.list-item--filled[disabled] .chevron::before {
+.list-item--primary.list-item--fill[disabled] .checkmark::after,
+.list-item--primary.list-item--fill[disabled] .chevron::before {
     background-color: var(--uds-list-text-primary-disabled);
 }
 
-:host([sublist-open]) .list-item--primary.list-item--filled .checkmark::after,
-:host([sublist-open]) .list-item--primary.list-item--filled .chevron::before {
+:host([sublist-open]) .list-item--primary.list-item--fill .checkmark::after,
+:host([sublist-open]) .list-item--primary.list-item--fill .chevron::before {
     background-color: var(--uds-list-text-primary-hover);
 }
 
-/* Filled - Secondary */
+/* Fill - Secondary */
 
-.list-item--secondary.list-item--filled .checkmark::after,
-.list-item--secondary.list-item--filled .chevron::before {
+.list-item--secondary.list-item--fill .checkmark::after,
+.list-item--secondary.list-item--fill .chevron::before {
     background-color: var(--uds-list-text-secondary-default);
 }
 
-.list-item--secondary.list-item--filled:hover .checkmark::after,
-.list-item--secondary.list-item--filled:hover .chevron::before {
+.list-item--secondary.list-item--fill:hover .checkmark::after,
+.list-item--secondary.list-item--fill:hover .chevron::before {
     background-color: var(--uds-list-text-secondary-hover);
 }
 
-.list-item--secondary.list-item--filled:active .checkmark::after,
-.list-item--secondary.list-item--filled.active .checkmark::after,
-.list-item--secondary.list-item--filled:active .chevron::before,
-.list-item--secondary.list-item--filled.active .chevron::before {
+.list-item--secondary.list-item--fill:active .checkmark::after,
+.list-item--secondary.list-item--fill.active .checkmark::after,
+.list-item--secondary.list-item--fill:active .chevron::before,
+.list-item--secondary.list-item--fill.active .chevron::before {
     background-color: var(--uds-list-text-secondary-pressed);
 }
 
-.list-item--secondary.list-item--filled[disabled] .checkmark::after,
-.list-item--secondary.list-item--filled[disabled] .chevron::before {
+.list-item--secondary.list-item--fill[disabled] .checkmark::after,
+.list-item--secondary.list-item--fill[disabled] .chevron::before {
     background-color: var(--uds-list-text-secondary-disabled);
 }
 
-:host([sublist-open]) .list-item--secondary.list-item--filled .checkmark::after,
-:host([sublist-open]) .list-item--secondary.list-item--filled .chevron::before {
+:host([sublist-open]) .list-item--secondary.list-item--fill .checkmark::after,
+:host([sublist-open]) .list-item--secondary.list-item--fill .chevron::before {
     background-color: var(--uds-list-text-secondary-hover);
 }
 
@@ -628,12 +628,12 @@
 
 */
 
-:host-context(uds-list[mode="listbox-classic"]):host([selected]) .list-item--filled.list-item--primary {
+:host-context(uds-list[mode="listbox-classic"]):host([selected]) .list-item--fill.list-item--primary {
     background-color: var(--uds-list-backs-primary-hover);
     color: var(--uds-list-text-primary-hover);
 }
 
-:host-context(uds-list[mode="listbox-classic"]):host([selected]) .list-item--filled.list-item--secondary {
+:host-context(uds-list[mode="listbox-classic"]):host([selected]) .list-item--fill.list-item--secondary {
     background-color: var(--uds-list-backs-secondary-hover);
     color: var(--uds-list-text-secondary-hover);
 }
