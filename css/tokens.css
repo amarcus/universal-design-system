@@ -580,10 +580,10 @@
     --uds-tags-text-secondary-hover: light-dark(var(--uds-semantics-text-gray-hover), var(--uds-semantics-text-gray-hover));
     --uds-tags-text-secondary-pressed: light-dark(var(--uds-semantics-text-gray-pressed), var(--uds-semantics-text-gray-pressed));
     --uds-tags-text-secondary-disabled: light-dark(var(--uds-semantics-text-gray-disabled), var(--uds-semantics-text-gray-disabled));
-    --uds-tags-backs-primary-opaque-default: light-dark(var(--uds-semantics-backs-white-default), var(--uds-semantics-backs-white-default));
-    --uds-tags-backs-primary-opaque-disabled: light-dark(var(--uds-semantics-backs-white-default), var(--uds-semantics-backs-white-default));
-    --uds-tags-backs-secondary-opaque-disabled: light-dark(var(--uds-semantics-backs-white-default), var(--uds-semantics-backs-white-default));
-    --uds-tags-backs-secondary-opaque-default: light-dark(var(--uds-semantics-backs-white-default), var(--uds-semantics-backs-white-default));
+    --uds-tags-backs-primary-opaque-default: light-dark(var(--uds-general-backs-light), var(--uds-general-backs-light));
+    --uds-tags-backs-primary-opaque-disabled: light-dark(var(--uds-general-backs-main), var(--uds-general-backs-main));
+    --uds-tags-backs-secondary-opaque-disabled: light-dark(var(--uds-general-backs-main), var(--uds-general-backs-main));
+    --uds-tags-backs-secondary-opaque-default: light-dark(var(--uds-general-backs-light), var(--uds-general-backs-light));
     --uds-tags-text-primary-opaque-disabled: light-dark(var(--uds-button-text-primary-opaque-disabled), var(--uds-button-text-primary-opaque-disabled));
     --uds-tags-text-primary-opaque-pressed: light-dark(var(--uds-button-text-primary-opaque-pressed), var(--uds-button-text-primary-opaque-pressed));
     --uds-tags-text-primary-opaque-hover: light-dark(var(--uds-button-text-primary-opaque-hover), var(--uds-button-text-primary-opaque-hover));

@@ -225,10 +225,10 @@ function onSizeChange() {
 
 function onStyleChange() {
     const visibleStyles = {
-        fill: document.querySelector('input[name="component-style"][value="fill"]').checked,
-        outline: document.querySelector('input[name="component-style"][value="outline"]').checked,
-        ghost: document.querySelector('input[name="component-style"][value="ghost"]').checked,
-        text: document.querySelector('input[name="component-style"][value="text"]').checked
+        fill: document.querySelector('input[name="component-style"][value="fill"]')?.checked ?? false,
+        outline: document.querySelector('input[name="component-style"][value="outline"]')?.checked ?? false,
+        ghost: document.querySelector('input[name="component-style"][value="ghost"]')?.checked ?? false,
+        text: document.querySelector('input[name="component-style"][value="text"]')?.checked ?? false
     };
 
     if (document.body.id != 'page-menu' && document.body.id != 'page-list') {
@@ -370,6 +370,10 @@ const readonlyCheckbox = document.getElementById('component-readonly');
 const loadingCheckbox = document.getElementById('component-loading');
 const roundCheckbox = document.getElementById('component-round');
 const scaleCheckbox = document.getElementById('component-scale');
+const titleCheckbox = document.getElementById('component-title');
+const titleInput = document.getElementById('component-title-value');
+const removableCheckbox = document.getElementById('component-removable');
+const interactiveCheckbox = document.getElementById('component-interactive');
 
 labelCheckbox?.addEventListener('change', onLabelChange);
 labelInput?.addEventListener('input', onLabelInputChange);
@@ -414,6 +418,10 @@ readonlyCheckbox?.addEventListener('change', onReadonlyChange);
 loadingCheckbox?.addEventListener('change', onLoadingChange);
 roundCheckbox?.addEventListener('change', onRoundChange);
 scaleCheckbox?.addEventListener('change', onScaleChange);
+titleCheckbox?.addEventListener('change', onTitleChange);
+titleInput?.addEventListener('input', onTitleInputChange);
+removableCheckbox?.addEventListener('change', onRemovableChange);
+interactiveCheckbox?.addEventListener('change', onInteractiveChange);
 
 function updateTable() {
     if (document.body.id == 'page-segment') {
@@ -666,6 +674,10 @@ function onLeftIconChange() {
 
                 button.hideLeftIcon();
             }
+        });
+    } else if (document.body.id === 'page-tag') {
+        document.querySelectorAll('uds-tag').forEach(tag => {
+            setTagSlotElement(tag, 'icon', show ? createIconElement(leftIconSelect.value) : null);
         });
     } else if (document.body.id === 'page-tabs') {
         document.querySelectorAll('uds-tab').forEach(tab => {
@@ -1009,6 +1021,10 @@ function onLeftIconDropdownChange() {
 
             icon.setAttribute('data-lucide', iconName);
             tab.showLeftIcon();
+        });
+    } else if (document.body.id === 'page-tag') {
+        document.querySelectorAll('uds-tag [slot="icon"]').forEach(icon => {
+            icon.setAttribute('data-lucide', iconName);
         });
     } else {
         document.querySelectorAll(uds_component).forEach(component => {
@@ -1837,3 +1853,57 @@ async function afterAllComponentsReady() {
 }
 
 afterAllComponentsReady();
+
+function createIconElement(name) {
+    const icon = document.createElement('i');
+    icon.setAttribute('slot', 'icon');
+    icon.setAttribute('data-lucide', name);
+    return icon;
+}
+
+function createTitleElement(text) {
+    const title = document.createElement('span');
+    title.setAttribute('slot', 'title');
+    title.textContent = text;
+    return title;
+}
+
+function setTagSlotElement(tag, slot, element) {
+    tag.querySelector(`:scope > [slot="${slot}"]`)?.remove();
+
+    if (element) {
+        tag.prepend(element);
+    }
+}
+
+function onTitleChange() {
+    const show = titleCheckbox.checked;
+
+    document.querySelectorAll('uds-tag').forEach(tag => {
+        setTagSlotElement(tag, 'title', show ? createTitleElement(titleInput.value) : null);
+    });
+
+    updateTable();
+}
+
+function onTitleInputChange() {
+    document.querySelectorAll('uds-tag [slot="title"]').forEach(title => {
+        title.textContent = titleInput.value;
+    });
+
+    updateTable();
+}
+
+function onRemovableChange() {
+    document.querySelectorAll('uds-tag').forEach(tag => {
+        tag.removable = removableCheckbox.checked;
+    });
+
+    updateTable();
+}
+
+function onInteractiveChange() {
+    document.querySelectorAll('uds-tag').forEach(tag => {
+        tag.interactive = interactiveCheckbox.checked;
+    });
+}
