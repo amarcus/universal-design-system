@@ -299,7 +299,7 @@ class UdsInput extends HTMLElement {
         this._input.value = '';
         this._textarea.value = '';
         
-        this.hasAttribute('multiline') ? this._textarea.focus() : this._input.focus();
+        this.focus();
 
         this.dispatchEvent(new CustomEvent('clear', {
             bubbles: true,
@@ -316,7 +316,7 @@ class UdsInput extends HTMLElement {
     _onIconSlotChange() {
         if (!this._container || !this._iconSlot) return;
         
-        const hasIcon = this._iconSlot.assignedElements().length > 0 && this._leftIconVisible;
+        const hasIcon = this._iconSlot.assignedElements({ flatten: true }).length > 0 && this._leftIconVisible;
         
         this._container.classList.toggle('has-icon', hasIcon);
     }
@@ -326,8 +326,8 @@ class UdsInput extends HTMLElement {
 
         if (!this._container || !hasAnySlot) return;
 
-        const hasButton = this._buttonSlot.assignedElements().length > 0 && this._rightButtonVisible;
-        const hasClearButton = this._clearButtonSlot.assignedElements().length > 0 && this._clearButtonVisible;
+        const hasButton = this._buttonSlot.assignedElements({ flatten: true }).length > 0 && this._rightButtonVisible;
+        const hasClearButton = this._clearButtonSlot.assignedElements({ flatten: true }).length > 0 && this._clearButtonVisible;
         const hasCounter = this.hasAttribute('counter') && this._counterVisible;
         const hasSuffix = hasButton || hasClearButton || hasCounter;
 
@@ -539,6 +539,14 @@ class UdsInput extends HTMLElement {
     hideDescription() {
         this._descriptionVisible = false;
         this._updateState();
+    }
+
+    focus() {
+        if (this.hasAttribute('multiline')) {
+            this._textarea.focus();
+        } else {
+            this._input.focus();
+        }
     }
 
     getLeftIconElement() {
