@@ -21,6 +21,18 @@ function renderActionButton(args) {
   `;
 }
 
+function renderTags(args) {
+  if (!args.markupTags) {
+    return nothing;
+  }
+  return html`
+    <uds-tags slot="tags" type="primary" variant="outline">
+      <uds-tag value="apple">Apple</uds-tag>
+      <uds-tag value="grape">Grape</uds-tag>
+    </uds-tags>
+  `;
+}
+
 function renderComboBox(args) {
   return html`
     <uds-combo-box
@@ -34,7 +46,9 @@ function renderComboBox(args) {
       ?disabled=${args.disabled}
       ?readonly=${args.readonly}
       ?custom-value=${args.customValue}
+      ?multiple=${args.multiple}
     >
+      ${renderTags(args)}
       ${renderIcon('icon', args.leftIcon)}
       ${renderActionButton(args)}
       <uds-list slot="dropdown" variant="fill">
@@ -59,7 +73,9 @@ export default {
     description: { control: 'text' },
     disabled: { control: 'boolean' },
     readonly: { control: 'boolean' },
-    customValue: { control: 'boolean' }
+    customValue: { control: 'boolean' },
+    multiple: { control: 'boolean' },
+    markupTags: { control: 'boolean' }
   },
   args: {
     variant: 'fill',
@@ -73,7 +89,9 @@ export default {
     description: '',
     disabled: false,
     readonly: false,
-    customValue: false
+    customValue: false,
+    multiple: false,
+    markupTags: false
   }
 };
 
@@ -97,6 +115,23 @@ export const Readonly = {
 
 export const WithIconAndButton = {
   args: { leftIcon: 'search', buttonIcon: 'info', counter: '4' }
+};
+
+export const Multiple = {
+  args: { multiple: true, value: 'apple,cherry' }
+};
+
+export const MultipleCustomValue = {
+  args: { multiple: true, customValue: true, value: 'banana,kiwi', placeholder: 'Type and press Enter or comma' }
+};
+
+export const MultipleWithTagsInMarkup = {
+  args: { multiple: true, markupTags: true }
+};
+
+export const MultipleWrapping = {
+  args: { multiple: true, customValue: true, value: 'apple,banana,cherry,grape,kiwi,lemon,mango', leftIcon: 'search', counter: '7' },
+  render: args => html`<div style="width: 320px">${renderComboBox(args)}</div>`
 };
 
 export const AllVariants = {

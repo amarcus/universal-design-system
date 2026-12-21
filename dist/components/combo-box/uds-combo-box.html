@@ -1,8 +1,27 @@
-<uds-input part="input" class="input">
-    <slot name="icon" slot="icon"></slot>
-    <slot name="button" slot="button"></slot>
-    <span part="chevron" class="chevron" slot="button"></span>
-</uds-input>
+<div part="combo-box-container" class="combo-box-container">
+    <div part="content" class="content">
+        <span part="icon" class="icon">
+            <slot name="icon"></slot>
+        </span>
+
+        <div part="values" class="values">
+            <slot name="tags"></slot>
+            <input part="input" class="input">
+        </div>
+
+        <div part="suffix" class="suffix">
+            <span part="counter" class="counter"></span>
+
+            <span part="button" class="button">
+                <slot name="button"></slot>
+            </span>
+
+            <span part="chevron" class="chevron"></span>
+        </div>
+    </div>
+
+    <div part="description" class="description"></div>
+</div>
 
 <div part="dropdown" class="dropdown">
     <slot name="dropdown"></slot>

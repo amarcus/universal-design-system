@@ -3,9 +3,100 @@
     display: inline-block;
     width: 100%;
     box-sizing: border-box;
+    line-height: 0;
+    -webkit-font-smoothing: antialiased;
 }
 
-.input::part(button) {
+.combo-box-container {
+    display: flex;
+    flex-direction: column;
+    font-family: var(--uds-font-sans);
+    font-size: 16px;
+    box-sizing: border-box;
+    transition: all 0.2s;
+}
+
+.content {
+    --row-height: var(--uds-height-text);
+
+    display: flex;
+    align-items: flex-start;
+    box-sizing: border-box;
+    border: 1px solid transparent;
+    cursor: text;
+    transition: outline 0.1s;
+}
+
+:host(:focus-within) .combo-box-container:not(.combo-box--text) .content {
+    outline: var(--uds-focus-width) solid var(--uds-fields-focus-halo-strong);
+    outline-offset: 0;
+}
+
+:host(:focus-within) .combo-box-container.combo-box--outline .content {
+    outline-color: var(--uds-fields-focus-halo);
+}
+
+:host(:focus-within) .combo-box-container:not(.combo-box--readonly):active .content {
+    outline: none;
+}
+
+
+/* Guts */
+
+.icon {
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    width: 20px;
+    height: var(--row-height);
+    padding: 2px;
+    box-sizing: border-box;
+}
+
+.values {
+    display: flex;
+    flex: 1 1 auto;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--uds-gap-small);
+    min-width: 0;
+    padding-left: 4px;
+}
+
+.input {
+    flex: 1 1 60px;
+    min-width: 60px;
+    height: var(--uds-height-text);
+    padding: 0;
+    border: none;
+    background: transparent;
+    font-family: var(--uds-font-sans);
+    font-size: 16px;
+    color: inherit;
+    cursor: inherit;
+    outline: none;
+}
+
+.suffix {
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    gap: var(--uds-gap-tiny);
+    height: var(--row-height);
+    margin-left: var(--uds-padding-medium);
+    color: inherit;
+    line-height: 0;
+    cursor: default;
+}
+
+.counter {
+    display: inline-flex;
+    align-items: center;
+    color: inherit;
+    opacity: 0.75;
+}
+
+.button {
     display: inline-flex;
     align-items: center;
     gap: var(--uds-gap-tiny);
@@ -24,6 +115,76 @@
     display: none;
 }
 
+.description {
+    margin-top: var(--uds-gap-tiny);
+    color: var(--uds-general-text-light);
+    font-size: 12px;
+    opacity: 0.75;
+    line-height: 1.2;
+    pointer-events: none;
+}
+
+::slotted(uds-tags) {
+    display: contents;
+}
+
+
+/* Sizes */
+
+.combo-box--small .content {
+    min-height: var(--uds-height-small);
+    padding: calc(var(--uds-padding-small) - 1px);
+    border-radius: var(--uds-radius-small);
+}
+
+.combo-box--medium .content {
+    min-height: var(--uds-height-medium);
+    padding: calc(var(--uds-padding-medium) - 1px);
+    border-radius: var(--uds-radius-medium);
+}
+
+.combo-box--large .content {
+    min-height: var(--uds-height-large);
+    padding: calc(var(--uds-padding-large) - 1px);
+    border-radius: var(--uds-radius-large);
+}
+
+
+/* Tags */
+
+.combo-box--medium.combo-box--tags .content {
+    --row-height: 24px;
+
+    padding-top: calc(var(--uds-padding-medium-compact) - 1px);
+    padding-bottom: calc(var(--uds-padding-medium-compact) - 1px);
+}
+
+.combo-box--large.combo-box--tags .content {
+    --row-height: 28px;
+
+    padding-top: calc(var(--uds-padding-medium) - 1px);
+    padding-bottom: calc(var(--uds-padding-medium) - 1px);
+}
+
+
+/* Specials */
+
+:host([disabled]) .combo-box-container {
+    cursor: not-allowed;
+}
+
+:host([disabled]) .input::placeholder {
+    opacity: 0.5;
+}
+
+:host([disabled]) ::slotted(uds-button[slot="button"]:not([disabled])) {
+    opacity: 0.25;
+    pointer-events: none;
+}
+
+
+/* Dropdown */
+
 .dropdown {
     position: absolute;
     top: calc(100% + 4px);
@@ -41,4 +202,512 @@
 
 .dropdown ::slotted(*) {
     display: block;
+}
+
+
+
+
+/* 
+
+    == Types ==
+
+*/
+
+/* Common */
+
+.combo-box--primary .input::placeholder {
+    color: var(--uds-fields-text-primary-placeholder);
+}
+
+.combo-box--secondary .input::placeholder {
+    color: var(--uds-fields-text-secondary-placeholder);
+}
+
+.combo-box--danger .input::placeholder {
+    color: var(--uds-fields-text-danger-placeholder);
+}
+
+/* Fill - Primary */
+
+.combo-box--primary.combo-box--fill {
+    color: var(--uds-fields-text-primary-default);
+}
+
+.combo-box--primary.combo-box--fill .content {
+    background-color: var(--uds-fields-backs-primary-default);
+}
+
+.combo-box--primary.combo-box--fill:not(.combo-box--readonly):hover {
+    color: var(--uds-fields-text-primary-hover);
+}
+
+.combo-box--primary.combo-box--fill:not(.combo-box--readonly):hover .content {
+    background-color: var(--uds-fields-backs-primary-hover);
+}
+
+.combo-box--primary.combo-box--fill:not(.combo-box--readonly):active,
+:host(:focus-within) .combo-box--primary.combo-box--fill:not(.combo-box--readonly):active {
+    color: var(--uds-fields-text-primary-pressed);
+}
+
+.combo-box--primary.combo-box--fill:not(.combo-box--readonly):active .content,
+:host(:focus-within) .combo-box--primary.combo-box--fill:not(.combo-box--readonly):active .content {
+    background-color: var(--uds-fields-backs-primary-pressed);
+}
+
+:host(:focus-within) .combo-box--primary.combo-box--fill {
+    color: var(--uds-fields-text-primary-default);
+}
+
+:host(:focus-within) .combo-box--primary.combo-box--fill .content {
+    background-color: var(--uds-fields-backs-primary-focused);
+}
+
+:host([disabled]) .combo-box--primary.combo-box--fill {
+    color: var(--uds-fields-text-primary-disabled);
+}
+
+:host([disabled]) .combo-box--primary.combo-box--fill .content {
+    background-color: var(--uds-fields-backs-primary-disabled);
+}
+
+/* Fill - Secondary */
+
+.combo-box--secondary.combo-box--fill {
+    color: var(--uds-fields-text-secondary-default);
+}
+
+.combo-box--secondary.combo-box--fill .content {
+    background-color: var(--uds-fields-backs-secondary-default);
+}
+
+.combo-box--secondary.combo-box--fill:not(.combo-box--readonly):hover {
+    color: var(--uds-fields-text-secondary-hover);
+}
+
+.combo-box--secondary.combo-box--fill:not(.combo-box--readonly):hover .content {
+    background-color: var(--uds-fields-backs-secondary-hover);
+}
+
+.combo-box--secondary.combo-box--fill:not(.combo-box--readonly):active,
+:host(:focus-within) .combo-box--secondary.combo-box--fill:not(.combo-box--readonly):active {
+    color: var(--uds-fields-text-secondary-pressed);
+}
+
+.combo-box--secondary.combo-box--fill:not(.combo-box--readonly):active .content,
+:host(:focus-within) .combo-box--secondary.combo-box--fill:not(.combo-box--readonly):active .content {
+    background-color: var(--uds-fields-backs-secondary-pressed);
+}
+
+:host(:focus-within) .combo-box--secondary.combo-box--fill {
+    color: var(--uds-fields-text-secondary-default);
+}
+
+:host(:focus-within) .combo-box--secondary.combo-box--fill .content {
+    background-color: var(--uds-fields-backs-secondary-focused);
+}
+
+:host([disabled]) .combo-box--secondary.combo-box--fill {
+    color: var(--uds-fields-text-secondary-disabled);
+}
+
+:host([disabled]) .combo-box--secondary.combo-box--fill .content {
+    background-color: var(--uds-fields-backs-secondary-disabled);
+}
+
+/* Fill - Danger */
+
+.combo-box--danger.combo-box--fill {
+    color: var(--uds-fields-text-danger-default);
+}
+
+.combo-box--danger.combo-box--fill .content {
+    background-color: var(--uds-fields-backs-danger-default);
+}
+
+.combo-box--danger.combo-box--fill:not(.combo-box--readonly):hover {
+    color: var(--uds-fields-text-danger-hover);
+}
+
+.combo-box--danger.combo-box--fill:not(.combo-box--readonly):hover .content {
+    background-color: var(--uds-fields-backs-danger-hover);
+}
+
+.combo-box--danger.combo-box--fill:not(.combo-box--readonly):active,
+:host(:focus-within) .combo-box--danger.combo-box--fill:not(.combo-box--readonly):active {
+    color: var(--uds-fields-text-danger-pressed);
+}
+
+.combo-box--danger.combo-box--fill:not(.combo-box--readonly):active .content,
+:host(:focus-within) .combo-box--danger.combo-box--fill:not(.combo-box--readonly):active .content {
+    background-color: var(--uds-fields-backs-danger-pressed);
+}
+
+:host(:focus-within) .combo-box--danger.combo-box--fill {
+    color: var(--uds-fields-text-danger-default);
+}
+
+:host(:focus-within) .combo-box--danger.combo-box--fill .content {
+    background-color: var(--uds-fields-backs-danger-focused);
+}
+
+:host([disabled]) .combo-box--danger.combo-box--fill {
+    color: var(--uds-fields-text-danger-disabled);
+}
+
+:host([disabled]) .combo-box--danger.combo-box--fill .content {
+    background-color: var(--uds-fields-backs-danger-disabled);
+}
+
+/* Outline - Primary */
+
+.combo-box--primary.combo-box--outline {
+    color: var(--uds-fields-text-primary-default);
+}
+
+.combo-box--primary.combo-box--outline .content {
+    background-color: var(--uds-fields-backs-primary-opaque-default);
+    border-color: var(--uds-fields-borders-primary-default);
+}
+
+.combo-box--primary.combo-box--outline:not(.combo-box--readonly):hover {
+    color: var(--uds-fields-text-primary-hover);
+}
+
+.combo-box--primary.combo-box--outline:not(.combo-box--readonly):hover .content {
+    background-color: var(--uds-fields-backs-primary-opaque-hover);
+    border-color: var(--uds-fields-borders-primary-default);
+}
+
+.combo-box--primary.combo-box--outline:not(.combo-box--readonly):active,
+:host(:focus-within) .combo-box--primary.combo-box--outline:not(.combo-box--readonly):active {
+    color: var(--uds-fields-text-primary-pressed);
+}
+
+.combo-box--primary.combo-box--outline:not(.combo-box--readonly):active .content,
+:host(:focus-within) .combo-box--primary.combo-box--outline:not(.combo-box--readonly):active .content {
+    background-color: var(--uds-fields-backs-primary-opaque-pressed);
+    border-color: var(--uds-fields-borders-primary-default);
+}
+
+:host(:focus-within) .combo-box--primary.combo-box--outline {
+    color: var(--uds-fields-text-primary-default);
+}
+
+:host(:focus-within) .combo-box--primary.combo-box--outline .content {
+    background-color: var(--uds-fields-backs-primary-focused);
+    border-color: var(--uds-fields-borders-primary-default);
+}
+
+:host([disabled]) .combo-box--primary.combo-box--outline {
+    color: var(--uds-fields-text-primary-disabled);
+}
+
+:host([disabled]) .combo-box--primary.combo-box--outline .content {
+    background-color: var(--uds-fields-backs-primary-opaque-disabled);
+    border-color: var(--uds-fields-borders-primary-disabled);
+}
+
+/* Outline - Secondary */
+
+.combo-box--secondary.combo-box--outline {
+    color: var(--uds-fields-text-secondary-default);
+}
+
+.combo-box--secondary.combo-box--outline .content {
+    background-color: var(--uds-fields-backs-secondary-opaque-default);
+    border-color: var(--uds-fields-borders-secondary-default);
+}
+
+.combo-box--secondary.combo-box--outline:not(.combo-box--readonly):hover {
+    color: var(--uds-fields-text-secondary-hover);
+}
+
+.combo-box--secondary.combo-box--outline:not(.combo-box--readonly):hover .content {
+    background-color: var(--uds-fields-backs-secondary-opaque-hover);
+    border-color: var(--uds-fields-borders-secondary-default);
+}
+
+.combo-box--secondary.combo-box--outline:not(.combo-box--readonly):active,
+:host(:focus-within) .combo-box--secondary.combo-box--outline:not(.combo-box--readonly):active {
+    color: var(--uds-fields-text-secondary-pressed);
+}
+
+.combo-box--secondary.combo-box--outline:not(.combo-box--readonly):active .content,
+:host(:focus-within) .combo-box--secondary.combo-box--outline:not(.combo-box--readonly):active .content {
+    background-color: var(--uds-fields-backs-secondary-opaque-pressed);
+    border-color: var(--uds-fields-borders-secondary-default);
+}
+
+:host(:focus-within) .combo-box--secondary.combo-box--outline {
+    color: var(--uds-fields-text-secondary-default);
+}
+
+:host(:focus-within) .combo-box--secondary.combo-box--outline .content {
+    background-color: var(--uds-fields-backs-secondary-focused);
+    border-color: var(--uds-fields-borders-primary-default);
+}
+
+:host([disabled]) .combo-box--secondary.combo-box--outline {
+    color: var(--uds-fields-text-secondary-disabled);
+}
+
+:host([disabled]) .combo-box--secondary.combo-box--outline .content {
+    background-color: var(--uds-fields-backs-secondary-opaque-disabled);
+    border-color: var(--uds-fields-borders-secondary-disabled);
+}
+
+/* Outline - Danger */
+
+.combo-box--danger.combo-box--outline {
+    color: var(--uds-fields-text-danger-default);
+}
+
+.combo-box--danger.combo-box--outline .content {
+    background-color: var(--uds-fields-backs-danger-opaque-default);
+    border-color: var(--uds-fields-borders-danger-default);
+}
+
+.combo-box--danger.combo-box--outline:not(.combo-box--readonly):hover {
+    color: var(--uds-fields-text-danger-hover);
+}
+
+.combo-box--danger.combo-box--outline:not(.combo-box--readonly):hover .content {
+    background-color: var(--uds-fields-backs-danger-opaque-hover);
+    border-color: var(--uds-fields-borders-danger-default);
+}
+
+.combo-box--danger.combo-box--outline:not(.combo-box--readonly):active,
+:host(:focus-within) .combo-box--danger.combo-box--outline:not(.combo-box--readonly):active {
+    color: var(--uds-fields-text-danger-pressed);
+}
+
+.combo-box--danger.combo-box--outline:not(.combo-box--readonly):active .content,
+:host(:focus-within) .combo-box--danger.combo-box--outline:not(.combo-box--readonly):active .content {
+    background-color: var(--uds-fields-backs-danger-opaque-pressed);
+    border-color: var(--uds-fields-borders-danger-default);
+}
+
+:host(:focus-within) .combo-box--danger.combo-box--outline {
+    color: var(--uds-fields-text-danger-default);
+}
+
+:host(:focus-within) .combo-box--danger.combo-box--outline .content {
+    background-color: var(--uds-fields-backs-danger-focused);
+    border-color: var(--uds-fields-borders-primary-default);
+}
+
+:host([disabled]) .combo-box--danger.combo-box--outline {
+    color: var(--uds-fields-text-danger-disabled);
+}
+
+:host([disabled]) .combo-box--danger.combo-box--outline .content {
+    background-color: var(--uds-fields-backs-danger-opaque-disabled);
+    border-color: var(--uds-fields-borders-danger-disabled);
+}
+
+/* Ghost - Primary */
+
+.combo-box--primary.combo-box--ghost {
+    color: var(--uds-fields-text-primary-default);
+}
+
+.combo-box--primary.combo-box--ghost .content {
+    background-color: var(--uds-fields-backs-primary-opaque-default);
+}
+
+.combo-box--primary.combo-box--ghost:not(.combo-box--readonly):hover {
+    color: var(--uds-fields-text-primary-hover);
+}
+
+.combo-box--primary.combo-box--ghost:not(.combo-box--readonly):hover .content {
+    background-color: var(--uds-fields-backs-primary-opaque-hover);
+}
+
+.combo-box--primary.combo-box--ghost:not(.combo-box--readonly):active,
+:host(:focus-within) .combo-box--primary.combo-box--ghost:not(.combo-box--readonly):active {
+    color: var(--uds-fields-text-primary-pressed);
+}
+
+.combo-box--primary.combo-box--ghost:not(.combo-box--readonly):active .content,
+:host(:focus-within) .combo-box--primary.combo-box--ghost:not(.combo-box--readonly):active .content {
+    background-color: var(--uds-fields-backs-primary-opaque-pressed);
+}
+
+:host(:focus-within) .combo-box--primary.combo-box--ghost {
+    color: var(--uds-fields-text-primary-default);
+}
+
+:host(:focus-within) .combo-box--primary.combo-box--ghost .content {
+    background-color: var(--uds-fields-backs-primary-focused);
+}
+
+:host([disabled]) .combo-box--primary.combo-box--ghost {
+    color: var(--uds-fields-text-primary-disabled);
+}
+
+:host([disabled]) .combo-box--primary.combo-box--ghost .content {
+    background-color: var(--uds-fields-backs-primary-opaque-disabled);
+}
+
+/* Ghost - Secondary */
+
+.combo-box--secondary.combo-box--ghost {
+    color: var(--uds-fields-text-secondary-default);
+}
+
+.combo-box--secondary.combo-box--ghost .content {
+    background-color: var(--uds-fields-backs-secondary-opaque-default);
+}
+
+.combo-box--secondary.combo-box--ghost:not(.combo-box--readonly):hover {
+    color: var(--uds-fields-text-secondary-hover);
+}
+
+.combo-box--secondary.combo-box--ghost:not(.combo-box--readonly):hover .content {
+    background-color: var(--uds-fields-backs-secondary-opaque-hover);
+}
+
+.combo-box--secondary.combo-box--ghost:not(.combo-box--readonly):active,
+:host(:focus-within) .combo-box--secondary.combo-box--ghost:not(.combo-box--readonly):active {
+    color: var(--uds-fields-text-secondary-pressed);
+}
+
+.combo-box--secondary.combo-box--ghost:not(.combo-box--readonly):active .content,
+:host(:focus-within) .combo-box--secondary.combo-box--ghost:not(.combo-box--readonly):active .content {
+    background-color: var(--uds-fields-backs-secondary-opaque-pressed);
+}
+
+:host(:focus-within) .combo-box--secondary.combo-box--ghost {
+    color: var(--uds-fields-text-secondary-default);
+}
+
+:host(:focus-within) .combo-box--secondary.combo-box--ghost .content {
+    background-color: var(--uds-fields-backs-secondary-focused);
+}
+
+:host([disabled]) .combo-box--secondary.combo-box--ghost {
+    color: var(--uds-fields-text-secondary-disabled);
+}
+
+:host([disabled]) .combo-box--secondary.combo-box--ghost .content {
+    background-color: var(--uds-fields-backs-secondary-opaque-disabled);
+}
+
+/* Ghost - Danger */
+
+.combo-box--danger.combo-box--ghost {
+    color: var(--uds-fields-text-danger-default);
+}
+
+.combo-box--danger.combo-box--ghost .content {
+    background-color: var(--uds-fields-backs-danger-opaque-default);
+}
+
+.combo-box--danger.combo-box--ghost:not(.combo-box--readonly):hover {
+    color: var(--uds-fields-text-danger-hover);
+}
+
+.combo-box--danger.combo-box--ghost:not(.combo-box--readonly):hover .content {
+    background-color: var(--uds-fields-backs-danger-opaque-hover);
+}
+
+.combo-box--danger.combo-box--ghost:not(.combo-box--readonly):active,
+:host(:focus-within) .combo-box--danger.combo-box--ghost:not(.combo-box--readonly):active {
+    color: var(--uds-fields-text-danger-pressed);
+}
+
+.combo-box--danger.combo-box--ghost:not(.combo-box--readonly):active .content,
+:host(:focus-within) .combo-box--danger.combo-box--ghost:not(.combo-box--readonly):active .content {
+    background-color: var(--uds-fields-backs-danger-opaque-pressed);
+}
+
+:host(:focus-within) .combo-box--danger.combo-box--ghost {
+    color: var(--uds-fields-text-danger-default);
+}
+
+:host(:focus-within) .combo-box--danger.combo-box--ghost .content {
+    background-color: var(--uds-fields-backs-danger-focused);
+}
+:host([disabled]) .combo-box--danger.combo-box--ghost {
+    color: var(--uds-fields-text-danger-disabled);
+}
+
+:host([disabled]) .combo-box--danger.combo-box--ghost .content {
+    background-color: var(--uds-fields-backs-danger-opaque-disabled);
+}
+
+/* Text - Common */
+
+.combo-box--text .content {
+    background-color: transparent;
+}
+
+/* Primary - Text */
+
+.combo-box--primary.combo-box--text {
+    color: var(--uds-fields-text-primary-default);
+}
+
+.combo-box--primary.combo-box--text:not(.combo-box--readonly):hover {
+    color: var(--uds-fields-text-primary-hover);
+}
+
+.combo-box--primary.combo-box--text:not(.combo-box--readonly):active,
+:host(:focus-within) .combo-box--primary.combo-box--text:not(.combo-box--readonly):active {
+    color: var(--uds-fields-text-primary-pressed);
+}
+
+:host(:focus-within) .combo-box--primary.combo-box--text {
+    color: var(--uds-fields-text-primary-default);
+}
+
+:host([disabled]) .combo-box--primary.combo-box--text {
+    color: var(--uds-fields-text-primary-disabled);
+}
+
+/* Secondary - Text */
+
+.combo-box--secondary.combo-box--text {
+    color: var(--uds-fields-text-secondary-default);
+}
+
+.combo-box--secondary.combo-box--text:not(.combo-box--readonly):hover {
+    color: var(--uds-fields-text-secondary-hover);
+}
+
+.combo-box--secondary.combo-box--text:not(.combo-box--readonly):active,
+:host(:focus-within) .combo-box--secondary.combo-box--text:not(.combo-box--readonly):active {
+    color: var(--uds-fields-text-secondary-pressed);
+}
+
+:host(:focus-within) .combo-box--secondary.combo-box--text {
+    color: var(--uds-fields-text-secondary-default);
+}
+
+:host([disabled]) .combo-box--secondary.combo-box--text {
+    color: var(--uds-fields-text-secondary-disabled);
+}
+
+/* Danger - Text */
+
+.combo-box--danger.combo-box--text {
+    color: var(--uds-fields-text-danger-default);
+}
+
+.combo-box--danger.combo-box--text:not(.combo-box--readonly):hover {
+    color: var(--uds-fields-text-danger-hover);
+}
+
+.combo-box--danger.combo-box--text:not(.combo-box--readonly):active,
+:host(:focus-within) .combo-box--danger.combo-box--text:not(.combo-box--readonly):active {
+    color: var(--uds-fields-text-danger-pressed);
+}
+
+:host(:focus-within) .combo-box--danger.combo-box--text {
+    color: var(--uds-fields-text-danger-default);
+}
+
+:host([disabled]) .combo-box--danger.combo-box--text {
+    color: var(--uds-fields-text-danger-disabled);
 }

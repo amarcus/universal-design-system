@@ -39,7 +39,6 @@ class UdsTag extends HTMLElement {
     _remove = null;
     _titleSlot = null;
     _iconSlot = null;
-    _labelSlot = null;
 
     static get observedAttributes() {
         return ['type', 'variant', 'size', 'disabled', 'removable', 'interactive'];
@@ -114,7 +113,6 @@ class UdsTag extends HTMLElement {
         this._remove = this.shadowRoot.querySelector('.remove');
         this._titleSlot = this.shadowRoot.querySelector('slot[name="title"]');
         this._iconSlot = this.shadowRoot.querySelector('slot[name="icon"]');
-        this._labelSlot = this.shadowRoot.querySelector('slot:not([name])');
 
         this._updateState();
         this._resolveReady();
@@ -123,7 +121,15 @@ class UdsTag extends HTMLElement {
     _updateState() {
         if (!this._tag) return;
 
-        this._tag.className = `tag tag--${this.type} tag--${this.variant} tag--${this.size}`;
+        this._tag.classList.remove('tag--fill', 'tag--outline');
+        this._tag.classList.add(`tag--${this.variant}`);
+
+        this._tag.classList.remove('tag--primary', 'tag--secondary');
+        this._tag.classList.add(`tag--${this.type}`);
+
+        this._tag.classList.remove('tag--small', 'tag--medium', 'tag--large');
+        this._tag.classList.add(`tag--${this.size}`);
+
         this._tag.classList.toggle('tag--interactive', this.interactive && !this.disabled);
         this._tag.classList.toggle('tag--disabled', this.disabled);
 
@@ -157,7 +163,7 @@ class UdsTag extends HTMLElement {
         this.dispatchEvent(new CustomEvent('remove', {
             bubbles: true,
             composed: true,
-            detail: { value: this.label }
+            detail: { value: this.value }
         }));
     }
 
@@ -209,8 +215,17 @@ class UdsTag extends HTMLElement {
         this.toggleAttribute('interactive', !!value);
     }
 
+    get value() {
+        return this.getAttribute('value') ?? this.label;
+    }
+
+    set value(value) {
+        this.setAttribute('value', value);
+    }
+
     get label() {
-        return this._labelSlot.assignedNodes({ flatten: true })
+        return [...this.childNodes]
+            .filter(node => node.nodeType === Node.TEXT_NODE)
             .map(node => node.textContent)
             .join(' ')
             .replace(/\s+/g, ' ')
