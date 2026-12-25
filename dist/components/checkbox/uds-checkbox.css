@@ -79,6 +79,7 @@ label {
     white-space: normal;
     max-width: 100%;
     font-size: 12px;
+    overflow-wrap: anywhere;
 }
 
 .description:empty {
