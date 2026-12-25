@@ -28,6 +28,11 @@ function renderInput(args) {
       ?readonly=${args.readonly}
       ?multiline=${args.multiline}
       ?round=${args.round}
+      input-type=${args.inputType || nothing}
+      ?stepper=${args.stepper}
+      min=${args.min || nothing}
+      max=${args.max || nothing}
+      step=${args.step || nothing}
     >
       ${renderIcon('icon', args.leftIcon)}
       ${renderActionButton(args)}
@@ -51,7 +56,12 @@ export default {
     disabled: { control: 'boolean' },
     readonly: { control: 'boolean' },
     multiline: { control: 'boolean' },
-    round: { control: 'boolean' }
+    round: { control: 'boolean' },
+    inputType: { control: 'select', options: ['text', 'number', 'password', 'email'] },
+    stepper: { control: 'boolean' },
+    min: { control: 'text' },
+    max: { control: 'text' },
+    step: { control: 'text' }
   },
   args: {
     variant: 'fill',
@@ -66,7 +76,12 @@ export default {
     disabled: false,
     readonly: false,
     multiline: false,
-    round: false
+    round: false,
+    inputType: 'text',
+    stepper: false,
+    min: '',
+    max: '',
+    step: ''
   }
 };
 
@@ -86,6 +101,10 @@ export const Readonly = {
 
 export const Multiline = {
   args: { multiline: true, leftIcon: '', buttonIcon: '' }
+};
+
+export const Stepper = {
+  args: { inputType: 'number', stepper: true, value: '5', min: '0', max: '10', leftIcon: '', buttonIcon: '', counter: '' }
 };
 
 export const WithDescription = {

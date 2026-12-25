@@ -159,6 +159,11 @@ const uds_schema = [
                 label: 'Read-only'
             },
             {
+                id: 'component-stepper',
+                type: 'checkbox',
+                label: 'Stepper (number type)'
+            },
+            {
                 id: 'component-round',
                 type: 'checkbox',
                 label: 'Round'

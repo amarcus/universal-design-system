@@ -374,6 +374,7 @@ const titleCheckbox = document.getElementById('component-title');
 const titleInput = document.getElementById('component-title-value');
 const removableCheckbox = document.getElementById('component-removable');
 const interactiveCheckbox = document.getElementById('component-interactive');
+const stepperCheckbox = document.getElementById('component-stepper');
 
 labelCheckbox?.addEventListener('change', onLabelChange);
 labelInput?.addEventListener('input', onLabelInputChange);
@@ -422,6 +423,7 @@ titleCheckbox?.addEventListener('change', onTitleChange);
 titleInput?.addEventListener('input', onTitleInputChange);
 removableCheckbox?.addEventListener('change', onRemovableChange);
 interactiveCheckbox?.addEventListener('change', onInteractiveChange);
+stepperCheckbox?.addEventListener('change', onStepperChange);
 
 function updateTable() {
     if (document.body.id == 'page-segment') {
@@ -1730,6 +1732,14 @@ function onReadonlyChange() {
     document.querySelectorAll(uds_component).forEach(component => {
         component.readonly = readonly;
     });
+}
+
+function onStepperChange() {
+    document.querySelectorAll(uds_component).forEach(component => {
+        component.stepper = stepperCheckbox.checked;
+    });
+
+    updateTable();
 }
 
 function onLoadingChange() {
