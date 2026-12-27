@@ -2,7 +2,7 @@
 
 Universal Design System is an experimental framework-agnostic design system built with HTML, CSS, vanilla JavaScript, and Web Components.
 
-It includes design tokens, reusable interface components, and interactive demo pages for testing component variants, sizes, states, and behavior.
+It includes design tokens, reusable interface components, and a Storybook for exploring component variants, sizes, states, and behavior.
 
 Related resources:
 
@@ -11,32 +11,36 @@ Related resources:
 
 ## Demo
 
-Live demo:  
+Storybook with every component, its variants and live controls:  
 https://amarcus.github.io/universal-design-system/
 
 ## Components
 
 | Component | Demo | Documentation |
 |---|---|---|
-| Button | [Demo](https://amarcus.github.io/universal-design-system/button.html) | [Docs](docs/button.md) |
-| Input | [Demo](https://amarcus.github.io/universal-design-system/input.html) | [Docs](docs/input.md) |
-| Checkbox | [Demo](https://amarcus.github.io/universal-design-system/checkbox.html) | [Docs](docs/checkbox.md) |
-| Radio button | [Demo](https://amarcus.github.io/universal-design-system/radiobutton.html) | [Docs](docs/radio.md) |
-| Toggle | [Demo](https://amarcus.github.io/universal-design-system/toggle.html) | [Docs](docs/toggle.md) |
-| Toggle button | [Demo](https://amarcus.github.io/universal-design-system/toggle-button.html) | [Docs](docs/toggle-button.md) |
-| Segmented button | [Demo](https://amarcus.github.io/universal-design-system/segment.html) | [Docs](docs/segment.md) |
-| Split button | [Demo](https://amarcus.github.io/universal-design-system/split-button.html) | [Docs](docs/split-button.md) |
-| Menu | [Demo](https://amarcus.github.io/universal-design-system/menu.html) | [Docs](docs/menu.md) |
-| List | [Demo](https://amarcus.github.io/universal-design-system/list.html) | [Docs](docs/list.md) |
-| Tabs | [Demo](https://amarcus.github.io/universal-design-system/tabs.html) | [Docs](docs/tabs.md) |
-| Form | [Demo](https://amarcus.github.io/universal-design-system/form.html) | [Docs](docs/form.md) |
+| Button | [Storybook](https://amarcus.github.io/universal-design-system/?path=/docs/components-button--docs) | [Docs](docs/button.md) |
+| Toggle button | [Storybook](https://amarcus.github.io/universal-design-system/?path=/docs/components-toggle-button--docs) | [Docs](docs/toggle-button.md) |
+| Split button | [Storybook](https://amarcus.github.io/universal-design-system/?path=/docs/components-split-button--docs) | [Docs](docs/split-button.md) |
+| Segmented button | [Storybook](https://amarcus.github.io/universal-design-system/?path=/docs/components-segment--docs) | [Docs](docs/segment.md) |
+| Input | [Storybook](https://amarcus.github.io/universal-design-system/?path=/docs/components-input--docs) | [Docs](docs/input.md) |
+| Combo box | [Storybook](https://amarcus.github.io/universal-design-system/?path=/docs/components-combo-box--docs) | [Docs](docs/combo-box.md) |
+| Checkbox | [Storybook](https://amarcus.github.io/universal-design-system/?path=/docs/components-checkbox--docs) | [Docs](docs/checkbox.md) |
+| Radio button | [Storybook](https://amarcus.github.io/universal-design-system/?path=/docs/components-radio--docs) | [Docs](docs/radio.md) |
+| Toggle | [Storybook](https://amarcus.github.io/universal-design-system/?path=/docs/components-toggle--docs) | [Docs](docs/toggle.md) |
+| Tag | [Storybook](https://amarcus.github.io/universal-design-system/?path=/docs/components-tag--docs) | [Docs](docs/tag.md) |
+| Tags | [Storybook](https://amarcus.github.io/universal-design-system/?path=/docs/components-tags--docs) | [Docs](docs/tags.md) |
+| List | [Storybook](https://amarcus.github.io/universal-design-system/?path=/docs/components-list--docs) | [Docs](docs/list.md) |
+| Menu | [Storybook](https://amarcus.github.io/universal-design-system/?path=/docs/components-menu--docs) | [Docs](docs/menu.md) |
+| Tabs | [Storybook](https://amarcus.github.io/universal-design-system/?path=/docs/components-tabs--docs) | [Docs](docs/tabs.md) |
+| Form | [Storybook](https://amarcus.github.io/universal-design-system/?path=/docs/components-form--docs) | [Docs](docs/form.md) |
 
 ## Example
 
 ```html
+<link rel="stylesheet" href="css/tokens.css">
 <script type="module" src="dist/components/button/uds-button.js"></script>
 
-<uds-button type="primary" size="medium" variant="filled">
+<uds-button type="primary" size="medium" variant="fill">
     <i slot="icon" data-lucide="copy"></i>
     Action
     <i slot="icon-right" data-lucide="chevron-right"></i>
@@ -47,25 +51,28 @@ https://amarcus.github.io/universal-design-system/
 
 ```text
 css/
-  tokens.css      Design tokens
-  index.css       Global styles and demo layout
+  tokens.css      Design tokens (light and dark theme)
 
 js/
-  index.js        Demo logic
   lucide.js       Icons
-  *-schema.js     Component configuration schemas
 
 dist/
   components/     Web Components
 
-plugins/
-  coloris/        Third-party UI plugins
+stories/          Storybook stories
 
-docs/
-  Component documentation
-
-*.html            Component demo pages
+docs/             Component documentation
 ```
+
+## Development
+
+```sh
+npm install
+npm run storybook        # local Storybook
+npm run build-storybook  # static build in storybook-static/
+```
+
+Storybook is published to GitHub Pages automatically on every push to `main`.
 
 ## Status
 

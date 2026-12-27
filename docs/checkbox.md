@@ -14,7 +14,7 @@ It supports multiple visual variants, semantic types, sizes, right-side icons, c
 ## Basic usage
 
 ```html
-<uds-checkbox type="primary" size="medium" variant="filled">
+<uds-checkbox type="primary" size="medium" variant="fill">
     Checkbox
 </uds-checkbox>
 ```
@@ -24,7 +24,7 @@ It supports multiple visual variants, semantic types, sizes, right-side icons, c
 Use the `icon-right` slot to place an icon after the label.
 
 ```html
-<uds-checkbox type="primary" size="medium" variant="filled">
+<uds-checkbox type="primary" size="medium" variant="fill">
     Checkbox
     <i slot="icon-right" data-lucide="info"></i>
 </uds-checkbox>
@@ -35,7 +35,7 @@ Use the `icon-right` slot to place an icon after the label.
 Use the `counter` attribute to display a small numeric badge inside the checkbox component.
 
 ```html
-<uds-checkbox type="primary" size="medium" variant="filled" counter="3">
+<uds-checkbox type="primary" size="medium" variant="fill" counter="3">
     Checkbox
 </uds-checkbox>
 ```
@@ -45,7 +45,7 @@ Use the `counter` attribute to display a small numeric badge inside the checkbox
 Use the `description` attribute to add supporting text.
 
 ```html
-<uds-checkbox type="primary" size="medium" variant="filled" description="Description">
+<uds-checkbox type="primary" size="medium" variant="fill" description="Description">
     Checkbox
 </uds-checkbox>
 ```
@@ -63,7 +63,7 @@ The `type` attribute defines the semantic role and color treatment of the checkb
 Example:
 
 ```html
-<uds-checkbox type="danger" size="medium" variant="filled">
+<uds-checkbox type="danger" size="medium" variant="fill">
     Delete related files
 </uds-checkbox>
 ```
@@ -74,7 +74,7 @@ The `variant` attribute defines the visual style of the checkbox container.
 
 | Variant | Description |
 |---|---|
-| `filled` | High-emphasis checkbox with solid visual treatment |
+| `fill` | High-emphasis checkbox with solid visual treatment |
 | `outline` | Medium-emphasis checkbox with border treatment |
 | `ghost` | Low-emphasis checkbox with transparent background |
 | `text` | Minimal text-style checkbox |
@@ -100,19 +100,29 @@ The `size` attribute controls checkbox size, spacing, icon size, and typography.
 Example:
 
 ```html
-<uds-checkbox type="primary" size="large" variant="filled">
+<uds-checkbox type="primary" size="large" variant="fill">
     Checkbox
 </uds-checkbox>
 ```
 
 ## States and options
 
+### Checked
+
+Use the `checked` attribute to render the checkbox as selected. Clicking the checkbox toggles it.
+
+```html
+<uds-checkbox type="primary" size="medium" variant="fill" checked>
+    Checkbox
+</uds-checkbox>
+```
+
 ### Disabled
 
 Use the `disabled` attribute when the option is unavailable.
 
 ```html
-<uds-checkbox type="primary" size="medium" variant="filled" disabled>
+<uds-checkbox type="primary" size="medium" variant="fill" disabled>
     Checkbox
 </uds-checkbox>
 ```
@@ -122,7 +132,7 @@ Use the `disabled` attribute when the option is unavailable.
 Use the `indeterminate` attribute when the checkbox represents a mixed state, such as a partially selected group.
 
 ```html
-<uds-checkbox type="primary" size="medium" variant="filled" indeterminate>
+<uds-checkbox type="primary" size="medium" variant="fill" indeterminate>
     Select all
 </uds-checkbox>
 ```
@@ -132,7 +142,7 @@ Use the `indeterminate` attribute when the checkbox represents a mixed state, su
 Use the `round` attribute for a more rounded visual treatment.
 
 ```html
-<uds-checkbox type="primary" size="medium" variant="filled" round>
+<uds-checkbox type="primary" size="medium" variant="fill" round>
     Checkbox
 </uds-checkbox>
 ```
@@ -142,24 +152,27 @@ Use the `round` attribute for a more rounded visual treatment.
 Use the `scale` attribute to add a subtle pressed animation.
 
 ```html
-<uds-checkbox type="primary" size="medium" variant="filled" scale>
+<uds-checkbox type="primary" size="medium" variant="fill" scale>
     Checkbox
 </uds-checkbox>
 ```
 
 ## Attributes
 
-| Attribute | Values | Description |
-|---|---|---|
-| `type` | `primary`, `secondary`, `danger` | Semantic type and color treatment |
-| `variant` | `filled`, `outline`, `ghost`, `text` | Visual style |
-| `size` | `small`, `medium`, `large` | Checkbox size |
-| `counter` | number/string | Optional counter badge |
-| `description` | string | Optional supporting text |
-| `disabled` | boolean | Disables the checkbox |
-| `indeterminate` | boolean | Shows a mixed or partially selected state |
-| `round` | boolean | Makes the component more rounded |
-| `scale` | boolean | Adds scale-on-click interaction |
+| Attribute | Values | Default | Description |
+|---|---|---|---|
+| `type` | `primary`, `secondary`, `danger` | `primary` | Semantic type and color treatment |
+| `variant` | `fill`, `outline`, `ghost`, `text` | `text` | Visual style |
+| `size` | `small`, `medium`, `large` | `medium` | Checkbox size |
+| `checked` | boolean | `false` | Selected state |
+| `indeterminate` | boolean | `false` | Mixed state; takes priority over `checked` and is cleared on click |
+| `disabled` | boolean | `false` | Disables the checkbox |
+| `name` | string | — | Form field name |
+| `value` | string | — | Value reported in events and by the group |
+| `counter` | number/string | — | Optional counter badge |
+| `description` | string | — | Optional supporting text under the label |
+| `round` | boolean | `false` | Makes the component more rounded |
+| `scale` | boolean | `false` | Adds scale-on-click interaction |
 
 ## Slots
 
@@ -167,6 +180,35 @@ Use the `scale` attribute to add a subtle pressed animation.
 |---|---|
 | default | Checkbox label |
 | `icon-right` | Right icon |
+
+## Events
+
+| Event | Detail | Description |
+|---|---|---|
+| `uds-change` | `{ checked, value }` | Fired when the user toggles the checkbox |
+
+## Checkbox group
+
+`uds-checkbox-group` stacks checkboxes and passes `type`, `size`, `disabled` and `name` down to every checkbox inside it. The group is a block element: it takes the width of its container (or the `width` you give it), and the checkboxes stretch to that width with the label filling the space, so counters and right icons line up on the right. A `horizontal` group places checkboxes in a row and hugs their content.
+
+```html
+<uds-checkbox-group type="secondary" size="medium" value="email,push">
+    <uds-checkbox variant="text" value="email">Email</uds-checkbox>
+    <uds-checkbox variant="text" value="push">Push notifications</uds-checkbox>
+    <uds-checkbox variant="text" value="sms">SMS</uds-checkbox>
+</uds-checkbox-group>
+```
+
+| Attribute | Values | Description |
+|---|---|---|
+| `type` | `primary`, `secondary`, `danger` | Applied to every checkbox |
+| `size` | `small`, `medium`, `large` | Applied to every checkbox |
+| `disabled` | boolean | Disables every checkbox |
+| `name` | string | Applied to every checkbox |
+| `horizontal` | boolean | Places checkboxes in a row |
+| `value` | comma-separated string | Checks the checkboxes with these values |
+
+The `values` property returns the values of the checked checkboxes as an array.
 
 ## Recommended usage
 
@@ -182,10 +224,10 @@ Avoid using a checkbox as a replacement for a button. A checkbox should represen
 
 ## Examples
 
-### Primary filled checkbox
+### Primary fill checkbox
 
 ```html
-<uds-checkbox type="primary" size="medium" variant="filled">
+<uds-checkbox type="primary" size="medium" variant="fill">
     Enable notifications
 </uds-checkbox>
 ```
@@ -201,7 +243,7 @@ Avoid using a checkbox as a replacement for a button. A checkbox should represen
 ### Danger checkbox
 
 ```html
-<uds-checkbox type="danger" size="medium" variant="filled">
+<uds-checkbox type="danger" size="medium" variant="fill">
     Delete related files
 </uds-checkbox>
 ```
@@ -209,7 +251,7 @@ Avoid using a checkbox as a replacement for a button. A checkbox should represen
 ### Checkbox with right icon and counter
 
 ```html
-<uds-checkbox type="primary" size="medium" variant="filled" counter="3">
+<uds-checkbox type="primary" size="medium" variant="fill" counter="3">
     Checkbox
     <i slot="icon-right" data-lucide="info"></i>
 </uds-checkbox>
@@ -218,7 +260,7 @@ Avoid using a checkbox as a replacement for a button. A checkbox should represen
 ### Indeterminate checkbox
 
 ```html
-<uds-checkbox type="primary" size="medium" variant="filled" indeterminate>
+<uds-checkbox type="primary" size="medium" variant="fill" indeterminate>
     Select all
 </uds-checkbox>
 ```

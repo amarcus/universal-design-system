@@ -14,7 +14,7 @@ It supports multiple visual variants, semantic types, sizes, right-side icons, c
 ## Basic usage
 
 ```html
-<uds-radio type="primary" size="medium" variant="filled">
+<uds-radio type="primary" size="medium" variant="fill">
     Option
 </uds-radio>
 ```
@@ -24,7 +24,7 @@ It supports multiple visual variants, semantic types, sizes, right-side icons, c
 Use the `icon-right` slot to place an icon after the label.
 
 ```html
-<uds-radio type="primary" size="medium" variant="filled">
+<uds-radio type="primary" size="medium" variant="fill">
     Option
     <i slot="icon-right" data-lucide="info"></i>
 </uds-radio>
@@ -35,7 +35,7 @@ Use the `icon-right` slot to place an icon after the label.
 Use the `counter` attribute to display a small numeric badge inside the radio component.
 
 ```html
-<uds-radio type="primary" size="medium" variant="filled" counter="3">
+<uds-radio type="primary" size="medium" variant="fill" counter="3">
     Option
 </uds-radio>
 ```
@@ -45,7 +45,7 @@ Use the `counter` attribute to display a small numeric badge inside the radio co
 Use the `description` attribute to add supporting text to the radio option.
 
 ```html
-<uds-radio type="primary" size="medium" variant="filled" description="Description">
+<uds-radio type="primary" size="medium" variant="fill" description="Description">
     Option
 </uds-radio>
 ```
@@ -63,7 +63,7 @@ The `type` attribute defines the semantic role and color treatment of the radio 
 Example:
 
 ```html
-<uds-radio type="danger" size="medium" variant="filled">
+<uds-radio type="danger" size="medium" variant="fill">
     Delete permanently
 </uds-radio>
 ```
@@ -74,7 +74,7 @@ The `variant` attribute defines the visual style of the radio option container.
 
 | Variant | Description |
 |---|---|
-| `filled` | High-emphasis radio option with solid visual treatment |
+| `fill` | High-emphasis radio option with solid visual treatment |
 | `outline` | Medium-emphasis radio option with border treatment |
 | `ghost` | Low-emphasis radio option with transparent background |
 | `text` | Minimal text-style radio option |
@@ -100,19 +100,29 @@ The `size` attribute controls radio size, spacing, icon size, and typography.
 Example:
 
 ```html
-<uds-radio type="primary" size="large" variant="filled">
+<uds-radio type="primary" size="large" variant="fill">
     Option
 </uds-radio>
 ```
 
 ## States and options
 
+### Checked
+
+Use the `checked` attribute to render the radio button as selected. A click selects it; it cannot be unselected by clicking again.
+
+```html
+<uds-radio type="primary" size="medium" variant="fill" checked>
+    Radio button
+</uds-radio>
+```
+
 ### Disabled
 
 Use the `disabled` attribute when the option is unavailable.
 
 ```html
-<uds-radio type="primary" size="medium" variant="filled" disabled>
+<uds-radio type="primary" size="medium" variant="fill" disabled>
     Option
 </uds-radio>
 ```
@@ -122,7 +132,7 @@ Use the `disabled` attribute when the option is unavailable.
 Use the `round` attribute for a more rounded visual treatment.
 
 ```html
-<uds-radio type="primary" size="medium" variant="filled" round>
+<uds-radio type="primary" size="medium" variant="fill" round>
     Option
 </uds-radio>
 ```
@@ -132,30 +142,64 @@ Use the `round` attribute for a more rounded visual treatment.
 Use the `scale` attribute to add a subtle pressed animation.
 
 ```html
-<uds-radio type="primary" size="medium" variant="filled" scale>
+<uds-radio type="primary" size="medium" variant="fill" scale>
     Option
 </uds-radio>
 ```
 
 ## Attributes
 
-| Attribute | Values | Description |
-|---|---|---|
-| `type` | `primary`, `secondary`, `danger` | Semantic type and color treatment |
-| `variant` | `filled`, `outline`, `ghost`, `text` | Visual style |
-| `size` | `small`, `medium`, `large` | Radio option size |
-| `counter` | number/string | Optional counter badge |
-| `description` | string | Optional supporting text |
-| `disabled` | boolean | Disables the radio option |
-| `round` | boolean | Makes the component more rounded |
-| `scale` | boolean | Adds scale-on-click interaction |
+| Attribute | Values | Default | Description |
+|---|---|---|---|
+| `type` | `primary`, `secondary`, `danger` | `primary` | Semantic type and color treatment |
+| `variant` | `fill`, `outline`, `ghost`, `text` | `text` | Visual style |
+| `size` | `small`, `medium`, `large` | `medium` | Radio button size |
+| `checked` | boolean | `false` | Selected state |
+| `disabled` | boolean | `false` | Disables the radio button |
+| `name` | string | — | Form field name |
+| `value` | string | — | Value reported in events and by the group |
+| `counter` | number/string | — | Optional counter badge |
+| `description` | string | — | Optional supporting text under the label |
+| `round` | boolean | `false` | Makes the component more rounded |
+| `scale` | boolean | `false` | Adds scale-on-click interaction |
 
 ## Slots
 
 | Slot | Description |
 |---|---|
-| default | Radio option label |
+| default | Radio button label |
 | `icon-right` | Right icon |
+
+## Events
+
+| Event | Detail | Description |
+|---|---|---|
+| `uds-change` | `{ checked, value }` | Fired when the user selects the radio button |
+
+## Radio group
+
+`uds-radio-group` keeps one radio button selected and passes `type`, `size`, `disabled` and `name` down to every radio button inside it. Like the checkbox group, it is a block element: radio buttons stretch to its width, a `horizontal` group hugs its content.
+
+```html
+<uds-radio-group name="plan" value="pro" type="secondary">
+    <uds-radio variant="text" value="free">Free</uds-radio>
+    <uds-radio variant="text" value="pro">Pro</uds-radio>
+    <uds-radio variant="text" value="team">Team</uds-radio>
+</uds-radio-group>
+```
+
+| Attribute | Values | Description |
+|---|---|---|
+| `type` | `primary`, `secondary`, `danger` | Applied to every radio button |
+| `size` | `small`, `medium`, `large` | Applied to every radio button |
+| `disabled` | boolean | Disables every radio button |
+| `name` | string | Applied to every radio button |
+| `horizontal` | boolean | Places radio buttons in a row |
+| `value` | string | Value of the selected radio button |
+
+| Event | Detail | Description |
+|---|---|---|
+| `uds-change` | `{ value }` | Fired by the group when the selection changes |
 
 ## Recommended usage
 
@@ -173,10 +217,10 @@ Keep radio option labels short and mutually exclusive. If options need long expl
 
 ## Examples
 
-### Primary filled radio button
+### Primary fill radio button
 
 ```html
-<uds-radio type="primary" size="medium" variant="filled">
+<uds-radio type="primary" size="medium" variant="fill">
     Option
 </uds-radio>
 ```
@@ -192,7 +236,7 @@ Keep radio option labels short and mutually exclusive. If options need long expl
 ### Danger radio button
 
 ```html
-<uds-radio type="danger" size="medium" variant="filled">
+<uds-radio type="danger" size="medium" variant="fill">
     Delete permanently
 </uds-radio>
 ```
@@ -200,7 +244,7 @@ Keep radio option labels short and mutually exclusive. If options need long expl
 ### Radio button with right icon and counter
 
 ```html
-<uds-radio type="primary" size="medium" variant="filled" counter="3">
+<uds-radio type="primary" size="medium" variant="fill" counter="3">
     Option
     <i slot="icon-right" data-lucide="info"></i>
 </uds-radio>
@@ -209,7 +253,7 @@ Keep radio option labels short and mutually exclusive. If options need long expl
 ### Radio button with description
 
 ```html
-<uds-radio type="primary" size="medium" variant="filled" description="Description">
+<uds-radio type="primary" size="medium" variant="fill" description="Description">
     Option
 </uds-radio>
 ```

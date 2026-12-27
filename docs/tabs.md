@@ -2,7 +2,7 @@
 
 The `uds-tabs` component is used for switching between related views, sections, panels, or browser-like pages without leaving the current context.
 
-It supports multiple hierarchy levels, selected value, hug or fill layouts, optional delimiters, left icons, top icons, right icons, counters, tab action buttons, and disabled state.
+It supports multiple hierarchy levels, selected value, hug or stretch layouts, a sliding indicator, optional delimiters, left icons, top icons, right icons, counters, tab action buttons, and disabled state.
 
 ## Import
 
@@ -63,7 +63,7 @@ Use `level="browser"` for top-level tabs. Browser-level tabs can include a close
     <uds-tab value="overview">
         <i slot="icon" data-lucide="star"></i>
         Overview
-        <uds-button slot="button" type="secondary" variant="ghost" size="small">
+        <uds-button slot="button" type="secondary" variant="text" size="small">
             <i slot="icon" data-lucide="x"></i>
         </uds-button>
     </uds-tab>
@@ -71,7 +71,7 @@ Use `level="browser"` for top-level tabs. Browser-level tabs can include a close
     <uds-tab value="details">
         <i slot="icon" data-lucide="star"></i>
         Details
-        <uds-button slot="button" type="secondary" variant="ghost" size="small">
+        <uds-button slot="button" type="secondary" variant="text" size="small">
             <i slot="icon" data-lucide="x"></i>
         </uds-button>
     </uds-tab>
@@ -132,12 +132,12 @@ Use the `delimiters` attribute to add visual separation between tabs.
 </uds-tabs>
 ```
 
-## Fill layout
+## Stretch layout
 
-Use the `fill` attribute when tabs should stretch to fill the available width.
+Use the `stretch` attribute when tabs should share the available width equally. Inside each tab the label is centered and stretches, icons stay at the left and right edges. Use `width` to set the width of the tab bar, otherwise it takes 100%.
 
 ```html
-<uds-tabs level="section" value="overview" fill>
+<uds-tabs level="section" value="overview" stretch>
     <uds-tab value="overview">Overview</uds-tab>
     <uds-tab value="details">Details</uds-tab>
     <uds-tab value="settings">Settings</uds-tab>
@@ -146,7 +146,7 @@ Use the `fill` attribute when tabs should stretch to fill the available width.
 
 ## Hug layout
 
-Omit the `fill` attribute when tabs should keep their natural content width.
+Omit the `stretch` attribute when tabs should keep their natural content width.
 
 ```html
 <uds-tabs level="section" value="overview">
@@ -230,7 +230,7 @@ Use the `button` slot to add a small action button inside a tab.
 <uds-tabs level="browser" value="overview">
     <uds-tab value="overview">
         Overview
-        <uds-button slot="button" type="secondary" variant="ghost" size="small">
+        <uds-button slot="button" type="secondary" variant="text" size="small">
             <i slot="icon" data-lucide="x"></i>
         </uds-button>
     </uds-tab>
@@ -251,27 +251,40 @@ A tabs group can contain two or more tabs. Keep labels short and avoid overcrowd
 </uds-tabs>
 ```
 
-## Disabled state
+## Sliding indicator
 
-Use the `disabled` attribute when the tabs control is unavailable.
+On the `body` level, the `sliding` attribute animates the highlight from the previous tab to the new one. Other levels ignore it.
 
 ```html
-<uds-tabs level="section" value="overview" disabled>
+<uds-tabs level="body" value="overview" sliding>
     <uds-tab value="overview">Overview</uds-tab>
     <uds-tab value="details">Details</uds-tab>
     <uds-tab value="settings">Settings</uds-tab>
 </uds-tabs>
 ```
 
+## Disabled tab
+
+Use the `disabled` attribute on a `uds-tab` that is unavailable.
+
+```html
+<uds-tabs level="section" value="overview">
+    <uds-tab value="overview">Overview</uds-tab>
+    <uds-tab value="details" disabled>Details</uds-tab>
+    <uds-tab value="settings">Settings</uds-tab>
+</uds-tabs>
+```
+
 ## Tabs attributes
 
-| Attribute | Values | Description |
-|---|---|---|
-| `level` | `browser`, `body`, `section`, `panel` | Interface hierarchy level |
-| `value` | string | Currently selected tab value |
-| `delimiters` | boolean | Adds visual separators between tabs |
-| `fill` | boolean | Makes tabs fill the available width |
-| `disabled` | boolean | Disables the tabs control |
+| Attribute | Values | Default | Description |
+|---|---|---|---|
+| `level` | `browser`, `body`, `section`, `panel` | `body` | Interface hierarchy level |
+| `value` | string | — | Currently selected tab value |
+| `delimiters` | boolean | `false` | Adds visual separators between tabs |
+| `stretch` | boolean | `false` | Tabs share the available width |
+| `width` | CSS length | — | Width of the tab bar, for example `600px` |
+| `sliding` | boolean | `false` | Animated highlight, `body` level only |
 
 ## Tab attributes
 
@@ -279,6 +292,8 @@ Use the `disabled` attribute when the tabs control is unavailable.
 |---|---|---|
 | `value` | string | Tab value used for selection |
 | `counter` | number/string | Optional counter badge |
+| `disabled` | boolean | Disables the tab |
+| `active` | boolean | Selected state; set by `uds-tabs` from its `value` |
 
 ## Tab slots
 
@@ -288,7 +303,13 @@ Use the `disabled` attribute when the tabs control is unavailable.
 | `icon` | Left icon |
 | `icon-top` | Top icon |
 | `icon-right` | Right icon |
-| `button` | Small tab-level action button |
+| `button` | Small tab-level action button, such as a close button |
+
+## Events
+
+| Event | Detail | Description |
+|---|---|---|
+| `uds-change` | `{ value, originalEvent }` | Fired by `uds-tabs` when the user selects another tab |
 
 ## Recommended usage
 
@@ -302,7 +323,7 @@ Use `section` tabs for related subsections.
 
 Use `panel` tabs for compact contexts such as cards, drawers, side panels, and inspectors.
 
-Use `fill` when the tab group should occupy a full available row. Use the default hug layout when tab labels should keep their natural width.
+Use `stretch` when the tab group should occupy a full available row. Use the default hug layout when tab labels should keep their natural width.
 
 Use `delimiters` when tabs need stronger separation, especially in dense interfaces.
 
@@ -352,7 +373,7 @@ Avoid too many tabs. If the number grows too large, consider a menu, segmented c
     <uds-tab value="overview">
         <i slot="icon" data-lucide="star"></i>
         Overview
-        <uds-button slot="button" type="secondary" variant="ghost" size="small">
+        <uds-button slot="button" type="secondary" variant="text" size="small">
             <i slot="icon" data-lucide="x"></i>
         </uds-button>
     </uds-tab>
@@ -360,17 +381,17 @@ Avoid too many tabs. If the number grows too large, consider a menu, segmented c
     <uds-tab value="details">
         <i slot="icon" data-lucide="star"></i>
         Details
-        <uds-button slot="button" type="secondary" variant="ghost" size="small">
+        <uds-button slot="button" type="secondary" variant="text" size="small">
             <i slot="icon" data-lucide="x"></i>
         </uds-button>
     </uds-tab>
 </uds-tabs>
 ```
 
-### Fill tabs with delimiters
+### Stretch tabs with delimiters
 
 ```html
-<uds-tabs level="section" value="overview" fill delimiters>
+<uds-tabs level="section" value="overview" stretch delimiters>
     <uds-tab value="overview">Overview</uds-tab>
     <uds-tab value="details">Details</uds-tab>
     <uds-tab value="settings">Settings</uds-tab>

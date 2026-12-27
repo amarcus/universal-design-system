@@ -2,13 +2,15 @@
 
 The `uds-form` component is used for building structured forms, settings panels, dialogs, property editors, and configuration windows.
 
-It supports form groups, field labels, field descriptions, label icons, input fields, checkbox groups, radio groups, segmented controls, toggles, dropdown lists, color picker controls, tabs, and action buttons.
+It supports form groups, field labels, field descriptions, label icons, input fields, checkbox groups, radio groups, segmented controls, toggles, dropdown lists, combo boxes, tabs, and action buttons.
 
 ## Import
 
 ```html
 <script type="module" src="dist/components/form/uds-form.js"></script>
 ```
+
+This one file defines `uds-form`, `uds-form-group` and `uds-field`.
 
 For a complete form demo, you may also need the components used inside the form:
 
@@ -70,8 +72,24 @@ Use `uds-field` to wrap a label, optional label icon, optional description, and 
 <uds-field>
     <label slot="label">Input field</label>
     <i slot="label-icon" data-lucide="info"></i>
+    <span slot="description">Shown under the control</span>
     <uds-input placeholder="Placeholder"></uds-input>
 </uds-field>
+```
+
+## Disabled form
+
+`disabled` on `uds-form` disables the whole form; on `uds-field` it disables one field.
+
+```html
+<uds-form disabled>
+    <uds-form-group>
+        <uds-field>
+            <label slot="label">Name</label>
+            <uds-input placeholder="Placeholder"></uds-input>
+        </uds-field>
+    </uds-form-group>
+</uds-form>
 ```
 
 ## Input field
@@ -129,11 +147,11 @@ Use `uds-toggle-button` with a slotted `uds-list` to create a dropdown field.
     <label slot="label">Dropdown list</label>
     <i slot="label-icon" data-lucide="info"></i>
 
-    <uds-toggle-button type="secondary" size="medium" variant="filled">
+    <uds-toggle-button type="secondary" size="medium" variant="fill">
         Not selected
         <i slot="icon-right" data-lucide="chevrons-up-down"></i>
 
-        <uds-list slot="dropdown" variant="filled" value="1">
+        <uds-list slot="dropdown" variant="fill" value="1">
             <uds-list-section>
                 <uds-list-item value="1" selected>Option 1</uds-list-item>
                 <uds-list-item value="2">Option 2</uds-list-item>
@@ -153,7 +171,7 @@ Use `uds-segment` when users need to choose one option from a compact group.
     <label slot="label">Segmented button</label>
     <i slot="label-icon" data-lucide="info"></i>
 
-    <uds-segment type="secondary" size="medium" variant="filled" value="day">
+    <uds-segment type="secondary" size="medium" variant="fill" value="day">
         <uds-button value="day">Day</uds-button>
         <uds-button value="week">Week</uds-button>
         <uds-button value="month">Month</uds-button>
@@ -170,26 +188,6 @@ Use `uds-toggle` for persistent on/off settings.
     <label slot="label">Toggle</label>
     <i slot="label-icon" data-lucide="info"></i>
     <uds-toggle></uds-toggle>
-</uds-field>
-```
-
-## Color picker field
-
-A color picker can be built from a `uds-toggle-button` and a hidden color input.
-
-```html
-<uds-field>
-    <label slot="label">Color select</label>
-    <i slot="label-icon" data-lucide="info"></i>
-
-    <div class="color-select">
-        <uds-toggle-button type="secondary" size="medium" variant="filled" id="color-select-button">
-            Action
-            <i slot="icon-right" data-lucide="chevron-down"></i>
-        </uds-toggle-button>
-
-        <input id="color-select-input" class="color-select-input" data-coloris value="#4f46e5">
-    </div>
 </uds-field>
 ```
 
@@ -217,48 +215,15 @@ Use tabs above the form when the same dialog or panel contains multiple related 
 </uds-form>
 ```
 
-## Form inside a dialog window
-
-A form can be placed inside a dialog-like window with a header and footer actions.
-
-```html
-<div class="window">
-    <div class="window-header">
-        <h1>Window title</h1>
-        <uds-button class="window-close" type="secondary" size="small">
-            <i slot="icon" data-lucide="x"></i>
-        </uds-button>
-    </div>
-
-    <div class="window-body">
-        <uds-form>
-            <uds-form-group>
-                <h2 slot="title">Group title</h2>
-                <p slot="description">Group description</p>
-
-                <uds-field>
-                    <label slot="label">Input field</label>
-                    <uds-input placeholder="Placeholder"></uds-input>
-                </uds-field>
-            </uds-form-group>
-        </uds-form>
-    </div>
-
-    <div class="window-bottom">
-        <uds-button type="secondary">Cancel</uds-button>
-        <uds-button>Save</uds-button>
-    </div>
-</div>
-```
-
 ## Form components
 
 | Component | Description |
 |---|---|
 | `uds-form` | Main form container |
-| `uds-form-group` | Group of related fields |
+| `uds-form-group` | Group of related fields with a title and description |
 | `uds-field` | Field wrapper for label, icon, description, and control |
 | `uds-input` | Text input |
+| `uds-combo-box` | Input with a dropdown list of values |
 | `uds-checkbox-group` | Multiple-choice checkbox group |
 | `uds-radio-group` | Single-choice radio group |
 | `uds-segment` | Compact single-choice segmented control |
@@ -267,10 +232,18 @@ A form can be placed inside a dialog-like window with a header and footer action
 | `uds-list` | Dropdown list content |
 | `uds-tabs` | Optional form section switcher |
 
+## Attributes
+
+| Element | Attribute | Values | Description |
+|---|---|---|---|
+| `uds-form` | `disabled` | boolean | Disables the whole form |
+| `uds-field` | `disabled` | boolean | Disables one field |
+
 ## Form group slots
 
 | Slot | Description |
 |---|---|
+| default | Fields |
 | `title` | Group title |
 | `description` | Group description |
 
@@ -278,9 +251,10 @@ A form can be placed inside a dialog-like window with a header and footer action
 
 | Slot | Description |
 |---|---|
+| default | Form control |
 | `label` | Field label |
 | `label-icon` | Optional icon near the label |
-| default | Field control |
+| `description` | Optional text under the control |
 
 ## Recommended usage
 
@@ -303,77 +277,64 @@ Use primary and secondary footer actions consistently. Usually, the primary acti
 ## Complete example
 
 ```html
-<div class="window">
-    <div class="window-header">
-        <h1>Window title</h1>
-        <uds-button class="window-close" type="secondary" size="small">
-            <i slot="icon" data-lucide="x"></i>
-        </uds-button>
-    </div>
+<uds-tabs level="section" value="tab1">
+    <uds-tab value="tab1">First tab</uds-tab>
+    <uds-tab value="tab2">Second tab</uds-tab>
+    <uds-tab value="tab3">Third tab</uds-tab>
+</uds-tabs>
 
-    <div class="window-body">
-        <uds-tabs level="section" value="tab1">
-            <uds-tab value="tab1">First tab</uds-tab>
-            <uds-tab value="tab2">Second tab</uds-tab>
-            <uds-tab value="tab3">Third tab</uds-tab>
-        </uds-tabs>
+<uds-form>
+    <uds-form-group>
+        <h2 slot="title">Group title</h2>
+        <p slot="description">Group description</p>
 
-        <uds-form>
-            <uds-form-group>
-                <h2 slot="title">Group title</h2>
-                <p slot="description">Group description</p>
+        <uds-field>
+            <label slot="label">Input field</label>
+            <i slot="label-icon" data-lucide="info"></i>
+            <uds-input placeholder="Placeholder"></uds-input>
+        </uds-field>
 
-                <uds-field>
-                    <label slot="label">Input field</label>
-                    <i slot="label-icon" data-lucide="info"></i>
-                    <uds-input placeholder="Placeholder"></uds-input>
-                </uds-field>
+        <uds-field>
+            <label slot="label">Checkbox group</label>
+            <i slot="label-icon" data-lucide="info"></i>
 
-                <uds-field>
-                    <label slot="label">Checkbox group</label>
-                    <i slot="label-icon" data-lucide="info"></i>
+            <uds-checkbox-group>
+                <uds-checkbox type="secondary" variant="text">Checkbox</uds-checkbox>
+                <uds-checkbox type="secondary" variant="text">Checkbox</uds-checkbox>
+                <uds-checkbox type="secondary" variant="text">Checkbox</uds-checkbox>
+            </uds-checkbox-group>
+        </uds-field>
 
-                    <uds-checkbox-group>
-                        <uds-checkbox type="secondary" variant="text">Checkbox</uds-checkbox>
-                        <uds-checkbox type="secondary" variant="text">Checkbox</uds-checkbox>
-                        <uds-checkbox type="secondary" variant="text">Checkbox</uds-checkbox>
-                    </uds-checkbox-group>
-                </uds-field>
+        <uds-field>
+            <label slot="label">Radio group</label>
+            <i slot="label-icon" data-lucide="info"></i>
 
-                <uds-field>
-                    <label slot="label">Radio group</label>
-                    <i slot="label-icon" data-lucide="info"></i>
+            <uds-radio-group>
+                <uds-radio type="secondary" variant="text" checked>Option</uds-radio>
+                <uds-radio type="secondary" variant="text">Option</uds-radio>
+                <uds-radio type="secondary" variant="text">Option</uds-radio>
+            </uds-radio-group>
+        </uds-field>
 
-                    <uds-radio-group>
-                        <uds-radio type="secondary" variant="text" checked>Option</uds-radio>
-                        <uds-radio type="secondary" variant="text">Option</uds-radio>
-                        <uds-radio type="secondary" variant="text">Option</uds-radio>
-                    </uds-radio-group>
-                </uds-field>
+        <uds-field>
+            <label slot="label">Segmented button</label>
+            <i slot="label-icon" data-lucide="info"></i>
 
-                <uds-field>
-                    <label slot="label">Segmented button</label>
-                    <i slot="label-icon" data-lucide="info"></i>
+            <uds-segment type="secondary" size="medium" variant="fill" value="day">
+                <uds-button value="day">Day</uds-button>
+                <uds-button value="week">Week</uds-button>
+                <uds-button value="month">Month</uds-button>
+            </uds-segment>
+        </uds-field>
 
-                    <uds-segment type="secondary" size="medium" variant="filled" value="day">
-                        <uds-button value="day">Day</uds-button>
-                        <uds-button value="week">Week</uds-button>
-                        <uds-button value="month">Month</uds-button>
-                    </uds-segment>
-                </uds-field>
+        <uds-field>
+            <label slot="label">Toggle</label>
+            <i slot="label-icon" data-lucide="info"></i>
+            <uds-toggle></uds-toggle>
+        </uds-field>
+    </uds-form-group>
+</uds-form>
 
-                <uds-field>
-                    <label slot="label">Toggle</label>
-                    <i slot="label-icon" data-lucide="info"></i>
-                    <uds-toggle></uds-toggle>
-                </uds-field>
-            </uds-form-group>
-        </uds-form>
-    </div>
-
-    <div class="window-bottom">
-        <uds-button type="secondary">Cancel</uds-button>
-        <uds-button>Save</uds-button>
-    </div>
-</div>
+<uds-button type="secondary">Cancel</uds-button>
+<uds-button>Save</uds-button>
 ```

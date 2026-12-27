@@ -2,7 +2,7 @@
 
 The `uds-segment` component is used for selecting one option from a compact group of related actions or views.
 
-It supports multiple visual variants, semantic types, sizes, two or more buttons, selected value, optional icons, counters, disabled state, rounded shape, and configurable width.
+It supports multiple visual variants, semantic types, sizes, two or more buttons, selected value, optional icons, counters, rounded shape, and configurable width.
 
 ## Import
 
@@ -14,7 +14,7 @@ It supports multiple visual variants, semantic types, sizes, two or more buttons
 ## Basic usage
 
 ```html
-<uds-segment type="primary" size="medium" variant="filled" value="day">
+<uds-segment type="primary" size="medium" variant="fill" value="day">
     <uds-button value="day">Day</uds-button>
     <uds-button value="week">Week</uds-button>
     <uds-button value="month">Month</uds-button>
@@ -26,7 +26,7 @@ It supports multiple visual variants, semantic types, sizes, two or more buttons
 Use the `value` attribute on `uds-segment` to define the selected button. Each child `uds-button` should have a matching `value` attribute.
 
 ```html
-<uds-segment type="primary" size="medium" variant="filled" value="week">
+<uds-segment type="primary" size="medium" variant="fill" value="week">
     <uds-button value="day">Day</uds-button>
     <uds-button value="week">Week</uds-button>
     <uds-button value="month">Month</uds-button>
@@ -38,7 +38,7 @@ Use the `value` attribute on `uds-segment` to define the selected button. Each c
 Use the `icon` and `icon-right` slots inside child buttons to add icons to each segment item.
 
 ```html
-<uds-segment type="primary" size="medium" variant="filled" value="day">
+<uds-segment type="primary" size="medium" variant="fill" value="day">
     <uds-button value="day">
         <i slot="icon" data-lucide="calendar-days"></i>
         Day
@@ -61,7 +61,7 @@ Use the `icon` and `icon-right` slots inside child buttons to add icons to each 
 Use the `counter` attribute on child buttons to display small numeric badges.
 
 ```html
-<uds-segment type="primary" size="medium" variant="filled" value="day">
+<uds-segment type="primary" size="medium" variant="fill" value="day">
     <uds-button value="day" counter="3">Day</uds-button>
     <uds-button value="week" counter="7">Week</uds-button>
     <uds-button value="month" counter="12">Month</uds-button>
@@ -73,7 +73,7 @@ Use the `counter` attribute on child buttons to display small numeric badges.
 A segmented button can contain two or more child buttons. Keep the labels short, especially when the component is used in a narrow layout.
 
 ```html
-<uds-segment type="primary" size="medium" variant="filled" value="week">
+<uds-segment type="primary" size="medium" variant="fill" value="week">
     <uds-button value="day">Day</uds-button>
     <uds-button value="week">Week</uds-button>
     <uds-button value="month">Month</uds-button>
@@ -97,7 +97,7 @@ The `variant` attribute defines the visual style of the segmented button.
 
 | Variant | Description |
 |---|---|
-| `filled` | High-emphasis segmented control with solid visual treatment |
+| `fill` | High-emphasis segmented control with solid visual treatment |
 | `outline` | Medium-emphasis segmented control with border treatment |
 | `ghost` | Low-emphasis segmented control with transparent background |
 | `text` | Minimal text-style segmented control |
@@ -114,24 +114,12 @@ The `size` attribute controls the height, padding, icon size, and typography of 
 
 ## States and options
 
-### Disabled
-
-Use the `disabled` attribute when the entire segmented button is unavailable.
-
-```html
-<uds-segment type="primary" size="medium" variant="filled" value="day" disabled>
-    <uds-button value="day">Day</uds-button>
-    <uds-button value="week">Week</uds-button>
-    <uds-button value="month">Month</uds-button>
-</uds-segment>
-```
-
 ### Round
 
 Use the `round` attribute for a more rounded visual treatment.
 
 ```html
-<uds-segment type="primary" size="medium" variant="filled" value="day" round>
+<uds-segment type="primary" size="medium" variant="fill" value="day" round>
     <uds-button value="day">Day</uds-button>
     <uds-button value="week">Week</uds-button>
     <uds-button value="month">Month</uds-button>
@@ -143,7 +131,7 @@ Use the `round` attribute for a more rounded visual treatment.
 Use inline width or an external CSS class when the segmented button should occupy a fixed width.
 
 ```html
-<uds-segment type="primary" size="medium" variant="filled" value="day" style="width: 300px;">
+<uds-segment type="primary" size="medium" variant="fill" value="day" style="width: 300px;">
     <uds-button value="day">Day</uds-button>
     <uds-button value="week">Week</uds-button>
     <uds-button value="month">Month</uds-button>
@@ -152,14 +140,13 @@ Use inline width or an external CSS class when the segmented button should occup
 
 ## Segment attributes
 
-| Attribute | Values | Description |
-|---|---|---|
-| `type` | `primary`, `secondary`, `danger` | Semantic type and color treatment |
-| `variant` | `filled`, `outline`, `ghost`, `text` | Visual style |
-| `size` | `small`, `medium`, `large` | Segmented button size |
-| `value` | string | Currently selected child button value |
-| `disabled` | boolean | Disables the segmented button |
-| `round` | boolean | Makes the component more rounded |
+| Attribute | Values | Default | Description |
+|---|---|---|---|
+| `type` | `primary`, `secondary`, `danger` | `secondary` | Semantic type and color treatment |
+| `variant` | `fill`, `outline`, `ghost`, `text` | `fill` | Visual style |
+| `size` | `small`, `medium`, `large` | `medium` | Segmented button size |
+| `value` | string | — | Currently selected child button value |
+| `round` | boolean | `false` | Makes the component more rounded |
 
 ## Child button attributes
 
@@ -175,6 +162,12 @@ Use inline width or an external CSS class when the segmented button should occup
 | default | Button label |
 | `icon` | Left icon |
 | `icon-right` | Right icon |
+
+## Events
+
+| Event | Detail | Description |
+|---|---|---|
+| `uds-change` | `{ value, originalEvent }` | Fired when the user selects another button |
 
 ## Recommended usage
 
@@ -194,10 +187,10 @@ Use `danger` only for risky mode choices, not for ordinary destructive actions. 
 
 ## Examples
 
-### Primary filled segmented button
+### Primary fill segmented button
 
 ```html
-<uds-segment type="primary" size="medium" variant="filled" value="day">
+<uds-segment type="primary" size="medium" variant="fill" value="day">
     <uds-button value="day">Day</uds-button>
     <uds-button value="week">Week</uds-button>
     <uds-button value="month">Month</uds-button>
@@ -217,7 +210,7 @@ Use `danger` only for risky mode choices, not for ordinary destructive actions. 
 ### Large segmented button
 
 ```html
-<uds-segment type="primary" size="large" variant="filled" value="month">
+<uds-segment type="primary" size="large" variant="fill" value="month">
     <uds-button value="day">Day</uds-button>
     <uds-button value="week">Week</uds-button>
     <uds-button value="month">Month</uds-button>
@@ -227,7 +220,7 @@ Use `danger` only for risky mode choices, not for ordinary destructive actions. 
 ### Segmented button with icons and counters
 
 ```html
-<uds-segment type="primary" size="medium" variant="filled" value="day">
+<uds-segment type="primary" size="medium" variant="fill" value="day">
     <uds-button value="day" counter="3">
         <i slot="icon" data-lucide="calendar-days"></i>
         Day

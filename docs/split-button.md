@@ -2,7 +2,7 @@
 
 The `uds-split-button` component combines a primary action with a secondary toggle action, usually for opening a menu with additional choices.
 
-It supports multiple visual variants, semantic types, sizes, labels, left icons, right icons, counters, loading state, disabled state for each side, rounded shape, and optional scale-on-click behavior.
+It supports multiple visual variants, semantic types, sizes, labels, left icons, right icons, counters, loading and disabled state for each side, a dropdown menu and rounded shape.
 
 ## Import
 
@@ -15,7 +15,7 @@ It supports multiple visual variants, semantic types, sizes, labels, left icons,
 ## Basic usage
 
 ```html
-<uds-split-button type="primary" size="medium" variant="filled">
+<uds-split-button type="primary" size="medium" variant="fill">
     <uds-button>Action</uds-button>
     <uds-toggle-button>
         <i slot="icon-right" data-lucide="chevron-down"></i>
@@ -28,7 +28,7 @@ It supports multiple visual variants, semantic types, sizes, labels, left icons,
 Use the `icon` slot inside the left `uds-button` to add an icon before the main action label.
 
 ```html
-<uds-split-button type="primary" size="medium" variant="filled">
+<uds-split-button type="primary" size="medium" variant="fill">
     <uds-button>
         <i slot="icon" data-lucide="copy"></i>
         Action
@@ -42,11 +42,11 @@ Use the `icon` slot inside the left `uds-button` to add an icon before the main 
 
 ## With counter
 
-Use the `counter` attribute on `uds-split-button` to display a small numeric badge.
+Use the `counter` attribute on the left `uds-button` to display a small numeric badge.
 
 ```html
-<uds-split-button type="primary" size="medium" variant="filled" counter="3">
-    <uds-button>Action</uds-button>
+<uds-split-button type="primary" size="medium" variant="fill">
+    <uds-button counter="3">Action</uds-button>
     <uds-toggle-button>
         <i slot="icon-right" data-lucide="chevron-down"></i>
     </uds-toggle-button>
@@ -69,7 +69,7 @@ The `variant` attribute defines the visual style of the split button.
 
 | Variant | Description |
 |---|---|
-| `filled` | High-emphasis split button with solid visual treatment |
+| `fill` | High-emphasis split button with solid visual treatment |
 | `outline` | Medium-emphasis split button with border treatment |
 | `ghost` | Low-emphasis split button with transparent background |
 | `text` | Minimal text-style split button |
@@ -84,28 +84,36 @@ The `size` attribute controls the height, padding, icon size, and typography of 
 | `medium` | Default split button size |
 | `large` | Larger split button for high-visibility actions or touch-friendly layouts |
 
-## States and options
+## With dropdown menu
 
-### Disabled left side
-
-Use the `disabled-left` attribute when the primary action is unavailable but the secondary action should remain available.
+Put a `uds-menu` into the `dropdown` slot of the right `uds-toggle-button`. The toggle opens the menu and fires `uds-action` when an item is clicked (see Toggle button).
 
 ```html
-<uds-split-button type="primary" size="medium" variant="filled" disabled-left>
-    <uds-button>Action</uds-button>
+<uds-split-button type="primary" size="medium" variant="fill">
+    <uds-button>Save</uds-button>
     <uds-toggle-button>
         <i slot="icon-right" data-lucide="chevron-down"></i>
+        <uds-menu slot="dropdown">
+            <uds-menu-section section-type="actions">
+                <uds-menu-item value="save-as" type="secondary">Save as…</uds-menu-item>
+                <uds-menu-item value="duplicate" type="secondary">Duplicate</uds-menu-item>
+            </uds-menu-section>
+        </uds-menu>
     </uds-toggle-button>
 </uds-split-button>
 ```
 
-### Disabled right side
+## States and options
 
-Use the `disabled-right` attribute when the secondary toggle action is unavailable but the primary action should remain available.
+`type`, `variant` and `size` are set on `uds-split-button` and passed to both sides. States are set on each side separately.
+
+### Disabled side
+
+Use `disabled` on the side that is unavailable.
 
 ```html
-<uds-split-button type="primary" size="medium" variant="filled" disabled-right>
-    <uds-button>Action</uds-button>
+<uds-split-button type="primary" size="medium" variant="fill">
+    <uds-button disabled>Action</uds-button>
     <uds-toggle-button>
         <i slot="icon-right" data-lucide="chevron-down"></i>
     </uds-toggle-button>
@@ -114,11 +122,11 @@ Use the `disabled-right` attribute when the secondary toggle action is unavailab
 
 ### Loading
 
-Use the `loading` attribute when the primary action is being processed.
+Use `loading` on the left `uds-button` when the primary action is being processed.
 
 ```html
-<uds-split-button type="primary" size="medium" variant="filled" loading>
-    <uds-button>Saving</uds-button>
+<uds-split-button type="primary" size="medium" variant="fill">
+    <uds-button loading>Saving</uds-button>
     <uds-toggle-button>
         <i slot="icon-right" data-lucide="chevron-down"></i>
     </uds-toggle-button>
@@ -127,23 +135,10 @@ Use the `loading` attribute when the primary action is being processed.
 
 ### Round
 
-Use the `round` attribute for a more rounded visual treatment.
+Use the `round` attribute for rounded outer corners.
 
 ```html
-<uds-split-button type="primary" size="medium" variant="filled" round>
-    <uds-button>Action</uds-button>
-    <uds-toggle-button>
-        <i slot="icon-right" data-lucide="chevron-down"></i>
-    </uds-toggle-button>
-</uds-split-button>
-```
-
-### Scale on click
-
-Use the `scale` attribute to add a subtle pressed animation.
-
-```html
-<uds-split-button type="primary" size="medium" variant="filled" scale>
+<uds-split-button type="primary" size="medium" variant="fill" round>
     <uds-button>Action</uds-button>
     <uds-toggle-button>
         <i slot="icon-right" data-lucide="chevron-down"></i>
@@ -153,24 +148,19 @@ Use the `scale` attribute to add a subtle pressed animation.
 
 ## Split button attributes
 
-| Attribute | Values | Description |
-|---|---|---|
-| `type` | `primary`, `secondary`, `danger` | Semantic type and color treatment |
-| `variant` | `filled`, `outline`, `ghost`, `text` | Visual style |
-| `size` | `small`, `medium`, `large` | Split button size |
-| `counter` | number/string | Optional counter badge |
-| `disabled-left` | boolean | Disables the primary left action |
-| `disabled-right` | boolean | Disables the secondary right action |
-| `loading` | boolean | Shows loading state |
-| `round` | boolean | Makes the component more rounded |
-| `scale` | boolean | Adds scale-on-click interaction |
+| Attribute | Values | Default | Description |
+|---|---|---|---|
+| `type` | `primary`, `secondary`, `danger` | `primary` | Semantic type, passed to both sides |
+| `variant` | `fill`, `outline`, `ghost`, `text` | `fill` | Visual style, passed to both sides |
+| `size` | `small`, `medium`, `large` | `medium` | Size, passed to both sides |
+| `round` | boolean | `false` | Rounds the outer corners |
 
 ## Child components
 
 | Component | Description |
 |---|---|
-| `uds-button` | Primary left-side action |
-| `uds-toggle-button` | Secondary right-side toggle action |
+| `uds-button` | Primary left-side action (`disabled`, `loading`, `counter`, `icon` slot) |
+| `uds-toggle-button` | Right-side toggle (`disabled`, `icon-right` slot, `dropdown` slot) |
 
 ## Child button slots
 
@@ -179,6 +169,13 @@ Use the `scale` attribute to add a subtle pressed animation.
 | default | Button label |
 | `icon` | Left icon |
 | `icon-right` | Right icon |
+
+## Events
+
+| Event | Detail | Description |
+|---|---|---|
+| `uds-click` | `{ originalEvent }` | The left button was clicked |
+| `uds-toggle-click` | `{ originalEvent }` | The right toggle was clicked |
 
 ## Recommended usage
 
@@ -190,7 +187,7 @@ Use the right side for opening a menu, dropdown, or alternative action list.
 
 Use `danger` only when the primary action is destructive or risky.
 
-Use `disabled-left` or `disabled-right` when only one part of the split button should be unavailable. If the entire control is unavailable, disable both sides.
+Use `disabled` on one side when only that part of the split button should be unavailable. If the entire control is unavailable, disable both sides.
 
 Avoid using split buttons when the secondary action is unrelated to the main action. In that case, use two separate buttons or a menu.
 
@@ -198,10 +195,10 @@ Avoid overusing split buttons in simple interfaces. They are useful for power-us
 
 ## Examples
 
-### Primary filled split button
+### Primary fill split button
 
 ```html
-<uds-split-button type="primary" size="medium" variant="filled">
+<uds-split-button type="primary" size="medium" variant="fill">
     <uds-button>Action</uds-button>
     <uds-toggle-button>
         <i slot="icon-right" data-lucide="chevron-down"></i>
@@ -223,7 +220,7 @@ Avoid overusing split buttons in simple interfaces. They are useful for power-us
 ### Danger split button
 
 ```html
-<uds-split-button type="danger" size="medium" variant="filled">
+<uds-split-button type="danger" size="medium" variant="fill">
     <uds-button>Delete</uds-button>
     <uds-toggle-button>
         <i slot="icon-right" data-lucide="chevron-down"></i>
@@ -234,8 +231,8 @@ Avoid overusing split buttons in simple interfaces. They are useful for power-us
 ### Split button with icon and counter
 
 ```html
-<uds-split-button type="primary" size="medium" variant="filled" counter="3">
-    <uds-button>
+<uds-split-button type="primary" size="medium" variant="fill">
+    <uds-button counter="3">
         <i slot="icon" data-lucide="copy"></i>
         Copy
     </uds-button>
@@ -248,9 +245,9 @@ Avoid overusing split buttons in simple interfaces. They are useful for power-us
 ### Split button with disabled right side
 
 ```html
-<uds-split-button type="primary" size="medium" variant="filled" disabled-right>
+<uds-split-button type="primary" size="medium" variant="fill">
     <uds-button>Action</uds-button>
-    <uds-toggle-button>
+    <uds-toggle-button disabled>
         <i slot="icon-right" data-lucide="chevron-down"></i>
     </uds-toggle-button>
 </uds-split-button>

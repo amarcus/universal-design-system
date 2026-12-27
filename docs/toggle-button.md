@@ -13,7 +13,7 @@ It supports multiple visual variants, semantic types, sizes, labels, left icons,
 ## Basic usage
 
 ```html
-<uds-toggle-button type="primary" size="medium" variant="filled">
+<uds-toggle-button type="primary" size="medium" variant="fill">
     Action
 </uds-toggle-button>
 ```
@@ -23,7 +23,7 @@ It supports multiple visual variants, semantic types, sizes, labels, left icons,
 Use the `icon` and `icon-right` slots to add icons before and after the label.
 
 ```html
-<uds-toggle-button type="primary" size="medium" variant="filled">
+<uds-toggle-button type="primary" size="medium" variant="fill">
     <i slot="icon" data-lucide="copy"></i>
     Action
     <i slot="icon-right" data-lucide="chevron-down"></i>
@@ -35,7 +35,7 @@ Use the `icon` and `icon-right` slots to add icons before and after the label.
 Use the `counter` attribute to display a small numeric badge inside the toggle button.
 
 ```html
-<uds-toggle-button type="primary" size="medium" variant="filled" counter="3">
+<uds-toggle-button type="primary" size="medium" variant="fill" counter="3">
     Action
 </uds-toggle-button>
 ```
@@ -45,8 +45,27 @@ Use the `counter` attribute to display a small numeric badge inside the toggle b
 A toggle button can be used without a text label when the icon is clear and the surrounding context explains the action.
 
 ```html
-<uds-toggle-button type="primary" size="medium" variant="filled">
+<uds-toggle-button type="primary" size="medium" variant="fill">
     <i slot="icon" data-lucide="copy"></i>
+</uds-toggle-button>
+```
+
+## With dropdown
+
+Put a `uds-menu` or a `uds-list` into the `dropdown` slot. A click on the button opens the dropdown (the button becomes `active`), a click on an item closes it.
+
+- With a **menu** (actions) the button fires `uds-action`.
+- With a **list** (choosing a value) the button marks the item as selected, shows its label and fires `uds-select`.
+
+```html
+<uds-toggle-button type="secondary" variant="outline">
+    Actions
+    <uds-menu slot="dropdown">
+        <uds-menu-section>
+            <uds-menu-item value="duplicate">Duplicate</uds-menu-item>
+            <uds-menu-item value="export">Export</uds-menu-item>
+        </uds-menu-section>
+    </uds-menu>
 </uds-toggle-button>
 ```
 
@@ -63,7 +82,7 @@ The `type` attribute defines the semantic role and color treatment of the toggle
 Example:
 
 ```html
-<uds-toggle-button type="danger" size="medium" variant="filled">
+<uds-toggle-button type="danger" size="medium" variant="fill">
     Delete mode
 </uds-toggle-button>
 ```
@@ -74,7 +93,7 @@ The `variant` attribute defines the visual style of the toggle button.
 
 | Variant | Description |
 |---|---|
-| `filled` | High-emphasis toggle button with solid visual treatment |
+| `fill` | High-emphasis toggle button with solid visual treatment |
 | `outline` | Medium-emphasis toggle button with border treatment |
 | `ghost` | Low-emphasis toggle button with transparent background |
 | `text` | Minimal text-style toggle button |
@@ -100,19 +119,29 @@ The `size` attribute controls the height, padding, icon size, and typography of 
 Example:
 
 ```html
-<uds-toggle-button type="primary" size="large" variant="filled">
+<uds-toggle-button type="primary" size="large" variant="fill">
     Action
 </uds-toggle-button>
 ```
 
 ## States and options
 
+### Active
+
+The `active` attribute is the pressed (on) state. A click toggles it.
+
+```html
+<uds-toggle-button type="primary" size="medium" variant="fill" active>
+    Action
+</uds-toggle-button>
+```
+
 ### Disabled
 
 Use the `disabled` attribute when the toggle button is unavailable.
 
 ```html
-<uds-toggle-button type="primary" size="medium" variant="filled" disabled>
+<uds-toggle-button type="primary" size="medium" variant="fill" disabled>
     Action
 </uds-toggle-button>
 ```
@@ -122,7 +151,7 @@ Use the `disabled` attribute when the toggle button is unavailable.
 Use the `round` attribute for a more rounded visual treatment.
 
 ```html
-<uds-toggle-button type="primary" size="medium" variant="filled" round>
+<uds-toggle-button type="primary" size="medium" variant="fill" round>
     Action
 </uds-toggle-button>
 ```
@@ -132,22 +161,23 @@ Use the `round` attribute for a more rounded visual treatment.
 Use the `scale` attribute to add a subtle pressed animation.
 
 ```html
-<uds-toggle-button type="primary" size="medium" variant="filled" scale>
+<uds-toggle-button type="primary" size="medium" variant="fill" scale>
     Action
 </uds-toggle-button>
 ```
 
 ## Attributes
 
-| Attribute | Values | Description |
-|---|---|---|
-| `type` | `primary`, `secondary`, `danger` | Semantic type and color treatment |
-| `variant` | `filled`, `outline`, `ghost`, `text` | Visual style |
-| `size` | `small`, `medium`, `large` | Toggle button size |
-| `counter` | number/string | Optional counter badge |
-| `disabled` | boolean | Disables the toggle button |
-| `round` | boolean | Makes the component more rounded |
-| `scale` | boolean | Adds scale-on-click interaction |
+| Attribute | Values | Default | Description |
+|---|---|---|---|
+| `type` | `primary`, `secondary`, `danger` | `primary` | Semantic type and color treatment |
+| `variant` | `fill`, `outline`, `ghost`, `text` | `fill` | Visual style |
+| `size` | `small`, `medium`, `large` | `medium` | Toggle button size |
+| `active` | boolean | `false` | On state; with a dropdown, the dropdown is open |
+| `disabled` | boolean | `false` | Disables the toggle button |
+| `counter` | number/string | — | Optional counter badge |
+| `round` | boolean | `false` | Makes the component more rounded |
+| `scale` | boolean | `false` | Adds scale-on-click interaction |
 
 ## Slots
 
@@ -156,6 +186,15 @@ Use the `scale` attribute to add a subtle pressed animation.
 | default | Toggle button label |
 | `icon` | Left icon |
 | `icon-right` | Right icon |
+| `dropdown` | `uds-menu` or `uds-list` shown while the button is active |
+
+## Events
+
+| Event | Detail | Description |
+|---|---|---|
+| `uds-click` | `{ originalEvent }` | Fired when the button itself is clicked (after `active` is toggled) |
+| `uds-action` | `{ originalEvent, type: 'menu', menu, item, value }` | A menu item in the dropdown was clicked |
+| `uds-select` | `{ originalEvent, type: 'list', list, item, value, label }` | A list item in the dropdown was selected |
 
 ## Recommended usage
 
@@ -177,10 +216,10 @@ Avoid placing too many visually strong toggle buttons in the same area. If sever
 
 ## Examples
 
-### Primary filled toggle button
+### Primary fill toggle button
 
 ```html
-<uds-toggle-button type="primary" size="medium" variant="filled">
+<uds-toggle-button type="primary" size="medium" variant="fill">
     Action
 </uds-toggle-button>
 ```
@@ -196,7 +235,7 @@ Avoid placing too many visually strong toggle buttons in the same area. If sever
 ### Danger toggle button
 
 ```html
-<uds-toggle-button type="danger" size="medium" variant="filled">
+<uds-toggle-button type="danger" size="medium" variant="fill">
     Delete mode
 </uds-toggle-button>
 ```
@@ -204,7 +243,7 @@ Avoid placing too many visually strong toggle buttons in the same area. If sever
 ### Toggle button with icons and counter
 
 ```html
-<uds-toggle-button type="primary" size="medium" variant="filled" counter="3">
+<uds-toggle-button type="primary" size="medium" variant="fill" counter="3">
     <i slot="icon" data-lucide="copy"></i>
     Action
     <i slot="icon-right" data-lucide="chevron-down"></i>

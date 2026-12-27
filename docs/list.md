@@ -1,118 +1,112 @@
 # List
 
-The `uds-list` component is used for menus, dropdowns, listboxes, navigation lists, selectable option lists, and nested item structures.
+The `uds-list` component is used for choosing a value: dropdown option lists, listboxes, filters and nested choices. For a list of actions (commands), use `uds-menu` instead.
 
-It supports multiple visual variants, semantic types, sections, selected items, optional checkmarks, left icons, action buttons, notes, descriptions, nested sublists, listbox modes, rounded shape, and optional scale-on-click behavior.
+It supports multiple visual variants, two types, sections with labels and dividers, selected items, checkmarks, left icons, action buttons, notes, descriptions, nested sublists, single and multiple selection, listbox modes, drag handles and rounded shape.
 
 ## Import
 
 ```html
+<script type="module" src="dist/components/button/uds-button.js"></script>
 <script type="module" src="dist/components/list/uds-list-item.js"></script>
 <script type="module" src="dist/components/list/uds-list-section.js"></script>
 <script type="module" src="dist/components/list/uds-list.js"></script>
-<script type="module" src="dist/components/button/uds-button.js"></script>
 ```
 
 ## Basic usage
 
-```html
-<uds-list variant="filled" type="primary">
-    <uds-list-section label="Section">
-        <uds-list-item selected>
-            Label
-        </uds-list-item>
+Items always live inside a `uds-list-section`. Give every item a unique `value`.
 
-        <uds-list-item>
-            Label
-        </uds-list-item>
+```html
+<uds-list value="medium">
+    <uds-list-section>
+        <uds-list-item value="small">Small</uds-list-item>
+        <uds-list-item value="medium">Medium</uds-list-item>
+        <uds-list-item value="large">Large</uds-list-item>
     </uds-list-section>
 </uds-list>
 ```
 
+A click selects an item and updates the list `value`.
+
 ## With sections
 
-Use `uds-list-section` to group related list items. The `label` attribute defines the section title.
+Use several `uds-list-section` elements to group items. `label` adds a section title. Sections after the first one are separated by a divider; `no-divider` removes it.
 
 ```html
-<uds-list variant="filled" type="primary">
-    <uds-list-section label="Section">
-        <uds-list-item selected>Selected item</uds-list-item>
-        <uds-list-item>Item</uds-list-item>
-        <uds-list-item>Item</uds-list-item>
+<uds-list>
+    <uds-list-section label="Recent">
+        <uds-list-item value="report">Report.pdf</uds-list-item>
+    </uds-list-section>
+    <uds-list-section label="All files">
+        <uds-list-item value="notes">Notes.txt</uds-list-item>
+        <uds-list-item value="photo">Photo.jpg</uds-list-item>
     </uds-list-section>
 </uds-list>
 ```
 
 ## With left icons
 
-Use the `icon` slot to place an icon before the item label.
-
 ```html
-<uds-list variant="filled" type="primary">
-    <uds-list-section label="Section">
-        <uds-list-item selected>
-            <i slot="icon" data-lucide="copy"></i>
-            Label
-        </uds-list-item>
-    </uds-list-section>
-</uds-list>
+<uds-list-item value="copy">
+    <i slot="icon" data-lucide="copy"></i>
+    Copy
+</uds-list-item>
 ```
 
 ## With action buttons
 
-Use the `button-1` and `button-2` slots to add small action buttons to the right side of a list item.
+Use the `button-1` and `button-2` slots to add small buttons on the right side of an item.
 
 ```html
-<uds-list variant="filled" type="primary">
-    <uds-list-section label="Section">
-        <uds-list-item selected>
-            <i slot="icon" data-lucide="copy"></i>
-            Label
-
-            <uds-button slot="button-1" type="secondary" variant="text" size="small">
-                <i slot="icon" data-lucide="pencil"></i>
-            </uds-button>
-
-            <uds-button slot="button-2" type="secondary" variant="text" size="small">
-                <i slot="icon" data-lucide="trash-2"></i>
-            </uds-button>
-        </uds-list-item>
-    </uds-list-section>
-</uds-list>
+<uds-list-item value="draft">
+    Draft
+    <uds-button slot="button-1" type="secondary" variant="text" size="small">
+        <i slot="icon" data-lucide="pencil"></i>
+    </uds-button>
+    <uds-button slot="button-2" type="secondary" variant="text" size="small">
+        <i slot="icon" data-lucide="trash-2"></i>
+    </uds-button>
+</uds-list-item>
 ```
 
-## With note
+## With note and description
 
-Use the `note` attribute to display a short note, count, shortcut, or small secondary value.
+`note` shows a short value on the right (count, shortcut). `description` adds a second line under the label.
 
 ```html
-<uds-list variant="filled" type="primary">
-    <uds-list-section label="Section">
-        <uds-list-item note="1" selected>
-            Label
-        </uds-list-item>
-    </uds-list-section>
-</uds-list>
+<uds-list-item value="inbox" note="12" description="Unread messages">Inbox</uds-list-item>
 ```
 
 ## Nested list
 
-Use the `sublist` attribute to connect a parent list item to a nested `uds-list`.
+Set `sublist="name"` on an item and place a `uds-list sublist="name"` inside the root list. Hovering the item opens the nested list next to it.
 
 ```html
-<uds-list variant="filled" type="primary">
-    <uds-list-section label="Section">
-        <uds-list-item sublist="sublist1">
-            Parent item
-        </uds-list-item>
+<uds-list>
+    <uds-list-section>
+        <uds-list-item value="export" sublist="export-formats">Export as</uds-list-item>
     </uds-list-section>
-
-    <uds-list sublist="sublist1">
+    <uds-list sublist="export-formats">
         <uds-list-section>
-            <uds-list-item>Nested item</uds-list-item>
-            <uds-list-item>Nested item</uds-list-item>
+            <uds-list-item value="pdf">PDF</uds-list-item>
+            <uds-list-item value="png">PNG</uds-list-item>
         </uds-list-section>
     </uds-list>
+</uds-list>
+```
+
+## Multiple selection
+
+With `multiple`, a click toggles an item and the list `value` holds the selected values separated by commas.
+
+```html
+<uds-list multiple value="red,blue">
+    <uds-list-section>
+        <uds-list-item value="red">Red</uds-list-item>
+        <uds-list-item value="green">Green</uds-list-item>
+        <uds-list-item value="blue">Blue</uds-list-item>
+    </uds-list-section>
 </uds-list>
 ```
 
@@ -120,202 +114,122 @@ Use the `sublist` attribute to connect a parent list item to a nested `uds-list`
 
 | Type | Description |
 |---|---|
-| `primary` | Main or default list style |
-| `secondary` | Lower-emphasis list style |
+| `primary` | Accent color for the selected item |
+| `secondary` | Neutral color for the selected item |
 
 ## Variants
 
 | Variant | Description |
 |---|---|
-| `filled` | High-emphasis list with solid visual treatment |
-| `outline` | Medium-emphasis list with border treatment |
-| `ghost` | Low-emphasis list with transparent background |
-| `text` | Minimal text-style list |
+| `fill` | Selected and hovered items get a solid background |
+| `outline` | Items get a border |
+| `ghost` | Low-emphasis highlight |
+| `text` | Only the text color changes |
 
 ## Modes
 
 | Mode | Description |
 |---|---|
-| `dropdown` | Dropdown-style list, including optional nested lists |
-| `listbox` | Selectable listbox style |
+| (none) | Dropdown list, with optional nested lists |
+| `listbox` | Selectable listbox |
 | `listbox-classic` | Classic listbox style |
 
-Example:
-
-```html
-<uds-list variant="filled" type="primary" mode="listbox">
-    <uds-list-section label="Section">
-        <uds-list-item selected>Option A</uds-list-item>
-        <uds-list-item>Option B</uds-list-item>
-    </uds-list-section>
-</uds-list>
-```
-
-## States and options
-
-### Selected item
-
-Use the `selected` attribute on `uds-list-item` to show the current item.
-
-```html
-<uds-list variant="filled" type="primary">
-    <uds-list-section label="Section">
-        <uds-list-item selected>Selected item</uds-list-item>
-        <uds-list-item>Item</uds-list-item>
-    </uds-list-section>
-</uds-list>
-```
-
-### Mutually exclusive
-
-Use `exclusive` when only one item can be selected at a time.
-
-```html
-<uds-list variant="filled" type="primary" exclusive>
-    <uds-list-section label="Section">
-        <uds-list-item selected>Option A</uds-list-item>
-        <uds-list-item>Option B</uds-list-item>
-    </uds-list-section>
-</uds-list>
-```
-
-### Round
-
-Use the `round` attribute for a more rounded visual treatment.
-
-```html
-<uds-list variant="filled" type="primary" round>
-    <uds-list-section label="Section">
-        <uds-list-item selected>Label</uds-list-item>
-    </uds-list-section>
-</uds-list>
-```
-
-### Scale on click
-
-Use the `scale` attribute to add a subtle pressed animation.
-
-```html
-<uds-list variant="filled" type="primary" scale>
-    <uds-list-section label="Section">
-        <uds-list-item selected>Label</uds-list-item>
-    </uds-list-section>
-</uds-list>
-```
-
-## List attributes
+## Section options
 
 | Attribute | Values | Description |
 |---|---|---|
-| `type` | `primary`, `secondary` | Semantic type and color treatment |
-| `variant` | `filled`, `outline`, `ghost`, `text` | Visual style |
-| `mode` | `dropdown`, `listbox`, `listbox-classic` | List behavior and presentation mode |
-| `exclusive` | boolean | Makes selection mutually exclusive |
-| `sublist` | string | Identifies a nested list |
-| `round` | boolean | Makes the component more rounded |
-| `scale` | boolean | Adds scale-on-click interaction |
+| `label` | string | Section title |
+| `no-divider` | boolean | No divider above the section |
+| `checkmark` | `none` | Hides the checkmark column in this section |
+| `sortable` | boolean | Shows drag handles on the items |
+| `type` | `primary`, `secondary` | Type for the items of this section |
+
+## List attributes
+
+| Attribute | Values | Default | Description |
+|---|---|---|---|
+| `variant` | `fill`, `outline`, `ghost`, `text` | `fill` | Visual style, passed to the items |
+| `type` | `primary`, `secondary` | `primary` | Selection color, passed to the items |
+| `value` | string | — | Value of the selected item; comma-separated with `multiple` |
+| `multiple` | boolean | `false` | Several items can be selected |
+| `mode` | `listbox`, `listbox-classic` | — | Listbox modes |
+| `sublist` | string | — | Name of a nested list (only on nested lists) |
 
 ## List item attributes
 
 | Attribute | Values | Description |
 |---|---|---|
-| `selected` | boolean | Marks the item as selected |
-| `note` | string | Optional note, count, shortcut, or secondary value |
-| `description` | string | Optional supporting text |
-| `sublist` | string | Links the item to a nested list |
+| `value` | string | Item value |
+| `selected` | boolean | Selected state |
+| `disabled` | boolean | Disables the item |
+| `note` | string | Short value on the right |
+| `description` | string | Second line under the label |
+| `sublist` | string | Name of the nested list this item opens |
+| `type`, `variant` | | Override the values inherited from the list or section |
+| `round` | boolean | Rounded item |
+| `scale` | boolean | Scale-on-click interaction |
 
-## Section attributes
-
-| Attribute | Values | Description |
-|---|---|---|
-| `label` | string | Optional section title |
-
-## Slots
-
-### `uds-list-item`
+## List item slots
 
 | Slot | Description |
 |---|---|
-| default | List item label |
+| default | Item label |
 | `icon` | Left icon |
-| `button-1` | First right-side action button |
-| `button-2` | Second right-side action button |
+| `button-1`, `button-2` | Action buttons on the right |
+| `checkmark` | Custom checkmark |
+| `chevron` | Custom chevron for items with a sublist |
+| `dragger` | Custom drag handle |
+
+## Events
+
+| Event | Fired by | Detail | Description |
+|---|---|---|---|
+| `uds-change` | `uds-list-section` | `{ value, selected, multiple }` | An item was selected or toggled |
+| `uds-click` | `uds-list-item` | `{ originalEvent, item }` | An item was clicked |
+
+## Methods
+
+| Method | Description |
+|---|---|
+| `selectItem(item)` | Selects an item, as a click would |
+| `closeAll()` | Closes open nested lists |
 
 ## Recommended usage
 
-Use lists for grouped navigation, dropdown menus, selectable options, command lists, and structured item collections.
+Use a list when the user chooses a value: a size, a file, a filter option, a setting. Use `uds-menu` for commands such as Duplicate or Delete.
 
-Use `selected` to clearly show the current item or active option.
+Keep values unique across the whole list, including nested lists.
 
-Use sections when the list contains multiple groups of related items.
+Use sections with labels to split long lists into meaningful groups.
 
-Use notes for short secondary values such as counts, keyboard shortcuts, or compact metadata.
+Use `multiple` for filters where several values can be active at once.
 
-Use action buttons only when item-level actions are important. Avoid overloading simple selection lists with too many controls.
-
-Use nested lists carefully. They are useful for dropdown menus and hierarchical navigation, but can become difficult to scan if overused.
+Avoid deep nesting; one level of nested lists is usually enough.
 
 ## Examples
 
-### Primary filled list
+### Dropdown list in a toggle button
 
 ```html
-<uds-list variant="filled" type="primary">
-    <uds-list-section label="Section">
-        <uds-list-item selected>Selected item</uds-list-item>
-        <uds-list-item>Item</uds-list-item>
-        <uds-list-item>Item</uds-list-item>
-    </uds-list-section>
-</uds-list>
-```
-
-### Secondary outline list
-
-```html
-<uds-list variant="outline" type="secondary">
-    <uds-list-section label="Section">
-        <uds-list-item selected>Selected item</uds-list-item>
-        <uds-list-item>Item</uds-list-item>
-    </uds-list-section>
-</uds-list>
-```
-
-### List item with icon, note, and actions
-
-```html
-<uds-list variant="filled" type="primary">
-    <uds-list-section label="Section">
-        <uds-list-item note="1" selected>
-            <i slot="icon" data-lucide="copy"></i>
-            Label
-
-            <uds-button slot="button-1" type="secondary" variant="text" size="small">
-                <i slot="icon" data-lucide="pencil"></i>
-            </uds-button>
-
-            <uds-button slot="button-2" type="secondary" variant="text" size="small">
-                <i slot="icon" data-lucide="trash-2"></i>
-            </uds-button>
-        </uds-list-item>
-    </uds-list-section>
-</uds-list>
-```
-
-### Nested dropdown list
-
-```html
-<uds-list variant="filled" type="primary" mode="dropdown">
-    <uds-list-section label="Section">
-        <uds-list-item sublist="sublist1">
-            Parent item
-        </uds-list-item>
-    </uds-list-section>
-
-    <uds-list sublist="sublist1">
+<uds-toggle-button type="secondary" variant="outline">
+    Sort by
+    <uds-list slot="dropdown" value="date">
         <uds-list-section>
-            <uds-list-item>Nested item</uds-list-item>
-            <uds-list-item>Nested item</uds-list-item>
+            <uds-list-item value="name">Name</uds-list-item>
+            <uds-list-item value="date">Date</uds-list-item>
+            <uds-list-item value="size">Size</uds-list-item>
         </uds-list-section>
     </uds-list>
+</uds-toggle-button>
+```
+
+### Filter with multiple selection
+
+```html
+<uds-list multiple type="secondary">
+    <uds-list-section label="Status">
+        <uds-list-item value="open">Open</uds-list-item>
+        <uds-list-item value="closed">Closed</uds-list-item>
+    </uds-list-section>
 </uds-list>
 ```

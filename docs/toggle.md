@@ -69,6 +69,16 @@ Example:
 
 ## States and options
 
+### Checked
+
+Use the `checked` attribute to render the toggle switched on. Clicking the toggle switches it.
+
+```html
+<uds-toggle size="medium" checked>
+    Label
+</uds-toggle>
+```
+
 ### Disabled
 
 Use the `disabled` attribute when the toggle is unavailable.
@@ -91,13 +101,14 @@ Use the `scale` attribute to add a subtle pressed animation.
 
 ## Attributes
 
-| Attribute | Values | Description |
-|---|---|---|
-| `size` | `small`, `medium`, `large` | Toggle size |
-| `counter` | number/string | Optional counter badge |
-| `description` | string | Optional supporting text |
-| `disabled` | boolean | Disables the toggle |
-| `scale` | boolean | Adds scale-on-click interaction |
+| Attribute | Values | Default | Description |
+|---|---|---|---|
+| `size` | `small`, `medium`, `large` | `medium` | Toggle size |
+| `checked` | boolean | `false` | On state |
+| `disabled` | boolean | `false` | Disables the toggle |
+| `counter` | number/string | — | Optional counter badge |
+| `description` | string | — | Optional supporting text under the label |
+| `scale` | boolean | `false` | Adds scale-on-click interaction |
 
 ## Slots
 
@@ -105,6 +116,12 @@ Use the `scale` attribute to add a subtle pressed animation.
 |---|---|
 | default | Toggle label |
 | `icon-right` | Right icon |
+
+## Events
+
+| Event | Detail | Description |
+|---|---|---|
+| `uds-change` | `{ checked }` | Fired when the user switches the toggle |
 
 ## Recommended usage
 
