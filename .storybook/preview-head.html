@@ -1,33 +1,64 @@
 <script>
     window.__DEV_BUILD__ = Date.now();
+    const tokensLink = document.createElement('link');
+    tokensLink.rel = 'stylesheet';
+    tokensLink.href = `uds-css/tokens.css?v=${window.__DEV_BUILD__}`;
+    document.head.append(tokensLink);
 </script>
-<link rel="stylesheet" href="uds-css/tokens.css">
 <style>
     body {
         font-family: var(--uds-font-sans);
         background: var(--uds-general-backs-main);
         color: var(--uds-general-text-main);
     }
+
+    table.docblock-argstable.sb-unstyled th:nth-of-type(1),
+    table.docblock-argstable.sb-unstyled td:nth-of-type(1) {
+        width: 18%;
+    }
+
+    table.docblock-argstable.sb-unstyled th:nth-of-type(2),
+    table.docblock-argstable.sb-unstyled td:nth-of-type(2) {
+        width: 22%;
+    }
+
+    table.docblock-argstable.sb-unstyled th:nth-of-type(3),
+    table.docblock-argstable.sb-unstyled td:nth-of-type(3) {
+        width: 15%;
+    }
+
+    table.docblock-argstable.sb-unstyled th:nth-of-type(4),
+    table.docblock-argstable.sb-unstyled td:nth-of-type(4) {
+        width: 45%;
+    }
 </style>
 <script src="uds-js/lucide.js"></script>
-<script type="module" src="uds/components/button/uds-button.js"></script>
-<script type="module" src="uds/components/toggle-button/uds-toggle-button.js"></script>
-<script type="module" src="uds/components/split-button/uds-split-button.js"></script>
-<script type="module" src="uds/components/segment/uds-segment.js"></script>
-<script type="module" src="uds/components/checkbox/uds-checkbox.js"></script>
-<script type="module" src="uds/components/checkbox/uds-checkbox-group.js"></script>
-<script type="module" src="uds/components/radio/uds-radio.js"></script>
-<script type="module" src="uds/components/radio/uds-radio-group.js"></script>
-<script type="module" src="uds/components/toggle/uds-toggle.js"></script>
-<script type="module" src="uds/components/input/uds-input.js"></script>
-<script type="module" src="uds/components/combo-box/uds-combo-box.js"></script>
-<script type="module" src="uds/components/tag/uds-tag.js"></script>
-<script type="module" src="uds/components/tags/uds-tags.js"></script>
-<script type="module" src="uds/components/tabs/uds-tabs.js"></script>
-<script type="module" src="uds/components/menu/uds-menu-item.js"></script>
-<script type="module" src="uds/components/menu/uds-menu-section.js"></script>
-<script type="module" src="uds/components/menu/uds-menu.js"></script>
-<script type="module" src="uds/components/list/uds-list-item.js"></script>
-<script type="module" src="uds/components/list/uds-list-section.js"></script>
-<script type="module" src="uds/components/list/uds-list.js"></script>
-<script type="module" src="uds/components/form/uds-form.js"></script>
+<script type="module">
+    const COMPONENTS = [
+        'button/uds-button.js',
+        'toggle-button/uds-toggle-button.js',
+        'split-button/uds-split-button.js',
+        'segment/uds-segment.js',
+        'checkbox/uds-checkbox.js',
+        'checkbox/uds-checkbox-group.js',
+        'radio/uds-radio.js',
+        'radio/uds-radio-group.js',
+        'toggle/uds-toggle.js',
+        'input/uds-input.js',
+        'combo-box/uds-combo-box.js',
+        'tag/uds-tag.js',
+        'tags/uds-tags.js',
+        'tabs/uds-tabs.js',
+        'menu/uds-menu-item.js',
+        'menu/uds-menu-section.js',
+        'menu/uds-menu.js',
+        'list/uds-list-item.js',
+        'list/uds-list-section.js',
+        'list/uds-list.js',
+        'form/uds-form.js'
+    ];
+
+    for (const path of COMPONENTS) {
+        await import(`./uds/components/${path}?v=${window.__DEV_BUILD__}`);
+    }
+</script>

@@ -1,11 +1,44 @@
 import { html, nothing } from 'lit';
 import { renderMatrix } from './helpers/matrix.js';
-import { renderIcon } from './helpers/icons.js';
-import { STANDARD_AXES, STANDARD_ARG_TYPES, MATRIX_ARG_TYPES } from './helpers/axes.js';
+import { renderIcon, ICON_CONTROL } from './helpers/icons.js';
+import { STANDARD_AXES, STANDARD_ARG_TYPES, MATRIX_ARG_TYPES, withDefault, inSlot } from './helpers/axes.js';
 
 const DROPDOWN_OPTIONS = ['Option 1', 'Option 2', 'Option 3', 'Option 4'];
+const DROPDOWN_SPACE = '240px';
 
-function renderDropdown() {
+function withDropdownSpace(story) {
+  return html`<div style="min-height: ${DROPDOWN_SPACE}">${story()}</div>`;
+}
+const MENU_ACTIONS = [
+  { value: 'save-as', label: 'Save as', icon: 'save' },
+  { value: 'duplicate', label: 'Duplicate', icon: 'copy' },
+  { value: 'export', label: 'Export', icon: 'download' }
+];
+
+function renderMenu(args) {
+  if (args.dropdown) {
+    return nothing;
+  }
+
+  return html`
+    <uds-menu slot="dropdown" variant="fill">
+      <uds-menu-section section-type="actions">
+        ${MENU_ACTIONS.map(action => html`
+          <uds-menu-item value=${action.value} type="secondary">
+            ${renderIcon('icon', action.icon)}
+            ${action.label}
+          </uds-menu-item>
+        `)}
+      </uds-menu-section>
+    </uds-menu>
+  `;
+}
+
+function renderDropdown(args) {
+  if (!args.dropdown) {
+    return nothing;
+  }
+
   return html`
     <uds-list slot="dropdown" variant="fill" value="1">
       <uds-list-section>
@@ -17,7 +50,7 @@ function renderDropdown() {
   `;
 }
 
-function renderToggleButton(args, dropdown = nothing) {
+function renderToggleButton(args) {
   return html`
     <uds-toggle-button
       type=${args.type}
@@ -31,7 +64,8 @@ function renderToggleButton(args, dropdown = nothing) {
       ${renderIcon('icon', args.leftIcon)}
       ${args.label}
       ${renderIcon('icon-right', args.rightIcon)}
-      ${dropdown}
+      ${renderDropdown(args)}
+      ${renderMenu(args)}
     </uds-toggle-button>
   `;
 }
@@ -40,16 +74,20 @@ export default {
   title: 'Components/Toggle Button',
   component: 'uds-toggle-button',
   tags: ['autodocs'],
-  render: args => renderToggleButton(args),
+  render: renderToggleButton,
+  decorators: [withDropdownSpace],
   argTypes: {
-    ...STANDARD_ARG_TYPES,
-    label: { control: 'text' },
-    leftIcon: { control: 'text' },
-    rightIcon: { control: 'text' },
+    variant: withDefault(STANDARD_ARG_TYPES.variant, 'fill'),
+    type: withDefault(STANDARD_ARG_TYPES.type, 'primary'),
+    size: withDefault(STANDARD_ARG_TYPES.size, 'medium'),
+    label: inSlot({ control: 'text' }, 'default slot'),
+    leftIcon: inSlot(ICON_CONTROL, 'icon slot'),
+    rightIcon: inSlot(ICON_CONTROL, 'icon-right slot'),
     counter: { control: 'text' },
-    active: { control: 'boolean' },
-    disabled: { control: 'boolean' },
-    round: { control: 'boolean' }
+    active: withDefault({ control: 'boolean' }, 'false'),
+    disabled: withDefault({ control: 'boolean' }, 'false'),
+    round: withDefault({ control: 'boolean' }, 'false'),
+    dropdown: inSlot({ control: 'boolean' }, 'dropdown slot: uds-list')
   },
   args: {
     variant: 'fill',
@@ -61,29 +99,33 @@ export default {
     counter: '3',
     active: false,
     disabled: false,
-    round: false
+    round: false,
+    dropdown: false
   }
 };
 
 export const Playground = {};
 
 export const Active = {
+  tags: ['!dev'],
   args: { active: true }
 };
 
 export const Disabled = {
+  tags: ['!dev'],
   args: { disabled: true }
 };
 
 export const WithDropdown = {
+  tags: ['!dev'],
   args: {
     type: 'secondary',
     label: 'Not selected',
     leftIcon: '',
     rightIcon: 'chevrons-up-down',
-    counter: ''
-  },
-  render: args => renderToggleButton(args, renderDropdown())
+    counter: '',
+    dropdown: true
+  }
 };
 
 export const AllVariants = {

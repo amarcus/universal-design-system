@@ -2,7 +2,7 @@
   display: grid;
   column-gap: 12px;
   row-gap: 16px;
-  align-items: center;
+  align-items: start;
   justify-items: start;
   width: max-content;
   font-family: inherit;

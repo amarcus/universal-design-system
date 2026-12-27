@@ -21,3 +21,11 @@ export const MATRIX_ARG_TYPES = {
   type: HIDDEN_CONTROL,
   size: HIDDEN_CONTROL
 };
+
+export function withDefault(argType, value) {
+  return { ...argType, table: { defaultValue: { summary: value } } };
+}
+
+export function inSlot(argType, description) {
+  return { ...argType, description, table: { ...argType.table, category: 'Slots' } };
+}

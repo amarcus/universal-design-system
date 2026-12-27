@@ -44,16 +44,25 @@
 
 /* Disabled */
 
-.button[disabled] {
+:host([disabled]) {
     cursor: not-allowed;
+}
+
+.button[disabled] {
+    cursor: inherit;
     transform: none;
 }
 
 
 /* Loading */
 
+:host([loading]) {
+    cursor: progress;
+}
+
 .button--loading {
     position: relative;
+    cursor: inherit;
     pointer-events: none;
 }
 

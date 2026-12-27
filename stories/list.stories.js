@@ -1,11 +1,17 @@
 import { html, nothing } from 'lit';
 import { renderColumns, renderStack, formatLabel } from './helpers/layout.js';
-import { renderIcon } from './helpers/icons.js';
-import { VARIANTS, HIDDEN_CONTROL } from './helpers/axes.js';
+import { renderIcon, ICON_CONTROL } from './helpers/icons.js';
+import { VARIANTS, HIDDEN_CONTROL, withDefault, inSlot } from './helpers/axes.js';
 
 const LIST_TYPES = ['primary', 'secondary'];
 const ITEMS_PER_SECTION = 3;
 const SUBLIST_ID = 'story-sublist';
+
+const LIST_WIDTH = '440px';
+
+function withListWidth(story) {
+  return html`<div style="width: ${LIST_WIDTH}">${story()}</div>`;
+}
 
 function renderItemButtons(args) {
   if (!args.buttons) {
@@ -21,9 +27,9 @@ function renderItemButtons(args) {
   `;
 }
 
-function renderItem(args, index, sublist) {
+function renderItem(args, value, index, sublist) {
   return html`
-    <uds-list-item note=${args.note || nothing} sublist=${sublist || nothing} ?selected=${index === 0}>
+    <uds-list-item value=${value} note=${args.note || nothing} sublist=${sublist || nothing} ?selected=${index === 0}>
       ${renderIcon('icon', args.icon)}
       ${args.label}
       ${renderItemButtons(args)}
@@ -31,11 +37,11 @@ function renderItem(args, index, sublist) {
   `;
 }
 
-function renderSection(args, sublist) {
+function renderSection(args, sectionIndex, sublist) {
   const indexes = Array.from({ length: ITEMS_PER_SECTION }, (_, index) => index);
   return html`
     <uds-list-section label=${args.sectionLabel || nothing}>
-      ${indexes.map(index => renderItem(args, index, index === 1 && sublist))}
+      ${indexes.map(index => renderItem(args, `item-${sectionIndex}-${index}`, index, index === 1 && sublist))}
     </uds-list-section>
   `;
 }
@@ -44,8 +50,8 @@ function renderList(args) {
   const sublist = `${SUBLIST_ID}-${args.type}-${args.variant}`;
   return html`
     <uds-list variant=${args.variant} type=${args.type}>
-      ${renderSection(args)}
-      ${renderSection(args, sublist)}
+      ${renderSection(args, 1)}
+      ${renderSection(args, 2, sublist)}
       <uds-list sublist=${sublist}>
         <uds-list-section>
           <uds-list-item>Nested item</uds-list-item>
@@ -61,14 +67,15 @@ export default {
   component: 'uds-list',
   tags: ['autodocs'],
   render: renderList,
+  decorators: [withListWidth],
   argTypes: {
-    variant: { control: 'inline-radio', options: VARIANTS },
-    type: { control: 'inline-radio', options: LIST_TYPES },
-    label: { control: 'text' },
+    variant: withDefault({ control: 'inline-radio', options: VARIANTS }, 'fill'),
+    type: withDefault({ control: 'inline-radio', options: LIST_TYPES }, 'primary'),
+    label: inSlot({ control: 'text' }, 'default slot of uds-list-item'),
     sectionLabel: { control: 'text' },
-    icon: { control: 'text' },
+    icon: inSlot(ICON_CONTROL, 'icon slot of uds-list-item'),
     note: { control: 'text' },
-    buttons: { control: 'boolean' }
+    buttons: inSlot({ control: 'boolean' }, 'button-1 and button-2 slots of uds-list-item')
   },
   args: {
     variant: 'fill',
@@ -84,6 +91,7 @@ export default {
 export const Playground = {};
 
 export const Simple = {
+  tags: ['!dev'],
   args: { icon: '', note: '', buttons: false, sectionLabel: '' }
 };
 

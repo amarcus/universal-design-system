@@ -10,11 +10,13 @@ const config = {
     { from: '../js', to: '/uds-js' }
   ],
   addons: [
-    '@chromatic-com/storybook',
     '@storybook/addon-vitest',
-    '@storybook/addon-a11y',
     '@storybook/addon-docs'
   ],
+  features: {
+    actions: false,
+    interactions: false
+  },
   framework: '@storybook/web-components-vite'
 };
 export default config;

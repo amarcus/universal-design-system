@@ -1,12 +1,10 @@
 import { html, nothing } from 'lit';
 import { renderMatrix } from './helpers/matrix.js';
-import { renderIcon } from './helpers/icons.js';
-import { SIZES, HIDDEN_CONTROL } from './helpers/axes.js';
+import { renderIcon, ICON_CONTROL } from './helpers/icons.js';
+import { SIZES, HIDDEN_CONTROL, withDefault, inSlot } from './helpers/axes.js';
 
 const VARIANTS = ['fill', 'outline'];
 const TYPES = ['primary', 'secondary'];
-const STATES = ['enabled', 'disabled'];
-const DISABLED_STATE = 'disabled';
 
 function onRemove(event) {
   event.target.remove();
@@ -43,15 +41,15 @@ export default {
   tags: ['autodocs'],
   render: renderTag,
   argTypes: {
-    type: { control: 'inline-radio', options: TYPES },
-    variant: { control: 'inline-radio', options: VARIANTS },
-    size: { control: 'inline-radio', options: SIZES },
-    title: { control: 'text' },
-    icon: { control: 'text' },
-    label: { control: 'text' },
-    disabled: { control: 'boolean' },
-    removable: { control: 'boolean' },
-    interactive: { control: 'boolean' }
+    type: withDefault({ control: 'inline-radio', options: TYPES }, 'primary'),
+    variant: withDefault({ control: 'inline-radio', options: VARIANTS }, 'fill'),
+    size: withDefault({ control: 'inline-radio', options: SIZES }, 'small'),
+    title: inSlot({ control: 'text' }, 'title slot'),
+    icon: inSlot(ICON_CONTROL, 'icon slot'),
+    label: inSlot({ control: 'text' }, 'default slot'),
+    disabled: withDefault({ control: 'boolean' }, 'false'),
+    removable: withDefault({ control: 'boolean' }, 'false'),
+    interactive: withDefault({ control: 'boolean' }, 'false')
   },
   args: {
     type: 'primary',
@@ -69,10 +67,12 @@ export default {
 export const Playground = {};
 
 export const Interactive = {
+  tags: ['!dev'],
   args: { interactive: true }
 };
 
 export const Disabled = {
+  tags: ['!dev'],
   args: { disabled: true }
 };
 
@@ -80,8 +80,7 @@ export const AllVariants = {
   argTypes: {
     type: HIDDEN_CONTROL,
     variant: HIDDEN_CONTROL,
-    size: HIDDEN_CONTROL,
-    disabled: HIDDEN_CONTROL
+    size: HIDDEN_CONTROL
   },
   render: args => renderMatrix(
     {
@@ -89,8 +88,6 @@ export const AllVariants = {
       groups: { key: 'type', values: TYPES },
       columns: { key: 'size', values: SIZES }
     },
-    ({ variant, type, size }) => html`
-      ${STATES.map(state => renderTag({ ...args, variant, type, size, disabled: state === DISABLED_STATE }))}
-    `
+    ({ variant, type, size }) => renderTag({ ...args, variant, type, size })
   )
 };

@@ -1,7 +1,7 @@
 import { html, nothing } from 'lit';
 import { renderMatrix } from './helpers/matrix.js';
-import { renderIcon } from './helpers/icons.js';
-import { STANDARD_AXES, STANDARD_ARG_TYPES, MATRIX_ARG_TYPES } from './helpers/axes.js';
+import { renderIcon, ICON_CONTROL } from './helpers/icons.js';
+import { STANDARD_AXES, STANDARD_ARG_TYPES, MATRIX_ARG_TYPES, withDefault, inSlot } from './helpers/axes.js';
 
 function renderActionButton(args) {
   if (!args.buttonIcon) {
@@ -46,19 +46,21 @@ export default {
   tags: ['autodocs'],
   render: renderInput,
   argTypes: {
-    ...STANDARD_ARG_TYPES,
+    variant: withDefault(STANDARD_ARG_TYPES.variant, 'fill'),
+    type: withDefault(STANDARD_ARG_TYPES.type, 'secondary'),
+    size: withDefault(STANDARD_ARG_TYPES.size, 'medium'),
     placeholder: { control: 'text' },
     value: { control: 'text' },
-    leftIcon: { control: 'text' },
-    buttonIcon: { control: 'text' },
+    leftIcon: inSlot(ICON_CONTROL, 'icon slot'),
+    buttonIcon: inSlot(ICON_CONTROL, 'button slot: uds-button with this icon'),
     counter: { control: 'text' },
     description: { control: 'text' },
-    disabled: { control: 'boolean' },
-    readonly: { control: 'boolean' },
-    multiline: { control: 'boolean' },
-    round: { control: 'boolean' },
-    inputType: { control: 'select', options: ['text', 'number', 'password', 'email'] },
-    stepper: { control: 'boolean' },
+    disabled: withDefault({ control: 'boolean' }, 'false'),
+    readonly: withDefault({ control: 'boolean' }, 'false'),
+    multiline: withDefault({ control: 'boolean' }, 'false'),
+    round: withDefault({ control: 'boolean' }, 'false'),
+    inputType: withDefault({ control: 'select', options: ['text', 'number', 'password', 'email'] }, 'text'),
+    stepper: withDefault({ control: 'boolean' }, 'false'),
     min: { control: 'text' },
     max: { control: 'text' },
     step: { control: 'text' }
@@ -88,26 +90,32 @@ export default {
 export const Playground = {};
 
 export const WithValue = {
+  tags: ['!dev'],
   args: { value: 'Entered text' }
 };
 
 export const Disabled = {
+  tags: ['!dev'],
   args: { disabled: true }
 };
 
 export const Readonly = {
+  tags: ['!dev'],
   args: { readonly: true, value: 'Read-only text' }
 };
 
 export const Multiline = {
+  tags: ['!dev'],
   args: { multiline: true, leftIcon: '', buttonIcon: '' }
 };
 
 export const Stepper = {
+  tags: ['!dev'],
   args: { inputType: 'number', stepper: true, value: '5', min: '0', max: '10', leftIcon: '', buttonIcon: '', counter: '' }
 };
 
 export const WithDescription = {
+  tags: ['!dev'],
   args: { description: 'Helper text' }
 };
 

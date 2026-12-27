@@ -1,7 +1,7 @@
 import { html, nothing } from 'lit';
 import { renderMatrix } from './helpers/matrix.js';
-import { renderIcon } from './helpers/icons.js';
-import { STANDARD_AXES, STANDARD_ARG_TYPES, MATRIX_ARG_TYPES } from './helpers/axes.js';
+import { renderIcon, ICON_CONTROL } from './helpers/icons.js';
+import { STANDARD_AXES, STANDARD_ARG_TYPES, MATRIX_ARG_TYPES, HIDDEN_CONTROL, withDefault, inSlot } from './helpers/axes.js';
 
 const OPTIONS = [
   { value: 'apple', label: 'Apple' },
@@ -19,6 +19,12 @@ function renderActionButton(args) {
       ${renderIcon('icon', args.buttonIcon)}
     </uds-button>
   `;
+}
+
+const DROPDOWN_SPACE = '240px';
+
+function withDropdownSpace(story) {
+  return html`<div style="min-height: ${DROPDOWN_SPACE}">${story()}</div>`;
 }
 
 function renderTags(args) {
@@ -52,7 +58,9 @@ function renderComboBox(args) {
       ${renderIcon('icon', args.leftIcon)}
       ${renderActionButton(args)}
       <uds-list slot="dropdown" variant="fill">
-        ${OPTIONS.map(option => html`<uds-list-item value=${option.value}>${option.label}</uds-list-item>`)}
+        <uds-list-section>
+          ${OPTIONS.map(option => html`<uds-list-item value=${option.value}>${option.label}</uds-list-item>`)}
+        </uds-list-section>
       </uds-list>
     </uds-combo-box>
   `;
@@ -63,19 +71,22 @@ export default {
   component: 'uds-combo-box',
   tags: ['autodocs'],
   render: renderComboBox,
+  decorators: [withDropdownSpace],
   argTypes: {
-    ...STANDARD_ARG_TYPES,
+    variant: withDefault(STANDARD_ARG_TYPES.variant, 'fill'),
+    type: withDefault(STANDARD_ARG_TYPES.type, 'secondary'),
+    size: withDefault(STANDARD_ARG_TYPES.size, 'medium'),
     placeholder: { control: 'text' },
     value: { control: 'inline-radio', options: ['', ...OPTIONS.map(option => option.value)] },
-    leftIcon: { control: 'text' },
-    buttonIcon: { control: 'text' },
+    leftIcon: inSlot(ICON_CONTROL, 'icon slot'),
+    buttonIcon: inSlot(ICON_CONTROL, 'button slot: uds-button with this icon'),
     counter: { control: 'text' },
     description: { control: 'text' },
-    disabled: { control: 'boolean' },
-    readonly: { control: 'boolean' },
-    customValue: { control: 'boolean' },
-    multiple: { control: 'boolean' },
-    markupTags: { control: 'boolean' }
+    disabled: withDefault({ control: 'boolean' }, 'false'),
+    readonly: withDefault({ control: 'boolean' }, 'false'),
+    customValue: withDefault({ control: 'boolean' }, 'false'),
+    multiple: withDefault({ control: 'boolean' }, 'false'),
+    markupTags: HIDDEN_CONTROL
   },
   args: {
     variant: 'fill',
@@ -98,38 +109,47 @@ export default {
 export const Playground = {};
 
 export const WithValue = {
+  tags: ['!dev'],
   args: { value: 'banana' }
 };
 
 export const CustomValue = {
+  tags: ['!dev'],
   args: { customValue: true, placeholder: 'Type anything' }
 };
 
 export const Disabled = {
+  tags: ['!dev'],
   args: { disabled: true, value: 'banana' }
 };
 
 export const Readonly = {
+  tags: ['!dev'],
   args: { readonly: true, value: 'banana' }
 };
 
 export const WithIconAndButton = {
+  tags: ['!dev'],
   args: { leftIcon: 'search', buttonIcon: 'info', counter: '4' }
 };
 
 export const Multiple = {
+  tags: ['!dev'],
   args: { multiple: true, value: 'apple,cherry' }
 };
 
 export const MultipleCustomValue = {
+  tags: ['!dev'],
   args: { multiple: true, customValue: true, value: 'banana,kiwi', placeholder: 'Type and press Enter or comma' }
 };
 
 export const MultipleWithTagsInMarkup = {
+  tags: ['!dev'],
   args: { multiple: true, markupTags: true }
 };
 
 export const MultipleWrapping = {
+  tags: ['!dev'],
   args: { multiple: true, customValue: true, value: 'apple,banana,cherry,grape,kiwi,lemon,mango', leftIcon: 'search', counter: '7' },
   render: args => html`<div style="width: 320px">${renderComboBox(args)}</div>`
 };

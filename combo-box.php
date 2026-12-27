@@ -15,6 +15,7 @@
 <script type="module" src="dist/components/combo-box/uds-combo-box.js?<?php echo rand(); ?>"></script>
 <script type="module" src="dist/components/list/uds-list.js?<?php echo rand(); ?>"></script>
 <script type="module" src="dist/components/list/uds-list-item.js?<?php echo rand(); ?>"></script>
+<script type="module" src="dist/components/list/uds-list-section.js?<?php echo rand(); ?>"></script>
 <script type="module" src="dist/components/button/uds-button.js?<?php echo rand(); ?>"></script>
 <script defer src="js/combo-box-schema.js?v=<?php echo $ver; ?>"></script>
 <script defer src="js/index.js?v=<?php echo $ver; ?>"></script>
@@ -82,9 +83,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -95,9 +98,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -108,9 +113,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -124,9 +131,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -137,9 +146,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -150,9 +161,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -166,9 +179,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -179,9 +194,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -192,9 +209,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -215,9 +234,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -228,9 +249,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -241,9 +264,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -257,9 +282,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -270,9 +297,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -283,9 +312,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -299,9 +330,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -312,9 +345,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -325,9 +360,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -348,9 +385,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -361,9 +400,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -374,9 +415,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -390,9 +433,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -403,9 +448,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -416,9 +463,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -432,9 +481,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -445,9 +496,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -458,9 +511,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -481,9 +536,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -494,9 +551,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -507,9 +566,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -523,9 +584,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -536,9 +599,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -549,9 +614,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -565,9 +632,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -578,9 +647,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>
@@ -591,9 +662,11 @@
                                 <i slot="icon" data-lucide="mic"></i>
                             </uds-button>
                             <uds-list slot="dropdown" variant="fill">
-                                <uds-list-item value="apple">Apple</uds-list-item>
-                                <uds-list-item value="banana">Banana</uds-list-item>
-                                <uds-list-item value="cherry">Cherry</uds-list-item>
+                                <uds-list-section>
+                                    <uds-list-item value="apple">Apple</uds-list-item>
+                                    <uds-list-item value="banana">Banana</uds-list-item>
+                                    <uds-list-item value="cherry">Cherry</uds-list-item>
+                                </uds-list-section>
                             </uds-list>
                         </uds-combo-box>
                     </div>

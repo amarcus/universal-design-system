@@ -759,7 +759,7 @@ class UdsTabs extends HTMLElement {
     }
 
     get sliding() {
-        return this.hasAttribute('sliding');
+        return this.hasAttribute('sliding') && this.level == 'l2';
     }
 
     set sliding(value) {

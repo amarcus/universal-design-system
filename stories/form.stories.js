@@ -1,4 +1,5 @@
 import { html } from 'lit';
+import { withDefault, inSlot } from './helpers/axes.js';
 
 const CHECKBOX_COUNT = 3;
 const RADIO_COUNT = 3;
@@ -56,9 +57,9 @@ export default {
   tags: ['autodocs'],
   render: renderForm,
   argTypes: {
-    title: { control: 'text' },
-    description: { control: 'text' },
-    disabled: { control: 'boolean' }
+    title: inSlot({ control: 'text' }, 'title slot of uds-form-group'),
+    description: inSlot({ control: 'text' }, 'description slot of uds-form-group'),
+    disabled: withDefault({ control: 'boolean' }, 'false')
   },
   args: {
     title: 'Group title',

@@ -468,15 +468,15 @@
     /* Toggles */
     --uds-toggle-backs-on-default: light-dark(var(--uds-semantics-backs-blue-default), var(--uds-semantics-backs-blue-default));
     --uds-toggle-backs-on-hover: light-dark(var(--uds-semantics-backs-blue-hover), var(--uds-semantics-backs-blue-hover));
-    --uds-toggle-backs-off-default: light-dark(var(--uds-semantics-backs-gray-default), var(--uds-semantics-backs-gray-default));
-    --uds-toggle-backs-off-hover: light-dark(var(--uds-semantics-backs-gray-hover), var(--uds-semantics-backs-gray-hover));
+    --uds-toggle-backs-off-default: light-dark(var(--uds-semantics-backs-gray-active), var(--uds-semantics-backs-gray-active));
+    --uds-toggle-backs-off-hover: light-dark(var(--uds-semantics-backs-gray-active-hover), var(--uds-semantics-backs-gray-active-hover));
     --uds-toggle-text-on-default: light-dark(var(--uds-semantics-text-gray-default), var(--uds-semantics-text-white-default));
     --uds-toggle-text-on-hover: light-dark(var(--uds-semantics-text-gray-hover), var(--uds-semantics-text-white-hover));
     --uds-toggle-text-on-pressed: light-dark(var(--uds-semantics-text-gray-pressed), var(--uds-semantics-text-white-pressed));
     --uds-toggle-text-on-disabled: light-dark(var(--uds-semantics-text-gray-disabled), var(--uds-semantics-text-white-disabled));
     --uds-toggle-backs-on-pressed: light-dark(var(--uds-semantics-backs-blue-pressed), var(--uds-semantics-backs-blue-pressed));
     --uds-toggle-backs-on-disabled: light-dark(var(--uds-semantics-backs-blue-disabled), var(--uds-semantics-backs-blue-disabled));
-    --uds-toggle-backs-off-pressed: light-dark(var(--uds-semantics-backs-gray-pressed), var(--uds-semantics-backs-gray-pressed));
+    --uds-toggle-backs-off-pressed: light-dark(var(--uds-semantics-backs-gray-active-pressed), var(--uds-semantics-backs-gray-active-pressed));
     --uds-toggle-backs-off-disabled: light-dark(var(--uds-semantics-backs-gray-disabled), var(--uds-semantics-backs-gray-disabled));
     --uds-toggle-knobs-on-default: light-dark(var(--uds-palette-white-100), var(--uds-palette-black-100));
     --uds-toggle-knobs-on-hover: light-dark(var(--uds-palette-white-opaque-90), var(--uds-palette-black-opaque-90));

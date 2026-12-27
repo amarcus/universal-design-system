@@ -91,19 +91,8 @@
     z-index: 1;
 }
 
-.tabs--l1.tabs--sliding .tabs__indicator {
-    top: 6px;
-    border-radius: var(--uds-radius-large) var(--uds-radius-large) 0 0;
-    box-shadow: none;
-}
-
 .tabs--l2.tabs--sliding .tabs__indicator {
     border-radius: calc(var(--uds-radius-large) - 2px);
-    box-shadow: none;
-}
-
-.tabs--l3.tabs--sliding .tabs__indicator,
-.tabs--l4.tabs--sliding .tabs__indicator {
     box-shadow: none;
 }
 

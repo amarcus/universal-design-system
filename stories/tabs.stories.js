@@ -1,9 +1,9 @@
 import { html, nothing } from 'lit';
 import { renderMatrix } from './helpers/matrix.js';
-import { renderIcon } from './helpers/icons.js';
-import { HIDDEN_CONTROL } from './helpers/axes.js';
+import { renderIcon, ICON_CONTROL } from './helpers/icons.js';
+import { HIDDEN_CONTROL, withDefault, inSlot } from './helpers/axes.js';
 
-const LEVELS = ['browser', 'panel', 'section', 'body'];
+const LEVELS = ['browser', 'body', 'section', 'panel'];
 const DELIMITER_MODES = ['default', 'with delimiters'];
 const DELIMITED_MODE = 'with delimiters';
 const STRETCH_WIDTH = '600px';
@@ -28,6 +28,7 @@ function renderCloseButton(args) {
 function renderTab(tab, args) {
   return html`
     <uds-tab value=${tab.value} counter=${args.counter || nothing}>
+      ${renderIcon('icon-top', args.topIcon)}
       ${renderIcon('icon', args.leftIcon)}
       ${tab.label}
       ${renderIcon('icon-right', args.rightIcon)}
@@ -56,17 +57,19 @@ export default {
   tags: ['autodocs'],
   render: renderTabs,
   argTypes: {
-    level: { control: 'inline-radio', options: LEVELS },
-    leftIcon: { control: 'text' },
-    rightIcon: { control: 'text' },
+    level: withDefault({ control: 'inline-radio', options: LEVELS }, 'body'),
+    topIcon: inSlot(ICON_CONTROL, 'icon-top slot of uds-tab'),
+    leftIcon: inSlot(ICON_CONTROL, 'icon slot of uds-tab'),
+    rightIcon: inSlot(ICON_CONTROL, 'icon-right slot of uds-tab'),
     counter: { control: 'text' },
-    closeButton: { control: 'boolean' },
-    delimiters: { control: 'boolean' },
-    stretch: { control: 'boolean' },
-    sliding: { control: 'boolean' }
+    closeButton: inSlot({ control: 'boolean' }, 'button slot of uds-tab: close button'),
+    delimiters: withDefault({ control: 'boolean' }, 'false'),
+    stretch: withDefault({ control: 'boolean' }, 'false'),
+    sliding: withDefault({ control: 'boolean', description: 'only for body level' }, 'false')
   },
   args: {
     level: 'browser',
+    topIcon: '',
     leftIcon: 'star',
     rightIcon: '',
     counter: '',
@@ -80,23 +83,27 @@ export default {
 export const Playground = {};
 
 export const Section = {
+  tags: ['!dev'],
   args: { level: 'section', closeButton: false }
 };
 
 export const WithDelimiters = {
+  tags: ['!dev'],
   args: { delimiters: true }
 };
 
 export const Stretch = {
+  tags: ['!dev'],
   args: { stretch: true },
   render: args => html`<div style="width: ${STRETCH_WIDTH};">${renderTabs(args)}</div>`
 };
 
 export const Sliding = {
+  tags: ['!dev'],
   args: { level: 'body', sliding: true, closeButton: false }
 };
 
-export const AllLevels = {
+export const AllVariants = {
   argTypes: {
     level: HIDDEN_CONTROL,
     delimiters: HIDDEN_CONTROL,

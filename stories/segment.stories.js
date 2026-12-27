@@ -1,6 +1,6 @@
 import { html } from 'lit';
 import { renderMatrix } from './helpers/matrix.js';
-import { STANDARD_AXES, STANDARD_ARG_TYPES, MATRIX_ARG_TYPES } from './helpers/axes.js';
+import { STANDARD_AXES, STANDARD_ARG_TYPES, MATRIX_ARG_TYPES, withDefault } from './helpers/axes.js';
 
 const OPTIONS = [
   { value: 'day', label: 'Day' },
@@ -22,13 +22,15 @@ export default {
   tags: ['autodocs'],
   render: renderSegment,
   argTypes: {
-    ...STANDARD_ARG_TYPES,
+    variant: withDefault(STANDARD_ARG_TYPES.variant, 'fill'),
+    type: withDefault(STANDARD_ARG_TYPES.type, 'secondary'),
+    size: withDefault(STANDARD_ARG_TYPES.size, 'medium'),
     value: { control: 'inline-radio', options: OPTIONS.map(option => option.value) },
-    round: { control: 'boolean' }
+    round: withDefault({ control: 'boolean' }, 'false')
   },
   args: {
     variant: 'fill',
-    type: 'primary',
+    type: 'secondary',
     size: 'medium',
     value: 'day',
     round: false
@@ -38,10 +40,12 @@ export default {
 export const Playground = {};
 
 export const Secondary = {
+  tags: ['!dev'],
   args: { type: 'secondary' }
 };
 
 export const Round = {
+  tags: ['!dev'],
   args: { round: true }
 };
 

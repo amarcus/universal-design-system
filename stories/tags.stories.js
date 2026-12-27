@@ -1,5 +1,5 @@
 import { html } from 'lit';
-import { SIZES } from './helpers/axes.js';
+import { SIZES, withDefault } from './helpers/axes.js';
 
 const VARIANTS = ['fill', 'outline'];
 const TYPES = ['primary', 'secondary'];
@@ -26,11 +26,11 @@ export default {
   tags: ['autodocs'],
   render: renderTags,
   argTypes: {
-    type: { control: 'inline-radio', options: TYPES },
-    variant: { control: 'inline-radio', options: VARIANTS },
-    size: { control: 'inline-radio', options: SIZES },
-    disabled: { control: 'boolean' },
-    width: { control: { type: 'range', min: 120, max: 600, step: 10 } }
+    type: withDefault({ control: 'inline-radio', options: TYPES }, 'secondary'),
+    variant: withDefault({ control: 'inline-radio', options: VARIANTS }, 'fill'),
+    size: withDefault({ control: 'inline-radio', options: SIZES }, 'small'),
+    disabled: withDefault({ control: 'boolean' }, 'false'),
+    width: { control: { type: 'range', min: 120, max: 600, step: 10 }, description: 'width of the story container', table: { category: 'Story' } }
   },
   args: {
     type: 'secondary',
@@ -44,5 +44,6 @@ export default {
 export const Playground = {};
 
 export const Disabled = {
+  tags: ['!dev'],
   args: { disabled: true }
 };

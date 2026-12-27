@@ -1,7 +1,7 @@
 import { html, nothing } from 'lit';
 import { renderMatrix } from './helpers/matrix.js';
-import { renderIcon } from './helpers/icons.js';
-import { SIZES, HIDDEN_CONTROL } from './helpers/axes.js';
+import { renderIcon, ICON_CONTROL } from './helpers/icons.js';
+import { SIZES, HIDDEN_CONTROL, withDefault, inSlot } from './helpers/axes.js';
 
 const STATES = ['enabled', 'disabled'];
 const DISABLED_STATE = 'disabled';
@@ -27,13 +27,13 @@ export default {
   tags: ['autodocs'],
   render: renderToggle,
   argTypes: {
-    size: { control: 'inline-radio', options: SIZES },
-    label: { control: 'text' },
-    rightIcon: { control: 'text' },
+    size: withDefault({ control: 'inline-radio', options: SIZES }, 'medium'),
+    label: inSlot({ control: 'text' }, 'default slot'),
+    rightIcon: inSlot(ICON_CONTROL, 'icon-right slot'),
     counter: { control: 'text' },
     description: { control: 'text' },
-    disabled: { control: 'boolean' },
-    round: { control: 'boolean' }
+    disabled: withDefault({ control: 'boolean' }, 'false'),
+    round: withDefault({ control: 'boolean' }, 'false')
   },
   args: {
     size: 'medium',
@@ -49,10 +49,12 @@ export default {
 export const Playground = {};
 
 export const Disabled = {
+  tags: ['!dev'],
   args: { disabled: true }
 };
 
 export const WithDescription = {
+  tags: ['!dev'],
   args: { description: 'Additional explanation' }
 };
 

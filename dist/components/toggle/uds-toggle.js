@@ -123,6 +123,10 @@ class UdsToggle extends HTMLElement {
             this._labelSlot.addEventListener('slotchange', () => this._updateState());
         }
 
+        if (this._iconRightSlot) {
+            this._iconRightSlot.addEventListener('slotchange', () => this._updateState());
+        }
+
         this._updateState();
         this._resolveReady();
     }

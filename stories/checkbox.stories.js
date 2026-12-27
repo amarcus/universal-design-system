@@ -1,7 +1,7 @@
 import { html, nothing } from 'lit';
 import { renderMatrix } from './helpers/matrix.js';
-import { renderIcon } from './helpers/icons.js';
-import { STANDARD_AXES, STANDARD_ARG_TYPES, MATRIX_ARG_TYPES } from './helpers/axes.js';
+import { renderIcon, ICON_CONTROL } from './helpers/icons.js';
+import { STANDARD_AXES, STANDARD_ARG_TYPES, MATRIX_ARG_TYPES, withDefault, inSlot } from './helpers/axes.js';
 
 const GROUP_ITEMS = ['Checkbox', 'Checkbox', 'Checkbox'];
 
@@ -30,15 +30,17 @@ export default {
   tags: ['autodocs'],
   render: renderCheckbox,
   argTypes: {
-    ...STANDARD_ARG_TYPES,
-    label: { control: 'text' },
-    rightIcon: { control: 'text' },
+    variant: withDefault(STANDARD_ARG_TYPES.variant, 'text'),
+    type: withDefault(STANDARD_ARG_TYPES.type, 'primary'),
+    size: withDefault(STANDARD_ARG_TYPES.size, 'medium'),
+    label: inSlot({ control: 'text' }, 'default slot'),
+    rightIcon: inSlot(ICON_CONTROL, 'icon-right slot'),
     counter: { control: 'text' },
     description: { control: 'text' },
-    checked: { control: 'boolean' },
-    indeterminate: { control: 'boolean' },
-    disabled: { control: 'boolean' },
-    round: { control: 'boolean' }
+    checked: withDefault({ control: 'boolean' }, 'false'),
+    indeterminate: withDefault({ control: 'boolean' }, 'false'),
+    disabled: withDefault({ control: 'boolean' }, 'false'),
+    round: withDefault({ control: 'boolean' }, 'false')
   },
   args: {
     variant: 'fill',
@@ -58,22 +60,27 @@ export default {
 export const Playground = {};
 
 export const Checked = {
+  tags: ['!dev'],
   args: { checked: true }
 };
 
 export const Indeterminate = {
+  tags: ['!dev'],
   args: { indeterminate: true }
 };
 
 export const Disabled = {
+  tags: ['!dev'],
   args: { disabled: true }
 };
 
 export const WithDescription = {
+  tags: ['!dev'],
   args: { description: 'Additional explanation' }
 };
 
 export const Group = {
+  tags: ['!dev'],
   argTypes: {
     horizontal: { control: 'boolean' }
   },

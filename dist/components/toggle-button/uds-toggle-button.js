@@ -126,6 +126,14 @@ class UdsToggleButton extends HTMLElement {
             this._labelSlot.addEventListener('slotchange', () => this._updateState());
         }
 
+        if (this._iconSlot) {
+            this._iconSlot.addEventListener('slotchange', () => this._updateState());
+        }
+
+        if (this._iconRightSlot) {
+            this._iconRightSlot.addEventListener('slotchange', () => this._updateState());
+        }
+
         if (this._dropdownSlot) {
             this._dropdownSlot.addEventListener('slotchange', () => {
                 this._syncLabelFromSelectedDropdownItem();

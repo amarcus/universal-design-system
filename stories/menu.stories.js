@@ -1,6 +1,12 @@
 import { html } from 'lit';
 import { renderColumns } from './helpers/layout.js';
-import { VARIANTS, HIDDEN_CONTROL } from './helpers/axes.js';
+import { VARIANTS, HIDDEN_CONTROL, withDefault } from './helpers/axes.js';
+
+const MENU_WIDTH = '440px';
+
+function withMenuWidth(story) {
+  return html`<div style="width: ${MENU_WIDTH}">${story()}</div>`;
+}
 
 function renderMenu(args) {
   return html`
@@ -63,14 +69,16 @@ export default {
   tags: ['autodocs'],
   render: renderMenu,
   argTypes: {
-    variant: { control: 'inline-radio', options: VARIANTS }
+    variant: withDefault({ control: 'inline-radio', options: VARIANTS }, 'fill')
   },
   args: {
     variant: 'fill'
   }
 };
 
-export const Playground = {};
+export const Playground = {
+  decorators: [withMenuWidth]
+};
 
 export const AllVariants = {
   argTypes: {
