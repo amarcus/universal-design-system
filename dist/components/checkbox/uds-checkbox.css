@@ -21,7 +21,7 @@
     transition: background-color 0.2s, transform 0.12s, opacity 0.2s;
     overflow: hidden;
     user-select: none;
-    gap: var(--uds-gap-tiny);
+    gap: var(--uds-gap-extra-small);
 }
 
 .checkbox-container:focus-visible {
@@ -37,7 +37,7 @@
     box-sizing: border-box;
     align-items: flex-start;
     white-space: nowrap;
-    gap: var(--uds-gap-tiny);
+    gap: var(--uds-gap-extra-small);
     flex-direction: column;
     flex: 1 1 auto;
 }
@@ -98,21 +98,21 @@ label {
 
 .checkbox-container.checkbox--small {
     font-size: var(--uds-font-size-small);
-    min-height: var(--uds-height-small);
+    min-height: var(--uds-control-height-small);
     border-radius: var(--uds-radius-small);
     padding: calc(var(--uds-padding-small) - 1px);
 }
 
 .checkbox-container.checkbox--medium {
     font-size: var(--uds-font-size-medium);
-    min-height: var(--uds-height-medium);
+    min-height: var(--uds-control-height-medium);
     border-radius: var(--uds-radius-medium);
     padding: calc(var(--uds-padding-medium) - 1px);
 }
 
 .checkbox-container.checkbox--large {
     font-size: var(--uds-font-size-large);
-    min-height: var(--uds-height-large);
+    min-height: var(--uds-control-height-large);
     border-radius: var(--uds-radius-large);
     padding: calc(var(--uds-padding-large) - 1px);
 }
@@ -126,7 +126,7 @@ label {
 
 .checkbox-container.checkbox--small .label,
 :host:has(.checkbox--small) .description {
-    padding: 0 var(--uds-padding-tiny);
+    padding: 0 var(--uds-padding-extra-small);
 }
 
 .checkbox-container.checkbox--medium .label,
@@ -140,7 +140,7 @@ label {
 }
 
 .checkbox-container.checkbox--small .counter {
-    margin-right: var(--uds-padding-tiny);
+    margin-right: var(--uds-padding-extra-small);
 }
 
 .checkbox-container.checkbox--medium .counter {
@@ -467,7 +467,7 @@ label {
     flex-shrink: 0;
     background-color: transparent;
     border: 1px solid;
-    border-radius: var(--uds-radius-tiny);
+    border-radius: var(--uds-radius-extra-small);
     transition: all 0.2s ease-in-out;
 }
 

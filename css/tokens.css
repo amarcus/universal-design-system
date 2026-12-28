@@ -14,20 +14,25 @@
     --uds-font-size-large: 16px;
     --uds-line-height-large: 1.2;
 
-    /* Dimensions */
-    --uds-height-small: 28px;
-    --uds-height-medium: 36px;
-    --uds-height-large: 44px;
-    --uds-height-text: 20px;
-    --uds-height-extra-large: 52px;
+    /* Size grid */
+    --uds-height-16: 16px;
+    --uds-height-20: 20px;
+    --uds-height-24: 24px;
+    --uds-height-28: 28px;
+    --uds-height-32: 32px;
+    --uds-height-36: 36px;
+    --uds-height-44: 44px;
+    --uds-height-48: 48px;
+    --uds-height-52: 52px;
 
-    --uds-radius-tiny: 4px;
-    --uds-radius-small: 8px;
-    --uds-radius-medium: 10px;
-    --uds-radius-large: 12px;
-    --uds-radius-extra-large: 14px;
-    --uds-radius-round: 999px;
+    --uds-radius-4: 4px;
+    --uds-radius-8: 8px;
+    --uds-radius-10: 10px;
+    --uds-radius-12: 12px;
+    --uds-radius-14: 14px;
+    --uds-radius-999: 999px;
 
+    --uds-spacing-minus-1: -1px;
     --uds-spacing-2: 2px;
     --uds-spacing-4: 4px;
     --uds-spacing-6: 6px;
@@ -35,22 +40,76 @@
     --uds-spacing-12: 12px;
     --uds-spacing-16: 16px;
 
-    --uds-padding-tiny: var(--uds-spacing-2);
+    --uds-icons-12: 12px;
+    --uds-icons-16: 16px;
+    --uds-icons-20: 20px;
+    --uds-icons-24: 24px;
+
+    --uds-stroke-1: 1px;
+    --uds-stroke-2: 2px;
+
+    /* Size roles */
+    --uds-control-height-text: var(--uds-height-20);
+    --uds-control-height-small: var(--uds-height-28);
+    --uds-control-height-medium: var(--uds-height-36);
+    --uds-control-height-large: var(--uds-height-44);
+    --uds-control-radius-small: var(--uds-radius-8);
+    --uds-control-radius-medium: var(--uds-radius-10);
+    --uds-control-radius-large: var(--uds-radius-12);
+    --uds-control-padding-small: var(--uds-spacing-4);
+    --uds-control-padding-medium: var(--uds-spacing-8);
+    --uds-control-padding-large: var(--uds-spacing-12);
+
+    --uds-padding-extra-small: var(--uds-spacing-2);
     --uds-padding-small: var(--uds-spacing-4);
     --uds-padding-medium-compact: var(--uds-spacing-6);
     --uds-padding-medium: var(--uds-spacing-8);
     --uds-padding-large: var(--uds-spacing-12);
     --uds-padding-extra-large: var(--uds-spacing-16);
 
-    --uds-gap-tiny: var(--uds-spacing-2);
+    --uds-gap-extra-small: var(--uds-spacing-2);
     --uds-gap-small: var(--uds-spacing-4);
     --uds-gap-medium-compact: var(--uds-spacing-6);
     --uds-gap-medium: var(--uds-spacing-8);
     --uds-gap-large: var(--uds-spacing-12);
     --uds-gap-extra-large: var(--uds-spacing-16);
-    --uds-gap-collapse: -1px;
+    --uds-gap-collapse: var(--uds-spacing-minus-1);
 
-    --uds-icons-stroke: 1px;
+    --uds-radius-extra-small: var(--uds-radius-4);
+    --uds-radius-small: var(--uds-radius-8);
+    --uds-radius-medium: var(--uds-radius-10);
+    --uds-radius-large: var(--uds-radius-12);
+    --uds-radius-extra-large: var(--uds-radius-14);
+    --uds-radius-round: var(--uds-radius-999);
+
+    --uds-icons-stroke: var(--uds-stroke-1);
+
+    --uds-tag-height-small: var(--uds-height-20);
+    --uds-tag-height-medium: var(--uds-height-24);
+    --uds-tag-height-large: var(--uds-height-28);
+    --uds-tag-padding-small: var(--uds-spacing-6);
+    --uds-tag-padding-medium: var(--uds-spacing-8);
+    --uds-tag-padding-large: var(--uds-spacing-12);
+    --uds-tag-icon: var(--uds-icons-16);
+    --uds-tag-remove-small: var(--uds-icons-12);
+    --uds-tag-remove-medium: var(--uds-icons-16);
+    --uds-tag-remove-large: var(--uds-icons-16);
+
+    --uds-tabs-height-panel: var(--uds-height-20);
+    --uds-tabs-icon: var(--uds-icons-16);
+
+    --uds-toggle-height-small: var(--uds-height-28);
+    --uds-toggle-height-medium: var(--uds-height-36);
+    --uds-toggle-height-large: var(--uds-height-44);
+    --uds-toggle-track-width-small: var(--uds-height-28);
+    --uds-toggle-track-width-medium: var(--uds-height-36);
+    --uds-toggle-track-width-large: var(--uds-height-44);
+    --uds-toggle-track-height-small: var(--uds-height-16);
+    --uds-toggle-track-height-medium: var(--uds-height-20);
+    --uds-toggle-track-height-large: var(--uds-height-24);
+    --uds-toggle-knob-small: var(--uds-icons-12);
+    --uds-toggle-knob-medium: var(--uds-icons-16);
+    --uds-toggle-knob-large: var(--uds-icons-20);
 
 
     /* Palette */
@@ -652,7 +711,7 @@
     --uds-fields-text-secondary-placeholder: light-dark(var(--uds-palette-gray-500), var(--uds-palette-gray-600));
     --uds-fields-text-danger-placeholder: light-dark(var(--uds-palette-gray-500), var(--uds-palette-gray-600));
 
-    --uds-focus-width: 2px;
+    --uds-focus-width: var(--uds-stroke-2);
     --uds-focus-ring-offset: 1px;
     --uds-focus-ring: light-dark(var(--uds-palette-blue-opaque-50), var(--uds-palette-blue-opaque-50));
     --uds-fields-focus-halo: light-dark(var(--uds-palette-blue-opaque-30), var(--uds-palette-blue-opaque-30));

@@ -79,7 +79,7 @@
 
 .textarea {
     display: none;
-    line-height: var(--uds-height-text);
+    line-height: var(--uds-control-height-text);
     field-sizing: content;
     resize: none;
 }
@@ -90,7 +90,7 @@
     transform: translateY(-50%);
     display: inline-flex;
     align-items: center;
-    gap: var(--uds-gap-tiny);
+    gap: var(--uds-gap-extra-small);
     color: inherit;
     line-height: 0;
     cursor: default;
@@ -119,7 +119,7 @@
 }
 
 .description {
-    margin-top: var(--uds-gap-tiny);
+    margin-top: var(--uds-gap-extra-small);
     color: var(--uds-general-text-light);
     font-size: 12px;
     opacity: 0.75;
@@ -131,17 +131,17 @@
 /* Sizes */
 
 .input-container.input--small .content {
-    min-height: var(--uds-height-small);
+    min-height: var(--uds-control-height-small);
     border-radius: var(--uds-radius-small);
 }
 
 .input-container.input--medium .content {
-    min-height: var(--uds-height-medium);
+    min-height: var(--uds-control-height-medium);
     border-radius: var(--uds-radius-medium);
 }
 
 .input-container.input--large .content {
-    min-height: var(--uds-height-large);
+    min-height: var(--uds-control-height-large);
     border-radius: var(--uds-radius-large);
 }
 

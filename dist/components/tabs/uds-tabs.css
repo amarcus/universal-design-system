@@ -35,8 +35,8 @@
 /* Level 2 - Body tab */
 
 .tabs--l2 {
-    padding: var(--uds-padding-tiny);
-    gap: var(--uds-gap-tiny);
+    padding: var(--uds-padding-extra-small);
+    gap: var(--uds-gap-extra-small);
     background-color: var(--uds-tabs-backs-secondary-default);
     border-radius: var(--uds-radius-large);
 }
@@ -45,7 +45,7 @@
 /* Level 3 - Section tab */
 
 .tabs--l3 {
-    gap: var(--uds-gap-tiny);
+    gap: var(--uds-gap-extra-small);
 }
 
 

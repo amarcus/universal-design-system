@@ -10,7 +10,7 @@
     align-items: center;
     box-sizing: border-box;
     gap: var(--uds-gap-small);
-    padding: 0 var(--uds-padding-medium);
+    padding: 0 var(--uds-tag-padding-medium);
     border: 1px solid transparent;
     border-radius: var(--uds-radius-round);
     font-family: var(--uds-font-sans);
@@ -31,8 +31,8 @@
 
 .icon {
     display: inline-flex;
-    width: 16px;
-    height: 16px;
+    width: var(--uds-tag-icon);
+    height: var(--uds-tag-icon);
 }
 
 .icon ::slotted(*) {
@@ -43,8 +43,8 @@
 .remove {
     display: inline-block;
     flex-shrink: 0;
-    width: 16px;
-    height: 16px;
+    width: var(--uds-tag-remove-medium);
+    height: var(--uds-tag-remove-medium);
     padding: 0;
     border: none;
     color: inherit;
@@ -67,22 +67,27 @@
 /* Sizes */
 
 .tag--small {
-    height: 20px;
-    padding: 0 var(--uds-padding-medium-compact);
+    height: var(--uds-tag-height-small);
+    padding: 0 var(--uds-tag-padding-small);
 }
 
 .tag--small .remove {
-    width: 12px;
-    height: 12px;
+    width: var(--uds-tag-remove-small);
+    height: var(--uds-tag-remove-small);
 }
 
 .tag--medium {
-    height: 24px;
+    height: var(--uds-tag-height-medium);
 }
 
 .tag--large {
-    height: 28px;
-    padding: 0 var(--uds-padding-large);
+    height: var(--uds-tag-height-large);
+    padding: 0 var(--uds-tag-padding-large);
+}
+
+.tag--large .remove {
+    width: var(--uds-tag-remove-large);
+    height: var(--uds-tag-remove-large);
 }
 
 

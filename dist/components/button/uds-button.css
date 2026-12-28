@@ -119,28 +119,28 @@
     font-size: var(--uds-font-size-small);
     border-radius: var(--uds-button-radius, var(--uds-radius-small));
     padding: var(--uds-button-padding-y, var(--uds-padding-small)) var(--uds-button-padding-x, calc(var(--uds-padding-small) - 1px));
-    height: var(--uds-button-height, var(--uds-height-small));
+    height: var(--uds-button-height, var(--uds-control-height-small));
 }
 
 .button--medium {
     font-size: var(--uds-font-size-medium);
     border-radius: var(--uds-button-radius, var(--uds-radius-medium));
     padding: var(--uds-padding-medium) calc(var(--uds-padding-medium) - 1px);
-    height: var(--uds-height-medium);
+    height: var(--uds-control-height-medium);
 }
 
 .button--large {
     font-size: var(--uds-font-size-large);
     border-radius: var(--uds-button-radius, var(--uds-radius-large));
     padding: var(--uds-padding-large) calc(var(--uds-padding-large) - 1px);
-    height: var(--uds-height-large);
+    height: var(--uds-control-height-large);
 }
 
-.button--small:not(.button--text) .counter {
+.button--small .counter {
     margin-right: 2px;
 }
 
-.button--small:not(.button--text) .label {
+.button--small .label {
     padding: 0 2px;
 }
 
@@ -400,7 +400,7 @@
     border-color: transparent;
     border-width: 0;
     padding: 0;
-    height: var(--uds-button-height, var(--uds-height-text));
+    height: var(--uds-button-height, var(--uds-control-height-text));
 }
 
 /* Text - Primary */

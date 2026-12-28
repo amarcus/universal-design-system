@@ -20,7 +20,7 @@
 }
 
 .split-button.split-button--text {
-    gap: var(--uds-gap-tiny);
+    gap: var(--uds-gap-extra-small);
     height: auto;
 }
 
@@ -29,17 +29,17 @@
 
 .split-button--small {
     border-radius: var(--uds-radius-small);
-    height: var(--uds-height-small);
+    height: var(--uds-control-height-small);
 }
 
 .split-button--medium {
     border-radius: var(--uds-radius-medium);
-    height: var(--uds-height-medium);
+    height: var(--uds-control-height-medium);
 }
 
 .split-button--large {
     border-radius: var(--uds-radius-large);
-    height: var(--uds-height-large);
+    height: var(--uds-control-height-large);
 }
 
 

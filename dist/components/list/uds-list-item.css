@@ -17,7 +17,7 @@
     font-size: var(--uds-font-size-medium);
     border-radius: var(--uds-radius-medium);
     padding: calc(var(--uds-padding-medium) - 1px);
-    min-height: var(--uds-height-medium);
+    min-height: var(--uds-control-height-medium);
     box-sizing: border-box;
     cursor: pointer;
     border: 1px solid transparent;

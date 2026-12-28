@@ -17,7 +17,7 @@
 }
 
 .content {
-    --row-height: var(--uds-height-text);
+    --row-height: var(--uds-control-height-text);
 
     display: flex;
     align-items: flex-start;
@@ -66,7 +66,7 @@
 .input {
     flex: 1 1 60px;
     min-width: 60px;
-    height: var(--uds-height-text);
+    height: var(--uds-control-height-text);
     padding: 0;
     border: none;
     background: transparent;
@@ -81,7 +81,7 @@
     display: inline-flex;
     flex: none;
     align-items: center;
-    gap: var(--uds-gap-tiny);
+    gap: var(--uds-gap-extra-small);
     height: var(--row-height);
     margin-left: var(--uds-padding-medium);
     color: inherit;
@@ -99,7 +99,7 @@
 .button {
     display: inline-flex;
     align-items: center;
-    gap: var(--uds-gap-tiny);
+    gap: var(--uds-gap-extra-small);
 }
 
 .chevron {
@@ -116,7 +116,7 @@
 }
 
 .description {
-    margin-top: var(--uds-gap-tiny);
+    margin-top: var(--uds-gap-extra-small);
     color: var(--uds-general-text-light);
     font-size: 12px;
     opacity: 0.75;
@@ -132,19 +132,19 @@
 /* Sizes */
 
 .combo-box--small .content {
-    min-height: var(--uds-height-small);
+    min-height: var(--uds-control-height-small);
     padding: calc(var(--uds-padding-small) - 1px);
     border-radius: var(--uds-radius-small);
 }
 
 .combo-box--medium .content {
-    min-height: var(--uds-height-medium);
+    min-height: var(--uds-control-height-medium);
     padding: calc(var(--uds-padding-medium) - 1px);
     border-radius: var(--uds-radius-medium);
 }
 
 .combo-box--large .content {
-    min-height: var(--uds-height-large);
+    min-height: var(--uds-control-height-large);
     padding: calc(var(--uds-padding-large) - 1px);
     border-radius: var(--uds-radius-large);
 }
