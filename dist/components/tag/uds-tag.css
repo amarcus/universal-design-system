@@ -14,7 +14,7 @@
     border: 1px solid transparent;
     border-radius: var(--uds-radius-round);
     font-family: var(--uds-font-sans);
-    font-size: var(--uds-font-size-label-normal);
+    font-size: var(--uds-control-font-size-label);
     line-height: 1.2;
     white-space: nowrap;
     cursor: default;
@@ -109,9 +109,11 @@
     color: var(--uds-tags-text-primary-default);
 }
 
-.tag--fill.tag--primary.tag--interactive:hover {
-    background-color: var(--uds-tags-backs-primary-hover);
-    color: var(--uds-tags-text-primary-hover);
+@media (hover: hover) {
+    .tag--fill.tag--primary.tag--interactive:hover {
+        background-color: var(--uds-tags-backs-primary-hover);
+        color: var(--uds-tags-text-primary-hover);
+    }
 }
 
 .tag--fill.tag--primary.tag--interactive:active {
@@ -132,9 +134,11 @@
     color: var(--uds-tags-text-secondary-default);
 }
 
-.tag--fill.tag--secondary.tag--interactive:hover {
-    background-color: var(--uds-tags-backs-secondary-hover);
-    color: var(--uds-tags-text-secondary-hover);
+@media (hover: hover) {
+    .tag--fill.tag--secondary.tag--interactive:hover {
+        background-color: var(--uds-tags-backs-secondary-hover);
+        color: var(--uds-tags-text-secondary-hover);
+    }
 }
 
 .tag--fill.tag--secondary.tag--interactive:active {
@@ -156,9 +160,11 @@
     color: var(--uds-tags-text-primary-opaque-default);
 }
 
-.tag--outline.tag--primary.tag--interactive:hover {
-    background-color: var(--uds-tags-backs-primary-opaque-hover);
-    color: var(--uds-tags-text-primary-opaque-hover);
+@media (hover: hover) {
+    .tag--outline.tag--primary.tag--interactive:hover {
+        background-color: var(--uds-tags-backs-primary-opaque-hover);
+        color: var(--uds-tags-text-primary-opaque-hover);
+    }
 }
 
 .tag--outline.tag--primary.tag--interactive:active {
@@ -181,9 +187,11 @@
     color: var(--uds-tags-text-secondary-opaque-default);
 }
 
-.tag--outline.tag--secondary.tag--interactive:hover {
-    background-color: var(--uds-tags-backs-secondary-opaque-hover);
-    color: var(--uds-tags-text-secondary-opaque-hover);
+@media (hover: hover) {
+    .tag--outline.tag--secondary.tag--interactive:hover {
+        background-color: var(--uds-tags-backs-secondary-opaque-hover);
+        color: var(--uds-tags-text-secondary-opaque-hover);
+    }
 }
 
 .tag--outline.tag--secondary.tag--interactive:active {

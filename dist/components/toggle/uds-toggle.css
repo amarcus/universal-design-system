@@ -12,7 +12,7 @@
     gap: var(--uds-gap-extra-small);
     box-sizing: border-box;
     font-family: var(--uds-font-sans);
-    font-size: var(--uds-font-size-medium);
+    font-size: var(--uds-control-font-size-label);
     line-height: 1.2;
     cursor: pointer;
     user-select: none;
@@ -51,8 +51,7 @@
     display: inline-flex;
     width: 100%;
     flex: 0 0 auto;
-    margin: var(--uds-padding-extra-small) 0;
-    padding: var(--uds-padding-extra-small);
+    padding: var(--uds-toggle-track-padding);
     border-radius: var(--uds-radius-round);
     box-sizing: border-box;
     transition: background-color 0.2s, opacity 0.2s;
@@ -115,7 +114,7 @@
 .description {
     white-space: normal;
     max-width: 100%;
-    font-size: 12px;
+    font-size: var(--uds-control-font-size-description);
     opacity: 0.75;
     overflow-wrap: break-word;
 }
@@ -142,7 +141,7 @@
 }
 
 .toggle--small .input:checked + .switch-wrapper .thumb {
-    transform: translateX(calc(var(--uds-toggle-track-width-small) - var(--uds-toggle-knob-small) - 2 * var(--uds-padding-extra-small)));
+    transform: translateX(calc(var(--uds-toggle-track-width-small) - var(--uds-toggle-knob-small) - 2 * var(--uds-toggle-track-padding)));
 }
 
 .toggle--small .wrapper {
@@ -155,7 +154,6 @@
 
 :host:has(.toggle--small) .description {
     padding: 0 var(--uds-padding-extra-small);
-    margin-top: calc(-1 * var(--uds-padding-extra-small));
 }
 
 .toggle--small .counter {
@@ -177,7 +175,7 @@
 }
 
 .toggle--medium .input:checked + .switch-wrapper .thumb {
-    transform: translateX(calc(var(--uds-toggle-track-width-medium) - var(--uds-toggle-knob-medium) - 2 * var(--uds-padding-extra-small)));
+    transform: translateX(calc(var(--uds-toggle-track-width-medium) - var(--uds-toggle-knob-medium) - 2 * var(--uds-toggle-track-padding)));
 }
 
 .toggle--medium .wrapper {
@@ -190,7 +188,6 @@
 
 :host:has(.toggle--medium) .description {
     padding: 0 var(--uds-padding-small);
-    margin-top: calc(-1 * var(--uds-padding-small));
 }
 
 .toggle--medium .counter {
@@ -212,7 +209,7 @@
 }
 
 .toggle--large .input:checked + .switch-wrapper .thumb {
-    transform: translateX(calc(var(--uds-toggle-track-width-large) - var(--uds-toggle-knob-large) - 2 * var(--uds-padding-extra-small)));
+    transform: translateX(calc(var(--uds-toggle-track-width-large) - var(--uds-toggle-knob-large) - 2 * var(--uds-toggle-track-padding)));
 }
 
 .toggle--large .label {
@@ -221,7 +218,6 @@
 
 :host:has(.toggle--large) .description {
     padding: 0 var(--uds-padding-small);
-    margin-top: calc(-1 * var(--uds-padding-medium));
 }
 
 .toggle--large .counter {
@@ -247,16 +243,22 @@
     background-color: var(--uds-toggle-knobs-off-default);
 }
 
-.toggle:hover {
-    color: var(--uds-toggle-text-off-hover);
+@media (hover: hover) {
+    .toggle:hover {
+        color: var(--uds-toggle-text-off-hover);
+    }
 }
 
-.toggle:hover .switch {
-    background-color: var(--uds-toggle-backs-off-hover);
+@media (hover: hover) {
+    .toggle:hover .switch {
+        background-color: var(--uds-toggle-backs-off-hover);
+    }
 }
 
-.toggle:hover .thumb {
-    background-color: var(--uds-toggle-knobs-off-hover);
+@media (hover: hover) {
+    .toggle:hover .thumb {
+        background-color: var(--uds-toggle-knobs-off-hover);
+    }
 }
 
 .toggle:active {
@@ -298,16 +300,22 @@
     background-color: var(--uds-toggle-knobs-on-default);
 }
 
-.toggle:has(.input:checked:not(:disabled)):hover {
-    color: var(--uds-toggle-text-on-hover);
+@media (hover: hover) {
+    .toggle:has(.input:checked:not(:disabled)):hover {
+        color: var(--uds-toggle-text-on-hover);
+    }
 }
 
-.toggle:has(.input:checked:not(:disabled)):hover .switch {
-    background-color: var(--uds-toggle-backs-on-hover);
+@media (hover: hover) {
+    .toggle:has(.input:checked:not(:disabled)):hover .switch {
+        background-color: var(--uds-toggle-backs-on-hover);
+    }
 }
 
-.toggle:has(.input:checked:not(:disabled)):hover .thumb {
-    background-color: var(--uds-toggle-knobs-on-hover);
+@media (hover: hover) {
+    .toggle:has(.input:checked:not(:disabled)):hover .thumb {
+        background-color: var(--uds-toggle-knobs-on-hover);
+    }
 }
 
 .toggle:has(.input:checked:not(:disabled)):active {

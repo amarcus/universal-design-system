@@ -11,12 +11,12 @@
     align-items: center;
     justify-content: space-between;
     white-space: nowrap;
-    gap: 0;
+    gap: var(--uds-gap-small);
     line-height: 1.2;
     font-family: var(--uds-font-sans);
-    font-size: var(--uds-font-size-medium);
-    border-radius: var(--uds-radius-medium);
-    padding: calc(var(--uds-padding-medium) - 1px);
+    font-size: var(--uds-control-font-size-label);
+    border-radius: var(--uds-control-radius-medium);
+    padding: calc(var(--uds-control-padding-medium) - 1px);
     min-height: var(--uds-control-height-medium);
     box-sizing: border-box;
     cursor: pointer;
@@ -40,7 +40,7 @@
     display: inline-flex;
     align-items: center;
     justify-content: start;
-    gap: 4px;
+    gap: var(--uds-gap-small);
     flex: 1;
 }
 
@@ -50,11 +50,10 @@
     align-items: center;
     justify-content: end;
     white-space: nowrap;
-    gap: 4px;
+    gap: var(--uds-gap-small);
 }
 
 .label {
-    padding: 0 4px;
     text-align: left;
 }
 
@@ -66,7 +65,6 @@
 
 .note {
     opacity: 0.75;
-    margin-right: 4px;
 }
 
 .content {
@@ -77,9 +75,7 @@
 }
 
 .description {
-    margin-top: 2px;
-    font-size: 12px;
-    padding: 0 4px;
+    font-size: var(--uds-control-font-size-description);
     text-align: left;
     opacity: 0.75;
     line-height: 1.2;
@@ -153,9 +149,11 @@
     color: var(--uds-list-text-primary-default);
 }
 
-.list-item--fill.list-item--primary:hover {
-    background-color: var(--uds-list-backs-primary-hover);
-    color: var(--uds-list-text-primary-hover);
+@media (hover: hover) {
+    .list-item--fill.list-item--primary:hover {
+        background-color: var(--uds-list-backs-primary-hover);
+        color: var(--uds-list-text-primary-hover);
+    }
 }
 
 .list-item--fill.list-item--primary:active,
@@ -181,9 +179,11 @@
     color: var(--uds-list-text-secondary-default);
 }
 
-.list-item--fill.list-item--secondary:hover {
-    background-color: var(--uds-list-backs-secondary-hover);
-    color: var(--uds-list-text-secondary-hover);
+@media (hover: hover) {
+    .list-item--fill.list-item--secondary:hover {
+        background-color: var(--uds-list-backs-secondary-hover);
+        color: var(--uds-list-text-secondary-hover);
+    }
 }
 
 .list-item--fill.list-item--secondary:active,
@@ -209,10 +209,12 @@
     color: var(--uds-list-text-primary-opaque-default);
 }
 
-.list-item--outline.list-item--primary:hover {
-    background-color: var(--uds-list-backs-primary-opaque-hover);
-    border-color: var(--uds-list-borders-primary-default);
-    color: var(--uds-list-text-primary-opaque-hover);
+@media (hover: hover) {
+    .list-item--outline.list-item--primary:hover {
+        background-color: var(--uds-list-backs-primary-opaque-hover);
+        border-color: var(--uds-list-borders-primary-default);
+        color: var(--uds-list-text-primary-opaque-hover);
+    }
 }
 
 .list-item--outline.list-item--primary:active,
@@ -241,10 +243,12 @@
     color: var(--uds-list-text-secondary-opaque-default);
 }
 
-.list-item--outline.list-item--secondary:hover {
-    background-color: var(--uds-list-backs-secondary-opaque-hover);
-    border-color: var(--uds-list-borders-secondary-default);
-    color: var(--uds-list-text-secondary-opaque-hover);
+@media (hover: hover) {
+    .list-item--outline.list-item--secondary:hover {
+        background-color: var(--uds-list-backs-secondary-opaque-hover);
+        border-color: var(--uds-list-borders-secondary-default);
+        color: var(--uds-list-text-secondary-opaque-hover);
+    }
 }
 
 .list-item--outline.list-item--secondary:active,
@@ -273,9 +277,11 @@
     color: var(--uds-list-text-primary-opaque-default);
 }
 
-.list-item--ghost.list-item--primary:hover {
-    background-color: var(--uds-list-backs-primary-opaque-hover);
-    color: var(--uds-list-text-primary-opaque-hover);
+@media (hover: hover) {
+    .list-item--ghost.list-item--primary:hover {
+        background-color: var(--uds-list-backs-primary-opaque-hover);
+        color: var(--uds-list-text-primary-opaque-hover);
+    }
 }
 
 .list-item--ghost.list-item--primary:active,
@@ -301,9 +307,11 @@
     color: var(--uds-list-text-secondary-opaque-default);
 }
 
-.list-item--ghost.list-item--secondary:hover {
-    background-color: var(--uds-list-backs-secondary-opaque-hover);
-    color: var(--uds-list-text-secondary-opaque-hover);
+@media (hover: hover) {
+    .list-item--ghost.list-item--secondary:hover {
+        background-color: var(--uds-list-backs-secondary-opaque-hover);
+        color: var(--uds-list-text-secondary-opaque-hover);
+    }
 }
 
 .list-item--ghost.list-item--secondary:active,
@@ -335,8 +343,10 @@
     color: var(--uds-list-text-primary-opaque-default);
 }
 
-.list-item--text.list-item--primary:hover {
-    color: var(--uds-list-text-primary-opaque-hover);
+@media (hover: hover) {
+    .list-item--text.list-item--primary:hover {
+        color: var(--uds-list-text-primary-opaque-hover);
+    }
 }
 
 .list-item--text.list-item--primary:active,
@@ -358,8 +368,10 @@
     color: var(--uds-list-text-secondary-opaque-default);
 }
 
-.list-item--text.list-item--secondary:hover {
-    color: var(--uds-list-text-secondary-opaque-hover);
+@media (hover: hover) {
+    .list-item--text.list-item--secondary:hover {
+        color: var(--uds-list-text-secondary-opaque-hover);
+    }
 }
 
 .list-item--text.list-item--secondary:active,
@@ -386,8 +398,8 @@
 
 .checkmark {
     position: relative;
-    height: 18px;
-    width: 18px;
+    height: 20px;
+    width: 20px;
     flex-shrink: 0;
     transition: all 0.2s ease-in-out;
     opacity: 0;
@@ -397,8 +409,8 @@
     display: block;
     content: "";
     position: absolute;
-    left: 3px;
-    top: 3px;
+    left: 4px;
+    top: 4px;
     width: 12px;
     height: 12px;
     background-color: currentColor;
@@ -463,9 +475,11 @@
     background-color: var(--uds-list-text-primary-default);
 }
 
-.list-item--primary.list-item--fill:hover .checkmark::after,
-.list-item--primary.list-item--fill:hover .chevron::before {
-    background-color: var(--uds-list-text-primary-hover);
+@media (hover: hover) {
+    .list-item--primary.list-item--fill:hover .checkmark::after,
+    .list-item--primary.list-item--fill:hover .chevron::before {
+        background-color: var(--uds-list-text-primary-hover);
+    }
 }
 
 .list-item--primary.list-item--fill:active .checkmark::after,
@@ -492,9 +506,11 @@
     background-color: var(--uds-list-text-secondary-default);
 }
 
-.list-item--secondary.list-item--fill:hover .checkmark::after,
-.list-item--secondary.list-item--fill:hover .chevron::before {
-    background-color: var(--uds-list-text-secondary-hover);
+@media (hover: hover) {
+    .list-item--secondary.list-item--fill:hover .checkmark::after,
+    .list-item--secondary.list-item--fill:hover .chevron::before {
+        background-color: var(--uds-list-text-secondary-hover);
+    }
 }
 
 .list-item--secondary.list-item--fill:active .checkmark::after,
@@ -525,13 +541,15 @@
     background-color: var(--uds-list-text-primary-opaque-default);
 }
 
-.list-item--primary.list-item--outline:hover .checkmark::after,
-.list-item--primary.list-item--ghost:hover .checkmark::after,
-.list-item--primary.list-item--text:hover .checkmark::after,
-.list-item--primary.list-item--outline:hover .chevron::before,
-.list-item--primary.list-item--ghost:hover .chevron::before,
-.list-item--primary.list-item--text:hover .chevron::before {
-    background-color: var(--uds-list-text-primary-opaque-hover);
+@media (hover: hover) {
+    .list-item--primary.list-item--outline:hover .checkmark::after,
+    .list-item--primary.list-item--ghost:hover .checkmark::after,
+    .list-item--primary.list-item--text:hover .checkmark::after,
+    .list-item--primary.list-item--outline:hover .chevron::before,
+    .list-item--primary.list-item--ghost:hover .chevron::before,
+    .list-item--primary.list-item--text:hover .chevron::before {
+        background-color: var(--uds-list-text-primary-opaque-hover);
+    }
 }
 
 .list-item--primary.list-item--outline:active .checkmark::after,
@@ -578,13 +596,15 @@
     background-color: var(--uds-list-text-secondary-opaque-default);
 }
 
-.list-item--secondary.list-item--outline:hover .checkmark::after,
-.list-item--secondary.list-item--ghost:hover .checkmark::after,
-.list-item--secondary.list-item--text:hover .checkmark::after,
-.list-item--secondary.list-item--outline:hover .chevron::before,
-.list-item--secondary.list-item--ghost:hover .chevron::before,
-.list-item--secondary.list-item--text:hover .chevron::before {
-    background-color: var(--uds-list-text-secondary-opaque-hover);
+@media (hover: hover) {
+    .list-item--secondary.list-item--outline:hover .checkmark::after,
+    .list-item--secondary.list-item--ghost:hover .checkmark::after,
+    .list-item--secondary.list-item--text:hover .checkmark::after,
+    .list-item--secondary.list-item--outline:hover .chevron::before,
+    .list-item--secondary.list-item--ghost:hover .chevron::before,
+    .list-item--secondary.list-item--text:hover .chevron::before {
+        background-color: var(--uds-list-text-secondary-opaque-hover);
+    }
 }
 
 .list-item--secondary.list-item--outline:active .checkmark::after,

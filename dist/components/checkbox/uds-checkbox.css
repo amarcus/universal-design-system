@@ -85,7 +85,7 @@ label {
 .description {
     white-space: normal;
     max-width: 100%;
-    font-size: 12px;
+    font-size: var(--uds-control-font-size-description);
     overflow-wrap: anywhere;
 }
 
@@ -97,24 +97,24 @@ label {
 /* Sizes */
 
 .checkbox-container.checkbox--small {
-    font-size: var(--uds-font-size-small);
+    font-size: var(--uds-control-font-size-label);
     min-height: var(--uds-control-height-small);
-    border-radius: var(--uds-radius-small);
-    padding: calc(var(--uds-padding-small) - 1px);
+    border-radius: var(--uds-control-radius-small);
+    padding: calc(var(--uds-control-padding-small) - 1px);
 }
 
 .checkbox-container.checkbox--medium {
-    font-size: var(--uds-font-size-medium);
+    font-size: var(--uds-control-font-size-label);
     min-height: var(--uds-control-height-medium);
-    border-radius: var(--uds-radius-medium);
-    padding: calc(var(--uds-padding-medium) - 1px);
+    border-radius: var(--uds-control-radius-medium);
+    padding: calc(var(--uds-control-padding-medium) - 1px);
 }
 
 .checkbox-container.checkbox--large {
-    font-size: var(--uds-font-size-large);
+    font-size: var(--uds-control-font-size-label);
     min-height: var(--uds-control-height-large);
-    border-radius: var(--uds-radius-large);
-    padding: calc(var(--uds-padding-large) - 1px);
+    border-radius: var(--uds-control-radius-large);
+    padding: calc(var(--uds-control-padding-large) - 1px);
 }
 
 .checkbox-container.checkbox--text {
@@ -190,9 +190,11 @@ label {
     color: var(--uds-button-text-primary-default);
 }
 
-.checkbox--primary.checkbox--fill:hover {
-    background-color: var(--uds-button-backs-primary-hover);
-    color: var(--uds-button-text-primary-hover);
+@media (hover: hover) {
+    .checkbox--primary.checkbox--fill:hover {
+        background-color: var(--uds-button-backs-primary-hover);
+        color: var(--uds-button-text-primary-hover);
+    }
 }
 
 .checkbox--primary.checkbox--fill:active,
@@ -213,9 +215,11 @@ label {
     color: var(--uds-button-text-secondary-default);
 }
 
-.checkbox--secondary.checkbox--fill:hover {
-    background-color: var(--uds-button-backs-secondary-hover);
-    color: var(--uds-button-text-secondary-hover);
+@media (hover: hover) {
+    .checkbox--secondary.checkbox--fill:hover {
+        background-color: var(--uds-button-backs-secondary-hover);
+        color: var(--uds-button-text-secondary-hover);
+    }
 }
 
 .checkbox--secondary.checkbox--fill:active,
@@ -236,9 +240,11 @@ label {
     color: var(--uds-button-text-danger-default);
 }
 
-.checkbox--danger.checkbox--fill:hover {
-    background-color: var(--uds-button-backs-danger-hover);
-    color: var(--uds-button-text-danger-hover);
+@media (hover: hover) {
+    .checkbox--danger.checkbox--fill:hover {
+        background-color: var(--uds-button-backs-danger-hover);
+        color: var(--uds-button-text-danger-hover);
+    }
 }
 
 .checkbox--danger.checkbox--fill:active,
@@ -265,9 +271,11 @@ label {
     color: var(--uds-button-text-primary-opaque-default);
 }
 
-.checkbox--primary.checkbox--outline:hover {
-    background-color: var(--uds-button-backs-primary-opaque-hover);
-    color: var(--uds-button-text-primary-opaque-hover);
+@media (hover: hover) {
+    .checkbox--primary.checkbox--outline:hover {
+        background-color: var(--uds-button-backs-primary-opaque-hover);
+        color: var(--uds-button-text-primary-opaque-hover);
+    }
 }
 
 .checkbox--primary.checkbox--outline:active,
@@ -289,9 +297,11 @@ label {
     color: var(--uds-button-text-secondary-opaque-default);
 }
 
-.checkbox--secondary.checkbox--outline:hover {
-    background-color: var(--uds-button-backs-secondary-opaque-hover);
-    color: var(--uds-button-text-secondary-opaque-hover);
+@media (hover: hover) {
+    .checkbox--secondary.checkbox--outline:hover {
+        background-color: var(--uds-button-backs-secondary-opaque-hover);
+        color: var(--uds-button-text-secondary-opaque-hover);
+    }
 }
 
 .checkbox--secondary.checkbox--outline:active,
@@ -313,9 +323,11 @@ label {
     color: var(--uds-button-text-danger-opaque-default);
 }
 
-.checkbox--danger.checkbox--outline:hover {
-    background-color: var(--uds-button-backs-danger-opaque-hover);
-    color: var(--uds-button-text-danger-opaque-hover);
+@media (hover: hover) {
+    .checkbox--danger.checkbox--outline:hover {
+        background-color: var(--uds-button-backs-danger-opaque-hover);
+        color: var(--uds-button-text-danger-opaque-hover);
+    }
 }
 
 .checkbox--danger.checkbox--outline:active,
@@ -336,9 +348,11 @@ label {
     color: var(--uds-button-text-primary-opaque-default);
 }
 
-.checkbox--primary.checkbox--ghost:hover {
-    background-color: var(--uds-button-backs-primary-opaque-hover);
-    color: var(--uds-button-text-primary-opaque-hover);
+@media (hover: hover) {
+    .checkbox--primary.checkbox--ghost:hover {
+        background-color: var(--uds-button-backs-primary-opaque-hover);
+        color: var(--uds-button-text-primary-opaque-hover);
+    }
 }
 
 .checkbox--primary.checkbox--ghost:active,
@@ -358,9 +372,11 @@ label {
     color: var(--uds-button-text-secondary-opaque-default);
 }
 
-.checkbox--secondary.checkbox--ghost:hover {
-    background-color: var(--uds-button-backs-secondary-opaque-hover);
-    color: var(--uds-button-text-secondary-opaque-hover);
+@media (hover: hover) {
+    .checkbox--secondary.checkbox--ghost:hover {
+        background-color: var(--uds-button-backs-secondary-opaque-hover);
+        color: var(--uds-button-text-secondary-opaque-hover);
+    }
 }
 
 .checkbox--secondary.checkbox--ghost:active,
@@ -380,9 +396,11 @@ label {
     color: var(--uds-button-text-danger-opaque-default);
 }
 
-.checkbox--danger.checkbox--ghost:hover {
-    background-color: var(--uds-button-backs-danger-opaque-hover);
-    color: var(--uds-button-text-danger-opaque-hover);
+@media (hover: hover) {
+    .checkbox--danger.checkbox--ghost:hover {
+        background-color: var(--uds-button-backs-danger-opaque-hover);
+        color: var(--uds-button-text-danger-opaque-hover);
+    }
 }
 
 .checkbox--danger.checkbox--ghost:active,
@@ -402,8 +420,10 @@ label {
     color: var(--uds-button-text-secondary-opaque-default);
 }
 
-.checkbox--primary.checkbox--text:hover {
-    color: var(--uds-button-text-secondary-opaque-hover);
+@media (hover: hover) {
+    .checkbox--primary.checkbox--text:hover {
+        color: var(--uds-button-text-secondary-opaque-hover);
+    }
 }
 
 .checkbox--primary.checkbox--text:active,
@@ -421,8 +441,10 @@ label {
     color: var(--uds-button-text-secondary-opaque-default);
 }
 
-.checkbox--secondary.checkbox--text:hover {
-    color: var(--uds-button-text-secondary-opaque-hover);
+@media (hover: hover) {
+    .checkbox--secondary.checkbox--text:hover {
+        color: var(--uds-button-text-secondary-opaque-hover);
+    }
 }
 
 .checkbox--secondary.checkbox--text:active,
@@ -440,8 +462,10 @@ label {
     color: var(--uds-button-text-danger-opaque-default);
 }
 
-.checkbox--danger.checkbox--text:hover {
-    color: var(--uds-button-text-danger-opaque-hover);
+@media (hover: hover) {
+    .checkbox--danger.checkbox--text:hover {
+        color: var(--uds-button-text-danger-opaque-hover);
+    }
 }
 
 .checkbox--danger.checkbox--text:active,
@@ -507,8 +531,10 @@ label {
     border-color: var(--uds-checks-borders-white-default);
 }
 
-.checkbox--primary.checkbox--fill:hover .checkmark {
-    background-color: var(--uds-checks-backs-blue-opaque-hover);
+@media (hover: hover) {
+    .checkbox--primary.checkbox--fill:hover .checkmark {
+        background-color: var(--uds-checks-backs-blue-opaque-hover);
+    }
 }
 
 .checkbox--primary.checkbox--fill:active .checkmark,
@@ -527,9 +553,11 @@ label {
     background-color: var(--uds-checks-backs-white-default);
 }
 
-.checkbox--primary.checkbox--fill:hover .input:checked ~ .checkmark,
-.checkbox--primary.checkbox--fill:hover .input:indeterminate ~ .checkmark {
-    background-color: var(--uds-checks-backs-white-hover);
+@media (hover: hover) {
+    .checkbox--primary.checkbox--fill:hover .input:checked ~ .checkmark,
+    .checkbox--primary.checkbox--fill:hover .input:indeterminate ~ .checkmark {
+        background-color: var(--uds-checks-backs-white-hover);
+    }
 }
 
 .checkbox--primary.checkbox--fill:active .input:checked ~ .checkmark,
@@ -549,9 +577,11 @@ label {
     background-color: var(--uds-checks-marks-blue-default);
 }
 
-.checkbox--primary.checkbox--fill:hover .input:checked ~ .checkmark::after,
-.checkbox--primary.checkbox--fill:hover .input:indeterminate ~ .checkmark::after {
-    background-color: var(--uds-checks-marks-blue-hover);
+@media (hover: hover) {
+    .checkbox--primary.checkbox--fill:hover .input:checked ~ .checkmark::after,
+    .checkbox--primary.checkbox--fill:hover .input:indeterminate ~ .checkmark::after {
+        background-color: var(--uds-checks-marks-blue-hover);
+    }
 }
 
 .checkbox--primary.checkbox--fill:active .input:checked ~ .checkmark::after,
@@ -572,8 +602,10 @@ label {
     border-color: var(--uds-checks-borders-gray-default);
 }
 
-.checkbox--secondary.checkbox--fill:hover .checkmark {
-    background-color: var(--uds-checks-backs-gray-opaque-hover);
+@media (hover: hover) {
+    .checkbox--secondary.checkbox--fill:hover .checkmark {
+        background-color: var(--uds-checks-backs-gray-opaque-hover);
+    }
 }
 
 .checkbox--secondary.checkbox--fill:active .checkmark,
@@ -592,9 +624,11 @@ label {
     background-color: var(--uds-checks-backs-white-default);
 }
 
-.checkbox--secondary.checkbox--fill:hover .input:checked ~ .checkmark,
-.checkbox--secondary.checkbox--fill:hover .input:indeterminate ~ .checkmark {
-    background-color: var(--uds-checks-backs-white-hover);
+@media (hover: hover) {
+    .checkbox--secondary.checkbox--fill:hover .input:checked ~ .checkmark,
+    .checkbox--secondary.checkbox--fill:hover .input:indeterminate ~ .checkmark {
+        background-color: var(--uds-checks-backs-white-hover);
+    }
 }
 
 .checkbox--secondary.checkbox--fill:active .input:checked ~ .checkmark,
@@ -614,9 +648,11 @@ label {
     background-color: var(--uds-checks-marks-gray-default);
 }
 
-.checkbox--secondary.checkbox--fill:hover .input:checked ~ .checkmark::after,
-.checkbox--secondary.checkbox--fill:hover .input:indeterminate ~ .checkmark::after {
-    background-color: var(--uds-checks-marks-gray-hover);
+@media (hover: hover) {
+    .checkbox--secondary.checkbox--fill:hover .input:checked ~ .checkmark::after,
+    .checkbox--secondary.checkbox--fill:hover .input:indeterminate ~ .checkmark::after {
+        background-color: var(--uds-checks-marks-gray-hover);
+    }
 }
 
 .checkbox--secondary.checkbox--fill:active .input:checked ~ .checkmark::after,
@@ -637,8 +673,10 @@ label {
     border-color: var(--uds-checks-borders-white-default);
 }
 
-.checkbox--danger.checkbox--fill:hover .checkmark {
-    background-color: var(--uds-checks-backs-red-opaque-hover);
+@media (hover: hover) {
+    .checkbox--danger.checkbox--fill:hover .checkmark {
+        background-color: var(--uds-checks-backs-red-opaque-hover);
+    }
 }
 
 .checkbox--danger.checkbox--fill:active .checkmark,
@@ -657,9 +695,11 @@ label {
     background-color: var(--uds-checks-backs-white-default);
 }
 
-.checkbox--danger.checkbox--fill:hover .input:checked ~ .checkmark,
-.checkbox--danger.checkbox--fill:hover .input:indeterminate ~ .checkmark {
-    background-color: var(--uds-checks-backs-white-hover);
+@media (hover: hover) {
+    .checkbox--danger.checkbox--fill:hover .input:checked ~ .checkmark,
+    .checkbox--danger.checkbox--fill:hover .input:indeterminate ~ .checkmark {
+        background-color: var(--uds-checks-backs-white-hover);
+    }
 }
 
 .checkbox--danger.checkbox--fill:active .input:checked ~ .checkmark,
@@ -679,9 +719,11 @@ label {
     background-color: var(--uds-checks-marks-red-default);
 }
 
-.checkbox--danger.checkbox--fill:hover .input:checked ~ .checkmark::after,
-.checkbox--danger.checkbox--fill:hover .input:indeterminate ~ .checkmark::after {
-    background-color: var(--uds-checks-marks-red-hover);
+@media (hover: hover) {
+    .checkbox--danger.checkbox--fill:hover .input:checked ~ .checkmark::after,
+    .checkbox--danger.checkbox--fill:hover .input:indeterminate ~ .checkmark::after {
+        background-color: var(--uds-checks-marks-red-hover);
+    }
 }
 
 .checkbox--danger.checkbox--fill:active .input:checked ~ .checkmark::after,
@@ -705,10 +747,12 @@ label {
     background-color: transparent;
 }
 
-.checkbox--primary.checkbox--outline:hover .checkmark,
-.checkbox--primary.checkbox--ghost:hover .checkmark,
-.checkbox--primary.checkbox--text:hover .checkmark {
-    background-color: var(--uds-checks-backs-blue-opaque-hover);
+@media (hover: hover) {
+    .checkbox--primary.checkbox--outline:hover .checkmark,
+    .checkbox--primary.checkbox--ghost:hover .checkmark,
+    .checkbox--primary.checkbox--text:hover .checkmark {
+        background-color: var(--uds-checks-backs-blue-opaque-hover);
+    }
 }
 
 .checkbox--primary.checkbox--outline:active .checkmark,
@@ -729,13 +773,15 @@ label {
     background-color: var(--uds-checks-marks-blue-default);
 }
 
-.checkbox--primary.checkbox--outline:hover .input:checked ~ .checkmark::after,
-.checkbox--primary.checkbox--outline:hover .input:indeterminate ~ .checkmark::after,
-.checkbox--primary.checkbox--ghost:hover .input:checked ~ .checkmark::after,
-.checkbox--primary.checkbox--ghost:hover .input:indeterminate ~ .checkmark::after,
-.checkbox--primary.checkbox--text:hover .input:checked ~ .checkmark::after,
-.checkbox--primary.checkbox--text:hover .input:indeterminate ~ .checkmark::after {
-    background-color: var(--uds-checks-marks-blue-hover);
+@media (hover: hover) {
+    .checkbox--primary.checkbox--outline:hover .input:checked ~ .checkmark::after,
+    .checkbox--primary.checkbox--outline:hover .input:indeterminate ~ .checkmark::after,
+    .checkbox--primary.checkbox--ghost:hover .input:checked ~ .checkmark::after,
+    .checkbox--primary.checkbox--ghost:hover .input:indeterminate ~ .checkmark::after,
+    .checkbox--primary.checkbox--text:hover .input:checked ~ .checkmark::after,
+    .checkbox--primary.checkbox--text:hover .input:indeterminate ~ .checkmark::after {
+        background-color: var(--uds-checks-marks-blue-hover);
+    }
 }
 
 .checkbox--primary.checkbox--outline:active .input:checked ~ .checkmark::after,
@@ -778,10 +824,12 @@ label {
     background-color: transparent;
 }
 
-.checkbox--secondary.checkbox--outline:hover .checkmark,
-.checkbox--secondary.checkbox--ghost:hover .checkmark,
-.checkbox--secondary.checkbox--text:hover .checkmark {
-    background-color: var(--uds-checks-backs-gray-opaque-hover);
+@media (hover: hover) {
+    .checkbox--secondary.checkbox--outline:hover .checkmark,
+    .checkbox--secondary.checkbox--ghost:hover .checkmark,
+    .checkbox--secondary.checkbox--text:hover .checkmark {
+        background-color: var(--uds-checks-backs-gray-opaque-hover);
+    }
 }
 
 .checkbox--secondary.checkbox--outline:active .checkmark,
@@ -802,13 +850,15 @@ label {
     background-color: var(--uds-checks-marks-gray-default);
 }
 
-.checkbox--secondary.checkbox--outline:hover .input:checked ~ .checkmark::after,
-.checkbox--secondary.checkbox--outline:hover .input:indeterminate ~ .checkmark::after,
-.checkbox--secondary.checkbox--ghost:hover .input:checked ~ .checkmark::after,
-.checkbox--secondary.checkbox--ghost:hover .input:indeterminate ~ .checkmark::after,
-.checkbox--secondary.checkbox--text:hover .input:checked ~ .checkmark::after,
-.checkbox--secondary.checkbox--text:hover .input:indeterminate ~ .checkmark::after {
-    background-color: var(--uds-checks-marks-gray-hover);
+@media (hover: hover) {
+    .checkbox--secondary.checkbox--outline:hover .input:checked ~ .checkmark::after,
+    .checkbox--secondary.checkbox--outline:hover .input:indeterminate ~ .checkmark::after,
+    .checkbox--secondary.checkbox--ghost:hover .input:checked ~ .checkmark::after,
+    .checkbox--secondary.checkbox--ghost:hover .input:indeterminate ~ .checkmark::after,
+    .checkbox--secondary.checkbox--text:hover .input:checked ~ .checkmark::after,
+    .checkbox--secondary.checkbox--text:hover .input:indeterminate ~ .checkmark::after {
+        background-color: var(--uds-checks-marks-gray-hover);
+    }
 }
 
 .checkbox--secondary.checkbox--outline:active .input:checked ~ .checkmark::after,
@@ -851,10 +901,12 @@ label {
     background-color: transparent;
 }
 
-.checkbox--danger.checkbox--outline:hover .checkmark,
-.checkbox--danger.checkbox--ghost:hover .checkmark,
-.checkbox--danger.checkbox--text:hover .checkmark {
-    background-color: var(--uds-checks-backs-red-opaque-hover);
+@media (hover: hover) {
+    .checkbox--danger.checkbox--outline:hover .checkmark,
+    .checkbox--danger.checkbox--ghost:hover .checkmark,
+    .checkbox--danger.checkbox--text:hover .checkmark {
+        background-color: var(--uds-checks-backs-red-opaque-hover);
+    }
 }
 
 .checkbox--danger.checkbox--outline:active .checkmark,
@@ -875,13 +927,15 @@ label {
     background-color: var(--uds-checks-marks-red-default);
 }
 
-.checkbox--danger.checkbox--outline:hover .input:checked ~ .checkmark::after,
-.checkbox--danger.checkbox--outline:hover .input:indeterminate ~ .checkmark::after,
-.checkbox--danger.checkbox--ghost:hover .input:checked ~ .checkmark::after,
-.checkbox--danger.checkbox--ghost:hover .input:indeterminate ~ .checkmark::after,
-.checkbox--danger.checkbox--text:hover .input:checked ~ .checkmark::after,
-.checkbox--danger.checkbox--text:hover .input:indeterminate ~ .checkmark::after {
-    background-color: var(--uds-checks-marks-red-hover);
+@media (hover: hover) {
+    .checkbox--danger.checkbox--outline:hover .input:checked ~ .checkmark::after,
+    .checkbox--danger.checkbox--outline:hover .input:indeterminate ~ .checkmark::after,
+    .checkbox--danger.checkbox--ghost:hover .input:checked ~ .checkmark::after,
+    .checkbox--danger.checkbox--ghost:hover .input:indeterminate ~ .checkmark::after,
+    .checkbox--danger.checkbox--text:hover .input:checked ~ .checkmark::after,
+    .checkbox--danger.checkbox--text:hover .input:indeterminate ~ .checkmark::after {
+        background-color: var(--uds-checks-marks-red-hover);
+    }
 }
 
 .checkbox--danger.checkbox--outline:active .input:checked ~ .checkmark::after,

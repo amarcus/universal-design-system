@@ -34,6 +34,10 @@ https://amarcus.github.io/universal-design-system/
 | Tabs | [Storybook](https://amarcus.github.io/universal-design-system/?path=/docs/components-tabs--docs) | [Docs](docs/tabs.md) |
 | Form | [Storybook](https://amarcus.github.io/universal-design-system/?path=/docs/components-form--docs) | [Docs](docs/form.md) |
 
+## Desktop and mobile
+
+Components switch to larger touch sizes on phones and tablets automatically. Force a mode with `uds-platform="mobile"` or `uds-platform="desktop"` on `<html>`. See [docs/platform.md](docs/platform.md).
+
 ## Example
 
 ```html

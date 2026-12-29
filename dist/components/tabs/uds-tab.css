@@ -156,7 +156,7 @@
 /* Level 1 - Browser-like tab */
 
 .tab--l1 {
-    font-size: var(--uds-font-size-medium);
+    font-size: var(--uds-tabs-font-size-browser);
     overflow: visible;
 }
 
@@ -214,7 +214,7 @@
     align-items: center;
     gap: var(--uds-gap-small);
     padding: var(--uds-padding-small) var(--uds-padding-medium);
-    height: var(--uds-control-height-small);
+    height: var(--uds-height-28);
     border-radius: var(--uds-radius-small);
     box-sizing: border-box;
 }
@@ -238,9 +238,11 @@
     text-align: left;
 }
 
-.tab--l1:hover .content {
-    background-color: var(--uds-tabs-backs-secondary-on-bar-hover);
-    color: var(--uds-tabs-text-secondary-hover);
+@media (hover: hover) {
+    .tab--l1:hover .content {
+        background-color: var(--uds-tabs-backs-secondary-on-bar-hover);
+        color: var(--uds-tabs-text-secondary-hover);
+    }
 }
 
 .tab--l1:active .content {
@@ -283,9 +285,9 @@
 /* Level 2 - Body tab */
 
 .tab--l2 {
-    font-size: var(--uds-font-size-medium);
+    font-size: var(--uds-tabs-font-size-body);
     padding: 0;
-    border-radius: var(--uds-radius-medium);
+    border-radius: var(--uds-control-radius-medium);
     color: var(--uds-tabs-text-secondary-default);
     background-color: transparent;
 }
@@ -302,7 +304,7 @@
     align-items: center;
     justify-content: center;
     padding: var(--uds-padding-medium-compact) var(--uds-padding-medium);
-    border-radius: var(--uds-radius-medium);
+    border-radius: var(--uds-control-radius-medium);
 }
 
 .tab--l2 .delimiter {
@@ -330,12 +332,16 @@
     height: 20px;
 }
 
-.tab--l2:hover {
-    color: var(--uds-tabs-text-secondary-hover);
+@media (hover: hover) {
+    .tab--l2:hover {
+        color: var(--uds-tabs-text-secondary-hover);
+    }
 }
 
-.tab--l2:hover .wrapper {
-    background-color: var(--uds-tabs-backs-secondary-on-bar-hover);
+@media (hover: hover) {
+    .tab--l2:hover .wrapper {
+        background-color: var(--uds-tabs-backs-secondary-on-bar-hover);
+    }
 }
 
 .tab--l2:active {
@@ -366,9 +372,9 @@
 /* Level 3 - Section tab */
 
 .tab--l3 {
-    font-size: 14px;
+    font-size: var(--uds-tabs-font-size-section);
     height: var(--uds-control-height-small);
-    border-radius: var(--uds-radius-small);
+    border-radius: var(--uds-control-radius-small);
     color: var(--uds-tabs-text-secondary-default);
 }
 
@@ -380,8 +386,8 @@
     display: inline-flex;
     height: var(--uds-control-height-small);
     align-items: center;
-    padding: var(--uds-padding-extra-small) var(--uds-padding-small);
-    border-radius: var(--uds-radius-small);
+    padding: var(--uds-padding-extra-small) var(--uds-control-padding-small);
+    border-radius: var(--uds-control-radius-small);
 }
 
 .tab--l3 .content {
@@ -401,12 +407,16 @@
     height: var(--uds-tabs-icon);
 }
 
-.tab--l3:hover {
-    color: var(--uds-tabs-text-secondary-hover);
+@media (hover: hover) {
+    .tab--l3:hover {
+        color: var(--uds-tabs-text-secondary-hover);
+    }
 }
 
-.tab--l3:hover .wrapper {
-    background-color: var(--uds-tabs-backs-secondary-hover);
+@media (hover: hover) {
+    .tab--l3:hover .wrapper {
+        background-color: var(--uds-tabs-backs-secondary-hover);
+    }
 }
 
 .tab--l3:active {
@@ -438,7 +448,7 @@
 /* Level 4 - Panel tab */
 
 .tab--l4 {
-    font-size: 12px;
+    font-size: var(--uds-tabs-font-size-panel);
     border-radius: var(--uds-radius-small);
     padding: 0;
     color: var(--uds-tabs-text-secondary-default);
@@ -475,8 +485,10 @@
     height: 16px;
 }
 
-.tab--l4:hover {
-    color: var(--uds-tabs-text-secondary-hover);
+@media (hover: hover) {
+    .tab--l4:hover {
+        color: var(--uds-tabs-text-secondary-hover);
+    }
 }
 
 .tab--l4:active {

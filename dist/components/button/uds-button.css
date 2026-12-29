@@ -116,23 +116,23 @@
 /* Sizes */
 
 .button--small {
-    font-size: var(--uds-font-size-small);
-    border-radius: var(--uds-button-radius, var(--uds-radius-small));
-    padding: var(--uds-button-padding-y, var(--uds-padding-small)) var(--uds-button-padding-x, calc(var(--uds-padding-small) - 1px));
+    font-size: var(--uds-control-font-size-label);
+    border-radius: var(--uds-button-radius, var(--uds-control-radius-small));
+    padding: var(--uds-button-padding-y, var(--uds-control-padding-small)) var(--uds-button-padding-x, calc(var(--uds-control-padding-small) - 1px));
     height: var(--uds-button-height, var(--uds-control-height-small));
 }
 
 .button--medium {
-    font-size: var(--uds-font-size-medium);
-    border-radius: var(--uds-button-radius, var(--uds-radius-medium));
-    padding: var(--uds-padding-medium) calc(var(--uds-padding-medium) - 1px);
+    font-size: var(--uds-control-font-size-label);
+    border-radius: var(--uds-button-radius, var(--uds-control-radius-medium));
+    padding: var(--uds-control-padding-medium) calc(var(--uds-control-padding-medium) - 1px);
     height: var(--uds-control-height-medium);
 }
 
 .button--large {
-    font-size: var(--uds-font-size-large);
-    border-radius: var(--uds-button-radius, var(--uds-radius-large));
-    padding: var(--uds-padding-large) calc(var(--uds-padding-large) - 1px);
+    font-size: var(--uds-control-font-size-label);
+    border-radius: var(--uds-button-radius, var(--uds-control-radius-large));
+    padding: var(--uds-control-padding-large) calc(var(--uds-control-padding-large) - 1px);
     height: var(--uds-control-height-large);
 }
 
@@ -181,9 +181,11 @@
     color: var(--uds-button-text-primary-default);
 }
 
-.button--fill.button--primary:hover {
-    background-color: var(--uds-button-backs-primary-hover);
-    color: var(--uds-button-text-primary-hover);
+@media (hover: hover) {
+    .button--fill.button--primary:hover {
+        background-color: var(--uds-button-backs-primary-hover);
+        color: var(--uds-button-text-primary-hover);
+    }
 }
 
 .button--fill.button--primary:active,
@@ -204,9 +206,11 @@
     color: var(--uds-button-text-secondary-default);
 }
 
-.button--fill.button--secondary:hover {
-    background-color: var(--uds-button-backs-secondary-hover);
-    color: var(--uds-button-text-secondary-hover);
+@media (hover: hover) {
+    .button--fill.button--secondary:hover {
+        background-color: var(--uds-button-backs-secondary-hover);
+        color: var(--uds-button-text-secondary-hover);
+    }
 }
 
 .button--fill.button--secondary:active,
@@ -227,9 +231,11 @@
     color: var(--uds-button-text-danger-default);
 }
 
-.button--fill.button--danger:hover {
-    background-color: var(--uds-button-backs-danger-hover);
-    color: var(--uds-button-text-danger-hover);
+@media (hover: hover) {
+    .button--fill.button--danger:hover {
+        background-color: var(--uds-button-backs-danger-hover);
+        color: var(--uds-button-text-danger-hover);
+    }
 }
 
 .button--fill.button--danger:active,
@@ -251,10 +257,12 @@
     border-color: var(--uds-button-borders-primary-default);
 }
 
-.button--outline.button--primary:hover {
-    background-color: var(--uds-button-backs-primary-opaque-hover);
-    color: var(--uds-button-text-primary-opaque-hover);
-    border-color: var(--uds-button-borders-primary-default);
+@media (hover: hover) {
+    .button--outline.button--primary:hover {
+        background-color: var(--uds-button-backs-primary-opaque-hover);
+        color: var(--uds-button-text-primary-opaque-hover);
+        border-color: var(--uds-button-borders-primary-default);
+    }
 }
 
 .button--outline.button--primary:active,
@@ -278,10 +286,12 @@
     border-color: var(--uds-button-borders-secondary-default);
 }
 
-.button--outline.button--secondary:hover {
-    background-color: var(--uds-button-backs-secondary-opaque-hover);
-    color: var(--uds-button-text-secondary-opaque-hover);
-    border-color: var(--uds-button-borders-secondary-default);
+@media (hover: hover) {
+    .button--outline.button--secondary:hover {
+        background-color: var(--uds-button-backs-secondary-opaque-hover);
+        color: var(--uds-button-text-secondary-opaque-hover);
+        border-color: var(--uds-button-borders-secondary-default);
+    }
 }
 
 .button--outline.button--secondary:active,
@@ -305,10 +315,12 @@
     border-color: var(--uds-button-borders-danger-default);
 }
 
-.button--outline.button--danger:hover {
-    background-color: var(--uds-button-backs-danger-opaque-hover);
-    color: var(--uds-button-text-danger-opaque-hover);
-    border-color: var(--uds-button-borders-danger-default);
+@media (hover: hover) {
+    .button--outline.button--danger:hover {
+        background-color: var(--uds-button-backs-danger-opaque-hover);
+        color: var(--uds-button-text-danger-opaque-hover);
+        border-color: var(--uds-button-borders-danger-default);
+    }
 }
 
 .button--outline.button--danger:active,
@@ -331,9 +343,11 @@
     color: var(--uds-button-text-primary-opaque-default);
 }
 
-.button--ghost.button--primary:hover {
-    background-color: var(--uds-button-backs-primary-opaque-hover);
-    color: var(--uds-button-text-primary-opaque-hover);
+@media (hover: hover) {
+    .button--ghost.button--primary:hover {
+        background-color: var(--uds-button-backs-primary-opaque-hover);
+        color: var(--uds-button-text-primary-opaque-hover);
+    }
 }
 
 .button--ghost.button--primary:active,
@@ -354,9 +368,11 @@
     color: var(--uds-button-text-secondary-opaque-default);
 }
 
-.button--ghost.button--secondary:hover {
-    background-color: var(--uds-button-backs-secondary-opaque-hover);
-    color: var(--uds-button-text-secondary-opaque-hover);
+@media (hover: hover) {
+    .button--ghost.button--secondary:hover {
+        background-color: var(--uds-button-backs-secondary-opaque-hover);
+        color: var(--uds-button-text-secondary-opaque-hover);
+    }
 }
 
 .button--ghost.button--secondary:active,
@@ -377,9 +393,11 @@
     color: var(--uds-button-text-danger-opaque-default);
 }
 
-.button--ghost.button--danger:hover {
-    background-color: var(--uds-button-backs-danger-opaque-hover);
-    color: var(--uds-button-text-danger-opaque-hover);
+@media (hover: hover) {
+    .button--ghost.button--danger:hover {
+        background-color: var(--uds-button-backs-danger-opaque-hover);
+        color: var(--uds-button-text-danger-opaque-hover);
+    }
 }
 
 .button--ghost.button--danger:active,
@@ -409,8 +427,10 @@
     color: var(--uds-button-text-primary-opaque-default);
 }
 
-.button--text.button--primary:hover {
-    color: var(--uds-button-text-primary-opaque-hover);
+@media (hover: hover) {
+    .button--text.button--primary:hover {
+        color: var(--uds-button-text-primary-opaque-hover);
+    }
 }
 
 .button--text.button--primary:active,
@@ -429,8 +449,10 @@
     color: var(--uds-button-text-secondary-opaque-default);
 }
 
-.button--text.button--secondary:hover {
-    color: var(--uds-button-text-secondary-opaque-hover);
+@media (hover: hover) {
+    .button--text.button--secondary:hover {
+        color: var(--uds-button-text-secondary-opaque-hover);
+    }
 }
 
 .button--text.button--secondary:active,
@@ -449,8 +471,10 @@
     color: var(--uds-button-text-danger-opaque-default);
 }
 
-.button--text.button--danger:hover {
-    color: var(--uds-button-text-danger-opaque-hover);
+@media (hover: hover) {
+    .button--text.button--danger:hover {
+        color: var(--uds-button-text-danger-opaque-hover);
+    }
 }
 
 .button--text.button--danger:active,

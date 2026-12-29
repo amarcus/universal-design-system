@@ -4,16 +4,6 @@
 
     --uds-font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, Helvetica, Arial;
 
-    --uds-font-size-label-small: 14px;
-    --uds-font-size-label-normal: 16px;
-
-    --uds-font-size-small: 16px;
-    --uds-line-height-small: 1.2;
-    --uds-font-size-medium: 16px;
-    --uds-line-height-medium: 1.2;
-    --uds-font-size-large: 16px;
-    --uds-line-height-large: 1.2;
-
     /* Size grid */
     --uds-height-16: 16px;
     --uds-height-20: 20px;
@@ -45,8 +35,23 @@
     --uds-icons-20: 20px;
     --uds-icons-24: 24px;
 
+    --uds-knobs-12: 12px;
+    --uds-knobs-16: 16px;
+    --uds-knobs-20: 20px;
+    --uds-knobs-24: 24px;
+
     --uds-stroke-1: 1px;
     --uds-stroke-2: 2px;
+
+    --uds-font-size-10: 10px;
+    --uds-font-size-12: 12px;
+    --uds-font-size-14: 14px;
+    --uds-font-size-16: 16px;
+    --uds-font-size-18: 18px;
+    --uds-font-size-20: 20px;
+    --uds-font-size-24: 24px;
+    --uds-font-size-32: 32px;
+    --uds-font-size-36: 36px;
 
     /* Size roles */
     --uds-control-height-text: var(--uds-height-20);
@@ -97,6 +102,14 @@
 
     --uds-tabs-height-panel: var(--uds-height-20);
     --uds-tabs-icon: var(--uds-icons-16);
+    --uds-tabs-font-size-browser: var(--uds-font-size-16);
+    --uds-tabs-font-size-body: var(--uds-font-size-16);
+    --uds-tabs-font-size-section: var(--uds-font-size-14);
+    --uds-tabs-font-size-panel: var(--uds-font-size-12);
+
+    --uds-control-font-size-label: var(--uds-font-size-16);
+    --uds-control-font-size-description: var(--uds-font-size-12);
+    --uds-divider-font-size-title: var(--uds-font-size-14);
 
     --uds-toggle-height-small: var(--uds-height-28);
     --uds-toggle-height-medium: var(--uds-height-36);
@@ -107,9 +120,10 @@
     --uds-toggle-track-height-small: var(--uds-height-16);
     --uds-toggle-track-height-medium: var(--uds-height-20);
     --uds-toggle-track-height-large: var(--uds-height-24);
-    --uds-toggle-knob-small: var(--uds-icons-12);
-    --uds-toggle-knob-medium: var(--uds-icons-16);
-    --uds-toggle-knob-large: var(--uds-icons-20);
+    --uds-toggle-knob-small: var(--uds-knobs-12);
+    --uds-toggle-knob-medium: var(--uds-knobs-16);
+    --uds-toggle-knob-large: var(--uds-knobs-20);
+    --uds-toggle-track-padding: var(--uds-spacing-2);
 
 
     /* Palette */
@@ -716,4 +730,89 @@
     --uds-focus-ring: light-dark(var(--uds-palette-blue-opaque-50), var(--uds-palette-blue-opaque-50));
     --uds-fields-focus-halo: light-dark(var(--uds-palette-blue-opaque-30), var(--uds-palette-blue-opaque-30));
     --uds-fields-focus-halo-strong: light-dark(var(--uds-palette-blue-opaque-50), var(--uds-palette-blue-opaque-50));
+}
+
+
+/*
+    == Mobile platform ==
+*/
+
+@media (pointer: coarse) {
+    :root:not([uds-platform="desktop"]) {
+        --uds-control-height-small: var(--uds-height-36);
+        --uds-control-height-medium: var(--uds-height-44);
+        --uds-control-height-large: var(--uds-height-52);
+        --uds-control-radius-small: var(--uds-radius-10);
+        --uds-control-radius-medium: var(--uds-radius-12);
+        --uds-control-radius-large: var(--uds-radius-14);
+        --uds-control-padding-small: var(--uds-spacing-8);
+        --uds-control-padding-medium: var(--uds-spacing-12);
+        --uds-control-padding-large: var(--uds-spacing-16);
+        --uds-padding-extra-small: var(--uds-spacing-4);
+        --uds-tag-height-small: var(--uds-height-28);
+        --uds-tag-height-medium: var(--uds-height-32);
+        --uds-tag-height-large: var(--uds-height-36);
+        --uds-tag-padding-small: var(--uds-spacing-8);
+        --uds-tag-padding-medium: var(--uds-spacing-12);
+        --uds-tag-padding-large: var(--uds-spacing-16);
+        --uds-tag-icon: var(--uds-icons-20);
+        --uds-tag-remove-small: var(--uds-icons-20);
+        --uds-tag-remove-medium: var(--uds-icons-20);
+        --uds-tag-remove-large: var(--uds-icons-20);
+        --uds-tabs-height-panel: var(--uds-height-28);
+        --uds-tabs-icon: var(--uds-icons-20);
+        --uds-tabs-font-size-section: var(--uds-font-size-16);
+        --uds-tabs-font-size-panel: var(--uds-font-size-14);
+        --uds-toggle-height-small: var(--uds-height-36);
+        --uds-toggle-height-medium: var(--uds-height-44);
+        --uds-toggle-height-large: var(--uds-height-52);
+        --uds-toggle-track-width-small: var(--uds-height-48);
+        --uds-toggle-track-width-medium: var(--uds-height-48);
+        --uds-toggle-track-width-large: var(--uds-height-48);
+        --uds-toggle-track-height-small: var(--uds-height-28);
+        --uds-toggle-track-height-medium: var(--uds-height-28);
+        --uds-toggle-track-height-large: var(--uds-height-28);
+        --uds-toggle-knob-small: var(--uds-knobs-24);
+        --uds-toggle-knob-medium: var(--uds-knobs-24);
+        --uds-toggle-knob-large: var(--uds-knobs-24);
+    }
+}
+
+:root[uds-platform="mobile"] {
+    --uds-control-height-small: var(--uds-height-36);
+    --uds-control-height-medium: var(--uds-height-44);
+    --uds-control-height-large: var(--uds-height-52);
+    --uds-control-radius-small: var(--uds-radius-10);
+    --uds-control-radius-medium: var(--uds-radius-12);
+    --uds-control-radius-large: var(--uds-radius-14);
+    --uds-control-padding-small: var(--uds-spacing-8);
+    --uds-control-padding-medium: var(--uds-spacing-12);
+    --uds-control-padding-large: var(--uds-spacing-16);
+    --uds-padding-extra-small: var(--uds-spacing-4);
+    --uds-tag-height-small: var(--uds-height-28);
+    --uds-tag-height-medium: var(--uds-height-32);
+    --uds-tag-height-large: var(--uds-height-36);
+    --uds-tag-padding-small: var(--uds-spacing-8);
+    --uds-tag-padding-medium: var(--uds-spacing-12);
+    --uds-tag-padding-large: var(--uds-spacing-16);
+    --uds-tag-icon: var(--uds-icons-20);
+    --uds-tag-remove-small: var(--uds-icons-20);
+    --uds-tag-remove-medium: var(--uds-icons-20);
+    --uds-tag-remove-large: var(--uds-icons-20);
+    --uds-tabs-height-panel: var(--uds-height-28);
+    --uds-tabs-icon: var(--uds-icons-20);
+    --uds-tabs-font-size-section: var(--uds-font-size-16);
+    --uds-tabs-font-size-panel: var(--uds-font-size-14);
+    --uds-toggle-height-small: var(--uds-height-36);
+    --uds-toggle-height-medium: var(--uds-height-44);
+    --uds-toggle-height-large: var(--uds-height-52);
+    --uds-toggle-track-width-small: var(--uds-height-48);
+    --uds-toggle-track-width-medium: var(--uds-height-48);
+    --uds-toggle-track-width-large: var(--uds-height-48);
+    --uds-toggle-track-height-small: var(--uds-height-28);
+    --uds-toggle-track-height-medium: var(--uds-height-28);
+    --uds-toggle-track-height-large: var(--uds-height-28);
+    --uds-toggle-knob-small: var(--uds-knobs-24);
+    --uds-toggle-knob-medium: var(--uds-knobs-24);
+    --uds-toggle-knob-large: var(--uds-knobs-24);
 }

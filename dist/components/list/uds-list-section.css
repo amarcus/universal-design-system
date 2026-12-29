@@ -14,13 +14,13 @@
 }
 
 :host(:not(:first-child):not([no-divider])) .list-section {
-    margin-top: var(--uds-padding-medium);
+    margin-top: var(--uds-control-padding-medium);
     padding-top: var(--uds-padding-small);
     border-top: 1px solid var(--uds-list-borders-secondary-disabled);
 }
 
 :host(:not(:first-child):not([no-divider]):not([label])) .list-section {
-    padding-top: var(--uds-padding-medium);
+    padding-top: var(--uds-control-padding-medium);
 }
 
 
@@ -30,11 +30,11 @@
 .label {
     box-sizing: border-box;
     font-family: var(--uds-font-sans);
-    font-size: var(--uds-font-size-label-small);
+    font-size: var(--uds-divider-font-size-title);
     color: var(--uds-list-text-secondary-default);
     line-height: 1.2;
     opacity: 0.75;
-    padding: var(--uds-padding-small) var(--uds-padding-medium) var(--uds-padding-medium);
+    padding: var(--uds-control-padding-small) var(--uds-control-padding-medium) var(--uds-control-padding-medium);
 }
 
 :host(:not(:first-child):not([no-divider])) .label {

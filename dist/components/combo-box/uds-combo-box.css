@@ -11,7 +11,7 @@
     display: flex;
     flex-direction: column;
     font-family: var(--uds-font-sans);
-    font-size: 16px;
+    font-size: var(--uds-control-font-size-label);
     box-sizing: border-box;
     transition: all 0.2s;
 }
@@ -71,7 +71,7 @@
     border: none;
     background: transparent;
     font-family: var(--uds-font-sans);
-    font-size: 16px;
+    font-size: var(--uds-control-font-size-label);
     color: inherit;
     cursor: inherit;
     outline: none;
@@ -118,7 +118,7 @@
 .description {
     margin-top: var(--uds-gap-extra-small);
     color: var(--uds-general-text-light);
-    font-size: 12px;
+    font-size: var(--uds-control-font-size-description);
     opacity: 0.75;
     line-height: 1.2;
     pointer-events: none;
@@ -133,34 +133,41 @@
 
 .combo-box--small .content {
     min-height: var(--uds-control-height-small);
-    padding: calc(var(--uds-padding-small) - 1px);
-    border-radius: var(--uds-radius-small);
+    padding: calc(var(--uds-control-padding-small) - 1px);
+    border-radius: var(--uds-control-radius-small);
 }
 
 .combo-box--medium .content {
     min-height: var(--uds-control-height-medium);
-    padding: calc(var(--uds-padding-medium) - 1px);
-    border-radius: var(--uds-radius-medium);
+    padding: calc(var(--uds-control-padding-medium) - 1px);
+    border-radius: var(--uds-control-radius-medium);
 }
 
 .combo-box--large .content {
     min-height: var(--uds-control-height-large);
-    padding: calc(var(--uds-padding-large) - 1px);
-    border-radius: var(--uds-radius-large);
+    padding: calc(var(--uds-control-padding-large) - 1px);
+    border-radius: var(--uds-control-radius-large);
 }
 
 
 /* Tags */
 
+.combo-box--small.combo-box--tags .content {
+    --row-height: var(--uds-tag-height-small);
+
+    padding-top: calc(var(--uds-padding-small) - 1px);
+    padding-bottom: calc(var(--uds-padding-small) - 1px);
+}
+
 .combo-box--medium.combo-box--tags .content {
-    --row-height: 24px;
+    --row-height: var(--uds-tag-height-medium);
 
     padding-top: calc(var(--uds-padding-medium-compact) - 1px);
     padding-bottom: calc(var(--uds-padding-medium-compact) - 1px);
 }
 
 .combo-box--large.combo-box--tags .content {
-    --row-height: 28px;
+    --row-height: var(--uds-tag-height-large);
 
     padding-top: calc(var(--uds-padding-medium) - 1px);
     padding-bottom: calc(var(--uds-padding-medium) - 1px);
@@ -237,12 +244,16 @@
     background-color: var(--uds-fields-backs-primary-default);
 }
 
-.combo-box--primary.combo-box--fill:not(.combo-box--readonly):hover {
-    color: var(--uds-fields-text-primary-hover);
+@media (hover: hover) {
+    .combo-box--primary.combo-box--fill:not(.combo-box--readonly):hover {
+        color: var(--uds-fields-text-primary-hover);
+    }
 }
 
-.combo-box--primary.combo-box--fill:not(.combo-box--readonly):hover .content {
-    background-color: var(--uds-fields-backs-primary-hover);
+@media (hover: hover) {
+    .combo-box--primary.combo-box--fill:not(.combo-box--readonly):hover .content {
+        background-color: var(--uds-fields-backs-primary-hover);
+    }
 }
 
 .combo-box--primary.combo-box--fill:not(.combo-box--readonly):active,
@@ -281,12 +292,16 @@
     background-color: var(--uds-fields-backs-secondary-default);
 }
 
-.combo-box--secondary.combo-box--fill:not(.combo-box--readonly):hover {
-    color: var(--uds-fields-text-secondary-hover);
+@media (hover: hover) {
+    .combo-box--secondary.combo-box--fill:not(.combo-box--readonly):hover {
+        color: var(--uds-fields-text-secondary-hover);
+    }
 }
 
-.combo-box--secondary.combo-box--fill:not(.combo-box--readonly):hover .content {
-    background-color: var(--uds-fields-backs-secondary-hover);
+@media (hover: hover) {
+    .combo-box--secondary.combo-box--fill:not(.combo-box--readonly):hover .content {
+        background-color: var(--uds-fields-backs-secondary-hover);
+    }
 }
 
 .combo-box--secondary.combo-box--fill:not(.combo-box--readonly):active,
@@ -325,12 +340,16 @@
     background-color: var(--uds-fields-backs-danger-default);
 }
 
-.combo-box--danger.combo-box--fill:not(.combo-box--readonly):hover {
-    color: var(--uds-fields-text-danger-hover);
+@media (hover: hover) {
+    .combo-box--danger.combo-box--fill:not(.combo-box--readonly):hover {
+        color: var(--uds-fields-text-danger-hover);
+    }
 }
 
-.combo-box--danger.combo-box--fill:not(.combo-box--readonly):hover .content {
-    background-color: var(--uds-fields-backs-danger-hover);
+@media (hover: hover) {
+    .combo-box--danger.combo-box--fill:not(.combo-box--readonly):hover .content {
+        background-color: var(--uds-fields-backs-danger-hover);
+    }
 }
 
 .combo-box--danger.combo-box--fill:not(.combo-box--readonly):active,
@@ -370,13 +389,17 @@
     border-color: var(--uds-fields-borders-primary-default);
 }
 
-.combo-box--primary.combo-box--outline:not(.combo-box--readonly):hover {
-    color: var(--uds-fields-text-primary-hover);
+@media (hover: hover) {
+    .combo-box--primary.combo-box--outline:not(.combo-box--readonly):hover {
+        color: var(--uds-fields-text-primary-hover);
+    }
 }
 
-.combo-box--primary.combo-box--outline:not(.combo-box--readonly):hover .content {
-    background-color: var(--uds-fields-backs-primary-opaque-hover);
-    border-color: var(--uds-fields-borders-primary-default);
+@media (hover: hover) {
+    .combo-box--primary.combo-box--outline:not(.combo-box--readonly):hover .content {
+        background-color: var(--uds-fields-backs-primary-opaque-hover);
+        border-color: var(--uds-fields-borders-primary-default);
+    }
 }
 
 .combo-box--primary.combo-box--outline:not(.combo-box--readonly):active,
@@ -419,13 +442,17 @@
     border-color: var(--uds-fields-borders-secondary-default);
 }
 
-.combo-box--secondary.combo-box--outline:not(.combo-box--readonly):hover {
-    color: var(--uds-fields-text-secondary-hover);
+@media (hover: hover) {
+    .combo-box--secondary.combo-box--outline:not(.combo-box--readonly):hover {
+        color: var(--uds-fields-text-secondary-hover);
+    }
 }
 
-.combo-box--secondary.combo-box--outline:not(.combo-box--readonly):hover .content {
-    background-color: var(--uds-fields-backs-secondary-opaque-hover);
-    border-color: var(--uds-fields-borders-secondary-default);
+@media (hover: hover) {
+    .combo-box--secondary.combo-box--outline:not(.combo-box--readonly):hover .content {
+        background-color: var(--uds-fields-backs-secondary-opaque-hover);
+        border-color: var(--uds-fields-borders-secondary-default);
+    }
 }
 
 .combo-box--secondary.combo-box--outline:not(.combo-box--readonly):active,
@@ -468,13 +495,17 @@
     border-color: var(--uds-fields-borders-danger-default);
 }
 
-.combo-box--danger.combo-box--outline:not(.combo-box--readonly):hover {
-    color: var(--uds-fields-text-danger-hover);
+@media (hover: hover) {
+    .combo-box--danger.combo-box--outline:not(.combo-box--readonly):hover {
+        color: var(--uds-fields-text-danger-hover);
+    }
 }
 
-.combo-box--danger.combo-box--outline:not(.combo-box--readonly):hover .content {
-    background-color: var(--uds-fields-backs-danger-opaque-hover);
-    border-color: var(--uds-fields-borders-danger-default);
+@media (hover: hover) {
+    .combo-box--danger.combo-box--outline:not(.combo-box--readonly):hover .content {
+        background-color: var(--uds-fields-backs-danger-opaque-hover);
+        border-color: var(--uds-fields-borders-danger-default);
+    }
 }
 
 .combo-box--danger.combo-box--outline:not(.combo-box--readonly):active,
@@ -516,12 +547,16 @@
     background-color: var(--uds-fields-backs-primary-opaque-default);
 }
 
-.combo-box--primary.combo-box--ghost:not(.combo-box--readonly):hover {
-    color: var(--uds-fields-text-primary-hover);
+@media (hover: hover) {
+    .combo-box--primary.combo-box--ghost:not(.combo-box--readonly):hover {
+        color: var(--uds-fields-text-primary-hover);
+    }
 }
 
-.combo-box--primary.combo-box--ghost:not(.combo-box--readonly):hover .content {
-    background-color: var(--uds-fields-backs-primary-opaque-hover);
+@media (hover: hover) {
+    .combo-box--primary.combo-box--ghost:not(.combo-box--readonly):hover .content {
+        background-color: var(--uds-fields-backs-primary-opaque-hover);
+    }
 }
 
 .combo-box--primary.combo-box--ghost:not(.combo-box--readonly):active,
@@ -560,12 +595,16 @@
     background-color: var(--uds-fields-backs-secondary-opaque-default);
 }
 
-.combo-box--secondary.combo-box--ghost:not(.combo-box--readonly):hover {
-    color: var(--uds-fields-text-secondary-hover);
+@media (hover: hover) {
+    .combo-box--secondary.combo-box--ghost:not(.combo-box--readonly):hover {
+        color: var(--uds-fields-text-secondary-hover);
+    }
 }
 
-.combo-box--secondary.combo-box--ghost:not(.combo-box--readonly):hover .content {
-    background-color: var(--uds-fields-backs-secondary-opaque-hover);
+@media (hover: hover) {
+    .combo-box--secondary.combo-box--ghost:not(.combo-box--readonly):hover .content {
+        background-color: var(--uds-fields-backs-secondary-opaque-hover);
+    }
 }
 
 .combo-box--secondary.combo-box--ghost:not(.combo-box--readonly):active,
@@ -604,12 +643,16 @@
     background-color: var(--uds-fields-backs-danger-opaque-default);
 }
 
-.combo-box--danger.combo-box--ghost:not(.combo-box--readonly):hover {
-    color: var(--uds-fields-text-danger-hover);
+@media (hover: hover) {
+    .combo-box--danger.combo-box--ghost:not(.combo-box--readonly):hover {
+        color: var(--uds-fields-text-danger-hover);
+    }
 }
 
-.combo-box--danger.combo-box--ghost:not(.combo-box--readonly):hover .content {
-    background-color: var(--uds-fields-backs-danger-opaque-hover);
+@media (hover: hover) {
+    .combo-box--danger.combo-box--ghost:not(.combo-box--readonly):hover .content {
+        background-color: var(--uds-fields-backs-danger-opaque-hover);
+    }
 }
 
 .combo-box--danger.combo-box--ghost:not(.combo-box--readonly):active,
@@ -649,8 +692,10 @@
     color: var(--uds-fields-text-primary-default);
 }
 
-.combo-box--primary.combo-box--text:not(.combo-box--readonly):hover {
-    color: var(--uds-fields-text-primary-hover);
+@media (hover: hover) {
+    .combo-box--primary.combo-box--text:not(.combo-box--readonly):hover {
+        color: var(--uds-fields-text-primary-hover);
+    }
 }
 
 .combo-box--primary.combo-box--text:not(.combo-box--readonly):active,
@@ -672,8 +717,10 @@
     color: var(--uds-fields-text-secondary-default);
 }
 
-.combo-box--secondary.combo-box--text:not(.combo-box--readonly):hover {
-    color: var(--uds-fields-text-secondary-hover);
+@media (hover: hover) {
+    .combo-box--secondary.combo-box--text:not(.combo-box--readonly):hover {
+        color: var(--uds-fields-text-secondary-hover);
+    }
 }
 
 .combo-box--secondary.combo-box--text:not(.combo-box--readonly):active,
@@ -695,8 +742,10 @@
     color: var(--uds-fields-text-danger-default);
 }
 
-.combo-box--danger.combo-box--text:not(.combo-box--readonly):hover {
-    color: var(--uds-fields-text-danger-hover);
+@media (hover: hover) {
+    .combo-box--danger.combo-box--text:not(.combo-box--readonly):hover {
+        color: var(--uds-fields-text-danger-hover);
+    }
 }
 
 .combo-box--danger.combo-box--text:not(.combo-box--readonly):active,

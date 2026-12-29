@@ -67,23 +67,23 @@
 /* Sizes */
 
 .toggle-button--small {
-    font-size: var(--uds-font-size-small);
-    border-radius: var(--uds-button-radius, var(--uds-radius-small));
-    padding: var(--uds-padding-small) calc(var(--uds-padding-small) - 1px);
+    font-size: var(--uds-control-font-size-label);
+    border-radius: var(--uds-button-radius, var(--uds-control-radius-small));
+    padding: var(--uds-control-padding-small) calc(var(--uds-control-padding-small) - 1px);
     height: var(--uds-control-height-small);
 }
 
 .toggle-button--medium {
-    font-size: var(--uds-font-size-medium);
-    border-radius: var(--uds-button-radius, var(--uds-radius-medium));
-    padding: var(--uds-padding-medium) calc(var(--uds-padding-medium) - 1px);
+    font-size: var(--uds-control-font-size-label);
+    border-radius: var(--uds-button-radius, var(--uds-control-radius-medium));
+    padding: var(--uds-control-padding-medium) calc(var(--uds-control-padding-medium) - 1px);
     height: var(--uds-control-height-medium);
 }
 
 .toggle-button--large {
-    font-size: var(--uds-font-size-large);
-    border-radius: var(--uds-button-radius, var(--uds-radius-large));
-    padding: var(--uds-padding-large) calc(var(--uds-padding-large) - 1px);
+    font-size: var(--uds-control-font-size-label);
+    border-radius: var(--uds-button-radius, var(--uds-control-radius-large));
+    padding: var(--uds-control-padding-large) calc(var(--uds-control-padding-large) - 1px);
     height: var(--uds-control-height-large);
 }
 
@@ -130,9 +130,11 @@
     color: var(--uds-button-text-primary-default);
 }
 
-.toggle-button--fill.toggle-button--primary:hover {
-    background-color: var(--uds-button-backs-primary-hover);
-    color: var(--uds-button-text-primary-hover);
+@media (hover: hover) {
+    .toggle-button--fill.toggle-button--primary:hover {
+        background-color: var(--uds-button-backs-primary-hover);
+        color: var(--uds-button-text-primary-hover);
+    }
 }
 
 .toggle-button--fill.toggle-button--primary:active {
@@ -145,9 +147,11 @@
     color: var(--uds-button-text-primary-active);
 }
 
-:host([active]) .toggle-button--fill.toggle-button--primary:hover {
-    background-color: var(--uds-button-backs-primary-active-hover);
-    color: var(--uds-button-text-primary-active-hover);
+@media (hover: hover) {
+    :host([active]) .toggle-button--fill.toggle-button--primary:hover {
+        background-color: var(--uds-button-backs-primary-active-hover);
+        color: var(--uds-button-text-primary-active-hover);
+    }
 }
 
 :host([active]) .toggle-button--fill.toggle-button--primary:active {
@@ -167,9 +171,11 @@
     color: var(--uds-button-text-secondary-default);
 }
 
-.toggle-button--fill.toggle-button--secondary:hover {
-    background-color: var(--uds-button-backs-secondary-hover);
-    color: var(--uds-button-text-secondary-hover);
+@media (hover: hover) {
+    .toggle-button--fill.toggle-button--secondary:hover {
+        background-color: var(--uds-button-backs-secondary-hover);
+        color: var(--uds-button-text-secondary-hover);
+    }
 }
 
 .toggle-button--fill.toggle-button--secondary:active {
@@ -182,9 +188,11 @@
     color: var(--uds-button-text-secondary-active);
 }
 
-:host([active]) .toggle-button--fill.toggle-button--secondary:hover {
-    background-color: var(--uds-button-backs-secondary-active-hover);
-    color: var(--uds-button-text-secondary-active-hover);
+@media (hover: hover) {
+    :host([active]) .toggle-button--fill.toggle-button--secondary:hover {
+        background-color: var(--uds-button-backs-secondary-active-hover);
+        color: var(--uds-button-text-secondary-active-hover);
+    }
 }
 
 :host([active]) .toggle-button--fill.toggle-button--secondary:active {
@@ -204,9 +212,11 @@
     color: var(--uds-button-text-danger-default);
 }
 
-.toggle-button--fill.toggle-button--danger:hover {
-    background-color: var(--uds-button-backs-danger-hover);
-    color: var(--uds-button-text-danger-hover);
+@media (hover: hover) {
+    .toggle-button--fill.toggle-button--danger:hover {
+        background-color: var(--uds-button-backs-danger-hover);
+        color: var(--uds-button-text-danger-hover);
+    }
 }
 
 .toggle-button--fill.toggle-button--danger:active {
@@ -219,9 +229,11 @@
     color: var(--uds-button-text-danger-active);
 }
 
-:host([active]) .toggle-button--fill.toggle-button--danger:hover {
-    background-color: var(--uds-button-backs-danger-active-hover);
-    color: var(--uds-button-text-danger-active-hover);
+@media (hover: hover) {
+    :host([active]) .toggle-button--fill.toggle-button--danger:hover {
+        background-color: var(--uds-button-backs-danger-active-hover);
+        color: var(--uds-button-text-danger-active-hover);
+    }
 }
 
 :host([active]) .toggle-button--fill.toggle-button--danger:active {
@@ -242,10 +254,12 @@
     border-color: var(--uds-button-borders-primary-default);
 }
 
-.toggle-button--outline.toggle-button--primary:hover {
-    background-color: var(--uds-button-backs-primary-opaque-hover);
-    color: var(--uds-button-text-primary-opaque-hover);
-    border-color: var(--uds-button-borders-primary-default);
+@media (hover: hover) {
+    .toggle-button--outline.toggle-button--primary:hover {
+        background-color: var(--uds-button-backs-primary-opaque-hover);
+        color: var(--uds-button-text-primary-opaque-hover);
+        border-color: var(--uds-button-borders-primary-default);
+    }
 }
 
 .toggle-button--outline.toggle-button--primary:active {
@@ -259,9 +273,11 @@
     color: var(--uds-button-text-primary-opaque-active);
 }
 
-:host([active]) .toggle-button--outline.toggle-button--primary:hover {
-    background-color: var(--uds-button-backs-primary-opaque-active-hover);
-    color: var(--uds-button-text-primary-opaque-active-hover);
+@media (hover: hover) {
+    :host([active]) .toggle-button--outline.toggle-button--primary:hover {
+        background-color: var(--uds-button-backs-primary-opaque-active-hover);
+        color: var(--uds-button-text-primary-opaque-active-hover);
+    }
 }
 
 :host([active]) .toggle-button--outline.toggle-button--primary:active {
@@ -283,10 +299,12 @@
     border-color: var(--uds-button-borders-secondary-default);
 }
 
-.toggle-button--outline.toggle-button--secondary:hover {
-    background-color: var(--uds-button-backs-secondary-opaque-hover);
-    color: var(--uds-button-text-secondary-opaque-hover);
-    border-color: var(--uds-button-borders-secondary-default);
+@media (hover: hover) {
+    .toggle-button--outline.toggle-button--secondary:hover {
+        background-color: var(--uds-button-backs-secondary-opaque-hover);
+        color: var(--uds-button-text-secondary-opaque-hover);
+        border-color: var(--uds-button-borders-secondary-default);
+    }
 }
 
 .toggle-button--outline.toggle-button--secondary:active {
@@ -300,9 +318,11 @@
     color: var(--uds-button-text-secondary-opaque-active);
 }
 
-:host([active]) .toggle-button--outline.toggle-button--secondary:hover {
-    background-color: var(--uds-button-backs-secondary-opaque-active-hover);
-    color: var(--uds-button-text-secondary-opaque-active-hover);
+@media (hover: hover) {
+    :host([active]) .toggle-button--outline.toggle-button--secondary:hover {
+        background-color: var(--uds-button-backs-secondary-opaque-active-hover);
+        color: var(--uds-button-text-secondary-opaque-active-hover);
+    }
 }
 
 :host([active]) .toggle-button--outline.toggle-button--secondary:active {
@@ -324,10 +344,12 @@
     border-color: var(--uds-button-borders-danger-default);
 }
 
-.toggle-button--outline.toggle-button--danger:hover {
-    background-color: var(--uds-button-backs-danger-opaque-hover);
-    color: var(--uds-button-text-danger-opaque-hover);
-    border-color: var(--uds-button-borders-danger-default);
+@media (hover: hover) {
+    .toggle-button--outline.toggle-button--danger:hover {
+        background-color: var(--uds-button-backs-danger-opaque-hover);
+        color: var(--uds-button-text-danger-opaque-hover);
+        border-color: var(--uds-button-borders-danger-default);
+    }
 }
 
 .toggle-button--outline.toggle-button--danger:active {
@@ -341,9 +363,11 @@
     color: var(--uds-button-text-danger-opaque-active);
 }
 
-:host([active]) .toggle-button--outline.toggle-button--danger:hover {
-    background-color: var(--uds-button-backs-danger-opaque-active-hover);
-    color: var(--uds-button-text-danger-opaque-active-hover);
+@media (hover: hover) {
+    :host([active]) .toggle-button--outline.toggle-button--danger:hover {
+        background-color: var(--uds-button-backs-danger-opaque-active-hover);
+        color: var(--uds-button-text-danger-opaque-active-hover);
+    }
 }
 
 :host([active]) .toggle-button--outline.toggle-button--danger:active {
@@ -364,9 +388,11 @@
     color: var(--uds-button-text-primary-opaque-default);
 }
 
-.toggle-button--ghost.toggle-button--primary:hover {
-    background-color: var(--uds-button-backs-primary-opaque-hover);
-    color: var(--uds-button-text-primary-opaque-hover);
+@media (hover: hover) {
+    .toggle-button--ghost.toggle-button--primary:hover {
+        background-color: var(--uds-button-backs-primary-opaque-hover);
+        color: var(--uds-button-text-primary-opaque-hover);
+    }
 }
 
 .toggle-button--ghost.toggle-button--primary:active {
@@ -379,9 +405,11 @@
     color: var(--uds-button-text-primary-opaque-active);
 }
 
-:host([active]) .toggle-button--ghost.toggle-button--primary:hover {
-    background-color: var(--uds-button-backs-primary-opaque-active-hover);
-    color: var(--uds-button-text-primary-opaque-active-hover);
+@media (hover: hover) {
+    :host([active]) .toggle-button--ghost.toggle-button--primary:hover {
+        background-color: var(--uds-button-backs-primary-opaque-active-hover);
+        color: var(--uds-button-text-primary-opaque-active-hover);
+    }
 }
 
 :host([active]) .toggle-button--ghost.toggle-button--primary:active {
@@ -401,9 +429,11 @@
     color: var(--uds-button-text-secondary-opaque-default);
 }
 
-.toggle-button--ghost.toggle-button--secondary:hover {
-    background-color: var(--uds-button-backs-secondary-opaque-hover);
-    color: var(--uds-button-text-secondary-opaque-hover);
+@media (hover: hover) {
+    .toggle-button--ghost.toggle-button--secondary:hover {
+        background-color: var(--uds-button-backs-secondary-opaque-hover);
+        color: var(--uds-button-text-secondary-opaque-hover);
+    }
 }
 
 .toggle-button--ghost.toggle-button--secondary:active {
@@ -416,9 +446,11 @@
     color: var(--uds-button-text-secondary-opaque-active);
 }
 
-:host([active]) .toggle-button--ghost.toggle-button--secondary:hover {
-    background-color: var(--uds-button-backs-secondary-opaque-active-hover);
-    color: var(--uds-button-text-secondary-opaque-active-hover);
+@media (hover: hover) {
+    :host([active]) .toggle-button--ghost.toggle-button--secondary:hover {
+        background-color: var(--uds-button-backs-secondary-opaque-active-hover);
+        color: var(--uds-button-text-secondary-opaque-active-hover);
+    }
 }
 
 :host([active]) .toggle-button--ghost.toggle-button--secondary:active {
@@ -438,9 +470,11 @@
     color: var(--uds-button-text-danger-opaque-default);
 }
 
-.toggle-button--ghost.toggle-button--danger:hover {
-    background-color: var(--uds-button-backs-danger-opaque-hover);
-    color: var(--uds-button-text-danger-opaque-hover);
+@media (hover: hover) {
+    .toggle-button--ghost.toggle-button--danger:hover {
+        background-color: var(--uds-button-backs-danger-opaque-hover);
+        color: var(--uds-button-text-danger-opaque-hover);
+    }
 }
 
 .toggle-button--ghost.toggle-button--danger:active {
@@ -453,9 +487,11 @@
     color: var(--uds-button-text-danger-opaque-active);
 }
 
-:host([active]) .toggle-button--ghost.toggle-button--danger:hover {
-    background-color: var(--uds-button-backs-danger-opaque-active-hover);
-    color: var(--uds-button-text-danger-opaque-active-hover);
+@media (hover: hover) {
+    :host([active]) .toggle-button--ghost.toggle-button--danger:hover {
+        background-color: var(--uds-button-backs-danger-opaque-active-hover);
+        color: var(--uds-button-text-danger-opaque-active-hover);
+    }
 }
 
 :host([active]) .toggle-button--ghost.toggle-button--danger:active {
@@ -484,8 +520,10 @@
     color: var(--uds-button-text-primary-opaque-default);
 }
 
-.toggle-button--text.toggle-button--primary:hover {
-    color: var(--uds-button-text-primary-opaque-hover);
+@media (hover: hover) {
+    .toggle-button--text.toggle-button--primary:hover {
+        color: var(--uds-button-text-primary-opaque-hover);
+    }
 }
 
 .toggle-button--text.toggle-button--primary:active {
@@ -496,8 +534,10 @@
     color: var(--uds-button-text-primary-opaque-active);
 }
 
-:host([active]) .toggle-button--text.toggle-button--primary:hover {
-    color: var(--uds-button-text-primary-opaque-active-hover);
+@media (hover: hover) {
+    :host([active]) .toggle-button--text.toggle-button--primary:hover {
+        color: var(--uds-button-text-primary-opaque-active-hover);
+    }
 }
 
 :host([active]) .toggle-button--text.toggle-button--primary:active {
@@ -514,8 +554,10 @@
     color: var(--uds-button-text-secondary-opaque-default);
 }
 
-.toggle-button--text.toggle-button--secondary:hover {
-    color: var(--uds-button-text-secondary-opaque-hover);
+@media (hover: hover) {
+    .toggle-button--text.toggle-button--secondary:hover {
+        color: var(--uds-button-text-secondary-opaque-hover);
+    }
 }
 
 .toggle-button--text.toggle-button--secondary:active {
@@ -526,8 +568,10 @@
     color: var(--uds-button-text-secondary-opaque-active);
 }
 
-:host([active]) .toggle-button--text.toggle-button--secondary:hover {
-    color: var(--uds-button-text-secondary-opaque-active-hover);
+@media (hover: hover) {
+    :host([active]) .toggle-button--text.toggle-button--secondary:hover {
+        color: var(--uds-button-text-secondary-opaque-active-hover);
+    }
 }
 
 :host([active]) .toggle-button--text.toggle-button--secondary:active {
@@ -544,8 +588,10 @@
     color: var(--uds-button-text-danger-opaque-default);
 }
 
-.toggle-button--text.toggle-button--danger:hover {
-    color: var(--uds-button-text-danger-opaque-hover);
+@media (hover: hover) {
+    .toggle-button--text.toggle-button--danger:hover {
+        color: var(--uds-button-text-danger-opaque-hover);
+    }
 }
 
 .toggle-button--text.toggle-button--danger:active {
@@ -556,8 +602,10 @@
     color: var(--uds-button-text-danger-opaque-active);
 }
 
-:host([active]) .toggle-button--text.toggle-button--danger:hover {
-    color: var(--uds-button-text-danger-opaque-active-hover);
+@media (hover: hover) {
+    :host([active]) .toggle-button--text.toggle-button--danger:hover {
+        color: var(--uds-button-text-danger-opaque-active-hover);
+    }
 }
 
 :host([active]) .toggle-button--text.toggle-button--danger:active {

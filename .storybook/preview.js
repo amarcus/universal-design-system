@@ -8,8 +8,22 @@ const COLOR_SCHEMES = {
   auto: 'light dark'
 };
 
+const AUTO_PLATFORM = 'auto';
+
 function withTheme(story, context) {
   document.documentElement.style.colorScheme = COLOR_SCHEMES[context.globals.theme];
+  return story();
+}
+
+function withPlatform(story, context) {
+  const platform = context.globals.platform;
+
+  if (platform === AUTO_PLATFORM) {
+    document.documentElement.removeAttribute('uds-platform');
+  } else {
+    document.documentElement.setAttribute('uds-platform', platform);
+  }
+
   return story();
 }
 
@@ -94,12 +108,22 @@ const preview = {
         items: ['light', 'dark', 'auto'],
         dynamicTitle: true
       }
+    },
+    platform: {
+      description: 'Desktop or mobile sizes',
+      toolbar: {
+        title: 'Platform',
+        icon: 'mobile',
+        items: [AUTO_PLATFORM, 'desktop', 'mobile'],
+        dynamicTitle: true
+      }
     }
   },
   initialGlobals: {
-    theme: 'auto'
+    theme: 'auto',
+    platform: AUTO_PLATFORM
   },
-  decorators: [withTheme, withLucideIcons],
+  decorators: [withTheme, withPlatform, withLucideIcons],
   argTypesEnhancers: [groupAttributes],
   parameters: {
     docs: {

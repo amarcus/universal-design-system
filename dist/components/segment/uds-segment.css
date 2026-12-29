@@ -31,42 +31,42 @@
 /* Sizes */
 
 .segment--small {
-    border-radius: var(--uds-radius-small);
+    border-radius: var(--uds-control-radius-small);
 }
 
 .segment--medium {
-    border-radius: var(--uds-radius-medium);
+    border-radius: var(--uds-control-radius-medium);
 }
 
 .segment--large {
-    border-radius: var(--uds-radius-large);
+    border-radius: var(--uds-control-radius-large);
 }
 
 
 /* Edge and central buttons */
 
 .segment--small ::slotted(uds-button[segment-first]) {
-    --uds-button-radius: var(--uds-radius-small) 0 0 var(--uds-radius-small);
+    --uds-button-radius: var(--uds-control-radius-small) 0 0 var(--uds-control-radius-small);
 }
 
 .segment--medium ::slotted(uds-button[segment-first]) {
-    --uds-button-radius: var(--uds-radius-medium) 0 0 var(--uds-radius-medium);
+    --uds-button-radius: var(--uds-control-radius-medium) 0 0 var(--uds-control-radius-medium);
 }
 
 .segment--large ::slotted(uds-button[segment-first]) {
-    --uds-button-radius: var(--uds-radius-large) 0 0 var(--uds-radius-large);
+    --uds-button-radius: var(--uds-control-radius-large) 0 0 var(--uds-control-radius-large);
 }
 
 .segment--small ::slotted(uds-button[segment-last]) {
-    --uds-button-radius: 0 var(--uds-radius-small) var(--uds-radius-small) 0;
+    --uds-button-radius: 0 var(--uds-control-radius-small) var(--uds-control-radius-small) 0;
 }
 
 .segment--medium ::slotted(uds-button[segment-last]) {
-    --uds-button-radius: 0 var(--uds-radius-medium) var(--uds-radius-medium) 0;
+    --uds-button-radius: 0 var(--uds-control-radius-medium) var(--uds-control-radius-medium) 0;
 }
 
 .segment--large ::slotted(uds-button[segment-last]) {
-    --uds-button-radius: 0 var(--uds-radius-large) var(--uds-radius-large) 0;
+    --uds-button-radius: 0 var(--uds-control-radius-large) var(--uds-control-radius-large) 0;
 }
 
 
@@ -100,15 +100,15 @@
 /* Ghost and Text */
 
 .segment--small.segment--ghost ::slotted(uds-button) {
-    --uds-button-radius: var(--uds-radius-small);
+    --uds-button-radius: var(--uds-control-radius-small);
 }
 
 .segment--medium.segment--ghost ::slotted(uds-button) {
-    --uds-button-radius: var(--uds-radius-medium);
+    --uds-button-radius: var(--uds-control-radius-medium);
 }
 
 .segment--large.segment--ghost ::slotted(uds-button) {
-    --uds-button-radius: var(--uds-radius-large);
+    --uds-button-radius: var(--uds-control-radius-large);
 }
 
 .segment.segment--text ::slotted(uds-button) {
